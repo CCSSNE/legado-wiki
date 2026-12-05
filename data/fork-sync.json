@@ -988,9 +988,9 @@
     "lightread": {
       "name": "LightRead 轻阅",
       "repo": "yzfly/LightRead",
-      "status": "error",
-      "message": "同步后的分支 SHA 验证失败",
-      "since": "2026-12-05T02:38:01.204Z",
+      "status": "normal",
+      "message": "正常同步",
+      "since": "2026-12-05T11:07:57.930Z",
       "backupRepo": "legado-backup/legado-lightread",
       "activeBranch": "main",
       "events": [
@@ -1003,6 +1003,11 @@
           "at": "2026-12-05T02:38:01.204Z",
           "type": "error",
           "message": "同步后的分支 SHA 验证失败"
+        },
+        {
+          "at": "2026-12-05T11:07:57.930Z",
+          "type": "restored",
+          "message": "恢复同步；yzfly/LightRead:main → legado-backup/legado-lightread:main 已同步"
         }
       ]
     },
@@ -1515,5 +1520,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-05T02:38:26.695Z"
+  "checkedAt": "2026-12-05T11:08:24.023Z"
 }
