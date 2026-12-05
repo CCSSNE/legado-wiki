@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:49:41.736Z",
+  "generatedAt": "2026-12-05T19:19:59.815Z",
   "branches": [
     {
       "id": "c",
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 85,
+          "stars": 86,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47348,
+      "stars": 47352,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,56 +85,56 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7533,
-      "sourceUpdatedAt": "2026-12-04T16:43:28Z",
+      "stars": 7540,
+      "sourceUpdatedAt": "2026-12-05T18:55:07Z",
       "githubArchived": false,
       "release": {
-        "name": "Release 3.26.33",
-        "tagName": "3.26.33",
+        "name": "Release 3.26.34",
+        "tagName": "3.26.34",
         "prerelease": false,
-        "publishedAt": "2026-12-01T19:22:16Z",
-        "createdAt": "2026-12-01T18:55:34Z",
-        "body": "### 下载哪个包\n\n- legado-3.26.33-core-*.apk：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。\n- legado-3.26.33-comic-*.apk：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。\n- 原 full 版用户：产品标记已从 full 改为 comic，应用内更新不会跨包升级，请手动下载一次 comic 包，之后恢复正常更新。\n\n### 更新内容\n\n* ci(workflows): Auto Build 现场构建 Web 前端，不再回写产物\n* ci(workflows): Build Web 产物提交后触发 Auto Build\n* fix(bookshelf): 首页与书架顶部展示设置分离\n* feat(reader): 书内链接跳转后可返回原阅读位置\n* fix(eink): 将电纸书模式开关移至外观设置\n* fix(reader): 取消下拉删除书签的提示\n* feat(bookshelf): 新增首页和书架顶部展示样式\n* fix(reader): 隔离同名书籍副本的阅读状态\n* fix(eink): 阅读正文跟随亮暗切换\n\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.32...3.26.33",
+        "publishedAt": "2026-12-05T18:55:04Z",
+        "createdAt": "2026-12-05T18:33:56Z",
+        "body": "### 下载哪个包\n\n- legado-3.26.34-core-*.apk：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。\n- legado-3.26.34-comic-*.apk：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。\n- 原 full 版用户：产品标记已从 full 改为 comic，应用内更新不会跨包升级，请手动下载一次 comic 包，之后恢复正常更新。\n\n### 更新内容\n\n* chore: 哇噢\n* fix(webview): 修正底部网页弹窗的顶部安全区留白 (#2711)\n* refactor(eink): 统一电纸书判定并收敛漫画系统栏来源\n* fix(manga,eink): 修复漫画弹窗关闭后状态栏未自动隐藏及电纸书模式 UI 适配问题 (#2709)\n* feat(reader): 将正文搜索改为底部面板\n* fix(book-source): 恢复导入时的已有分组建议\n* fix(ai): 使对话系统提示词配置生效\n* 修复空播放队列时云端 TTS 启动失败 (#2700)\n* feat(cloud-tts): 新增 Breeze TTS 与 Fish Audio 云引擎及多音色预设支持\n* fix: 统一 Web 阅读页键盘跨章翻页 (#2693)\n* feat(cache): 支持书源正文缓存随阅读配色失效 (#2690)\n* fix(read-aloud): 恢复系统媒体控件的上一句和下一句 (#2699)\n* fix(manga): 复用漫画阅读缓存原图并透传长按保存错误 (#2698)\n\n## What's Changed\n* fix(manga): 复用漫画阅读缓存原图并透传长按保存错误 by @entr0pia in https://github.com/HapeLee/legado-with-MD3/pull/2698\n* fix(read-aloud): 恢复系统媒体控件的上一句和下一句 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2699\n* feat(cache): 支持书源正文缓存随阅读配色失效 by @Smile-Arc in https://github.com/HapeLee/legado-with-MD3/pull/2690\n* fix: 统一 Web 阅读页键盘跨章翻页 by @linvva in https://github.com/HapeLee/legado-with-MD3/pull/2693\n* feat(cloud-tts): 新增 Breeze TTS 与 Fish Audio 云引擎及多音色预设支持 by @6078HITHEDAY in https://github.com/HapeLee/legado-with-MD3/pull/2695\n* 修复空播放队列时云端 TTS 启动失败 by @mam15mon in https://github.com/HapeLee/legado-with-MD3/pull/2700\n* fix(manga,eink): 修复漫画弹窗关闭后状态栏未自动隐藏及电纸书模式 UI 适配问题 by @entr0pia in https://github.com/HapeLee/legado-with-MD3/pull/2709\n* fix(webview): 修正底部网页弹窗的顶部安全区留白 by @Smile-Arc in https://github.com/HapeLee/legado-with-MD3/pull/2711\n\n## New Contributors\n* @Smile-Arc made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2690\n* @6078HITHEDAY made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2695\n* @mam15mon made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2700\n\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.33...3.26.34",
         "assets": [
           {
-            "name": "legado-3.26.33-comic-arm64-v8a.apk",
-            "size": 73966694,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/legado-3.26.33-comic-arm64-v8a.apk"
+            "name": "legado-3.26.34-comic-arm64-v8a.apk",
+            "size": 74014133,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-comic-arm64-v8a.apk"
           },
           {
-            "name": "legado-3.26.33-comic-armeabi-v7a.apk",
-            "size": 60939990,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/legado-3.26.33-comic-armeabi-v7a.apk"
+            "name": "legado-3.26.34-comic-armeabi-v7a.apk",
+            "size": 60987440,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-comic-armeabi-v7a.apk"
           },
           {
-            "name": "legado-3.26.33-comic-universal.apk",
-            "size": 200438855,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/legado-3.26.33-comic-universal.apk"
+            "name": "legado-3.26.34-comic-universal.apk",
+            "size": 200486313,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-comic-universal.apk"
           },
           {
-            "name": "legado-3.26.33-core-arm64-v8a.apk",
-            "size": 23308274,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/legado-3.26.33-core-arm64-v8a.apk"
+            "name": "legado-3.26.34-core-arm64-v8a.apk",
+            "size": 23355737,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-core-arm64-v8a.apk"
           },
           {
-            "name": "legado-3.26.33-core-armeabi-v7a.apk",
-            "size": 22848095,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/legado-3.26.33-core-armeabi-v7a.apk"
+            "name": "legado-3.26.34-core-armeabi-v7a.apk",
+            "size": 22895556,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-core-armeabi-v7a.apk"
           },
           {
-            "name": "legado-3.26.33-core-universal.apk",
-            "size": 29880766,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/legado-3.26.33-core-universal.apk"
+            "name": "legado-3.26.34-core-universal.apk",
+            "size": 29928215,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-core-universal.apk"
           },
           {
             "name": "mapping-comic.txt",
-            "size": 378568085,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/mapping-comic.txt"
+            "size": 379300182,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/mapping-comic.txt"
           },
           {
             "name": "mapping-core.txt",
-            "size": 372212162,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.33/mapping-core.txt"
+            "size": 373085709,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/mapping-core.txt"
           }
         ]
       },
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3238,
+      "stars": 3241,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2271,
+      "stars": 2273,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2131,
+      "stars": 2137,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -281,66 +281,66 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 457,
-      "sourceUpdatedAt": "2026-12-04T14:23:16Z",
+      "stars": 458,
+      "sourceUpdatedAt": "2026-12-05T15:17:28Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.120422",
-        "tagName": "beta-3.26.120422",
+        "name": "legado_app_3.26.120523",
+        "tagName": "beta-3.26.120523",
         "prerelease": true,
-        "publishedAt": "2026-12-04T14:23:16Z",
-        "createdAt": "2026-12-04T14:06:29Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* fix(图标): 默认图标底色改回设计稿配色并缩小中间图案\n* feat(图标): 新增折页/书架/墨滴/印鉴四款可选启动图标\n* fix(视频播放): 快捷跳转按钮在无书籍详情时也能正常显示\n* style(视频播放): 压缩快捷跳转栏高度\n* feat(视频播放): 新增快捷设置面板与全屏控制项\n* style(视频播放): 统一新增图标配色并压缩设置面板\n* feat(视频播放): 画面大小文本即时刷新、新增还原屏幕按钮并调整控件间距\n* docs(更新日志): 补视频播放器界面改动条目\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**8** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.120401...258d227`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.120401...258d22758c200fcde84db50d50727921e6309d97)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### [@Suml-1](https://github.com/Suml-1) — 8 个提交\n\n**提交记录**\n\n- [`927f4f7`](https://github.com/Suml-1/Legado_Max/commit/927f4f71844688ac8e03271bfbf1c1faabe1baf2) fix(图标): 默认图标底色改回设计稿配色并缩小中间图案\n- [`2f2e3a7`](https://github.com/Suml-1/Legado_Max/commit/2f2e3a7fd10de878c7362362ce9590c7dc9be082) feat(图标): 新增折页/书架/墨滴/印鉴四款可选启动图标\n- [`ba32731`](https://github.com/Suml-1/Legado_Max/commit/ba32731bc98ef554463db0e2429137d42cf67f77) fix(视频播放): 快捷跳转按钮在无书籍详情时也能正常显示\n- [`2b61431`](https://github.com/Suml-1/Legado_Max/commit/2b61431efbd5db3c93b2cdbd594c9ed5d39e0049) style(视频播放): 压缩快捷跳转栏高度\n- [`d6be026`](https://github.com/Suml-1/Legado_Max/commit/d6be0263bc3fa38d7147ae10fdeafa2f9c156ea6) feat(视频播放): 新增快捷设置面板与全屏控制项\n- [`b370469`](https://github.com/Suml-1/Legado_Max/commit/b3704696150d71bcc7ffba4d2a511e0a9152f6a6) style(视频播放): 统一新增图标配色并压缩设置面板\n- [`587ef54`](https://github.com/Suml-1/Legado_Max/commit/587ef546ce49f853742c34f657f7f07dc9263df4) feat(视频播放): 画面大小文本即时刷新、新增还原屏幕按钮并调整控件间距\n- [`258d227`](https://github.com/Suml-1/Legado_Max/commit/258d22758c200fcde84db50d50727921e6309d97) docs(更新日志): 补视频播放器界面改动条目\n\n",
+        "publishedAt": "2026-12-05T15:17:29Z",
+        "createdAt": "2026-12-05T14:32:19Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* fix(发现): 修复清除筛选后筛选项显示不刷新\n* style(发现): 去掉 ExploreKindChip 末尾多余空行\n* feat(封面): 封面换源支持按书源分组搜索\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**3** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.120422...8875a08`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.120422...8875a0865b50e863e1c2550a820b9abca3ae67f3)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### [@Suml-1](https://github.com/Suml-1) — 3 个提交\n\n**提交记录**\n\n- [`c517e74`](https://github.com/Suml-1/Legado_Max/commit/c517e74d60fbd9ec205fb4d07851c0d9995adc16) fix(发现): 修复清除筛选后筛选项显示不刷新\n- [`fbbe3f7`](https://github.com/Suml-1/Legado_Max/commit/fbbe3f74cebfcd1f92707ae24980acd5288e5f1e) style(发现): 去掉 ExploreKindChip 末尾多余空行\n- [`8875a08`](https://github.com/Suml-1/Legado_Max/commit/8875a0865b50e863e1c2550a820b9abca3ae67f3) feat(封面): 封面换源支持按书源分组搜索\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.120422_release_arm64-v8a.apk",
-            "size": 23728028,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_beta_3.26.120422_release_arm64-v8a.apk"
+            "name": "legado_beta_3.26.120523_release_arm64-v8a.apk",
+            "size": 23728286,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_beta_3.26.120523_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.120422_release_armeabi-v7a.apk",
-            "size": 23087682,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_beta_3.26.120422_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.26.120523_release_armeabi-v7a.apk",
+            "size": 23087938,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_beta_3.26.120523_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.120422_release_universal.apk",
-            "size": 31742858,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_beta_3.26.120422_release_universal.apk"
+            "name": "legado_beta_3.26.120523_release_universal.apk",
+            "size": 31743097,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_beta_3.26.120523_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.120422_legacy_arm64-v8a.apk",
-            "size": 23727999,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_compat_3.26.120422_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.26.120523_legacy_arm64-v8a.apk",
+            "size": 23728273,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_compat_3.26.120523_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.120422_legacy_armeabi-v7a.apk",
-            "size": 23087651,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_compat_3.26.120422_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.26.120523_legacy_armeabi-v7a.apk",
+            "size": 23087918,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_compat_3.26.120523_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.120422_legacy_universal.apk",
-            "size": 31742828,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_compat_3.26.120422_legacy_universal.apk"
+            "name": "legado_compat_3.26.120523_legacy_universal.apk",
+            "size": 31743108,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_compat_3.26.120523_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.120422_releaseS_arm64-v8a.apk",
-            "size": 23728028,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_plus_3.26.120422_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.26.120523_releaseS_arm64-v8a.apk",
+            "size": 23728288,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_plus_3.26.120523_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.120422_releaseS_armeabi-v7a.apk",
-            "size": 23087676,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_plus_3.26.120422_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.26.120523_releaseS_armeabi-v7a.apk",
+            "size": 23087939,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_plus_3.26.120523_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.120422_releaseS_universal.apk",
-            "size": 31742848,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_plus_3.26.120422_releaseS_universal.apk"
+            "name": "legado_plus_3.26.120523_releaseS_universal.apk",
+            "size": 31743114,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_plus_3.26.120523_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.120422_universal.apk",
-            "size": 70992269,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120422/legado_z_debug_3.26.120422_universal.apk"
+            "name": "legado_z_debug_3.26.120523_universal.apk",
+            "size": 71008961,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120523/legado_z_debug_3.26.120523_universal.apk"
           }
         ]
       },
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 370,
+      "stars": 371,
       "sourceUpdatedAt": "2026-12-05T08:33:43Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 269,
+      "stars": 270,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 175,
+      "stars": 176,
       "sourceUpdatedAt": "2026-12-04T20:33:35Z",
       "githubArchived": false,
       "release": {
