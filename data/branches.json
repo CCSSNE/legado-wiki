@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T01:44:53.015Z",
+  "generatedAt": "2026-12-06T10:29:30.669Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 237,
+      "stars": 238,
       "sourceUpdatedAt": "2026-12-01T03:35:18Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47353,
+      "stars": 47355,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7543,
+      "stars": 7552,
       "sourceUpdatedAt": "2026-12-05T18:55:07Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3241,
+      "stars": 3240,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 460,
+      "stars": 462,
       "sourceUpdatedAt": "2026-12-05T15:17:28Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 371,
+      "stars": 373,
       "sourceUpdatedAt": "2026-12-05T08:33:43Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 270,
+      "stars": 271,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 177,
+      "stars": 178,
       "sourceUpdatedAt": "2026-12-04T20:33:35Z",
       "githubArchived": false,
       "release": {
@@ -560,7 +560,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 160,
+      "stars": 161,
       "sourceUpdatedAt": "2026-12-03T18:26:21Z",
       "githubArchived": false,
       "release": {
@@ -746,7 +746,7 @@
       "repo": "GEd520/legados",
       "term": "legado-branch-max-cichen",
       "note": "独立仓库，有自己的 APK 发布。",
-      "stars": 102,
+      "stars": 104,
       "sourceUpdatedAt": "2026-11-23T10:47:55Z",
       "githubArchived": false,
       "release": {
@@ -797,9 +797,69 @@
         "body": "# NexHub v4.0.0-beta.6（预发布测试版）\n\n> 四合一媒体聚合客户端（动漫 / 漫画 / 小说 / 影视）—— 源即插件 · 共创社区。\n\n---\n\n## 🧪 4.0 的第六个测试版\n\nbeta.6 在 beta.5 的基础上继续推进：**搜索重做**（多源结果合并、排序、分页与卡顿治理）、**源可用性检测**（批量探测 + 失败源清理），书源引擎在字符集、jsoup、ECDSA、重放顺序与变量语义上继续收口。相对 v4.0.0-beta.5 共 60 个提交。\n\n> - **本次仍是 `feature/legado-booksource-compat` 分支构建**，未合并主分支；版本号 v4.0.0-beta.6。\n> - **兼容性**：现有源、书架 / 收藏 / 阅读进度不受影响；书源引擎改动为语义对齐，旧源无需修改。\n> - **测试版提醒**：反馈请附「运行日志 → 导出日志文件」。\n\n> ⚠️ **本应用不内置任何内容源**，首次打开是空的。请先导入至少一个源 JSON 才能看到内容。源由社区共享维护，请自行评估其合规性与内容合法性。\n\n---\n\n## ✨ 本次更新内容\n\n### 🔎 搜索重做\n\n- **不再卡顿**：多源搜索改为并发闸门（手机 4 路 / 桌面 6 路）加 120ms 结果合并节流，源多时不再一次性把 CPU / 内存打满，列表也不再每来一个源就整表重排。\n- **结果合并**：跨页跨源按条目去重、重复项合并来源（可追溯到来自哪些源）；排序按「作品 > 作者 > 标签」分档，选中字段命中会置顶，同分按来源数与并入顺序；默认 1000 条上限，按分值 / 来源数 / 时间淘汰，本地条目不会被淘汰。\n- **书源搜索分页**：书源按 `{{page}}` 模板参与翻页（此前恒被判为不可翻页，只取第 1 页）；追加页「非空但全部重复」时自动把该源移出可翻页集合，避免触底反复拉同一页。\n- **失败可见**：某个源失败不再伪装成「没有结果」，提示条可点开查看源名与失败原因（可复制），全部失败时有独立空态。\n\n### 🩺 源可用性检测（新增）\n\n- 总源管理页新增「检测可用性」：按当前分类对启用的源逐个发起一次真实搜索，并发 4、过程可停止，结论以徽章留在源行并跨重启保留。\n- 三态判定：**可用**（含延迟）/ **可达但无结果** / **不可用**（超时、需源站验证、解析异常）。\n- **失败源批量清理**：按原因分组报告，组头与逐项均可勾选，一键禁用或删除（删除需二次确认并清除检测记录）；取消后未测的源不会拿历史结论去禁用。\n- 源行新增通用徽章槽与「检测可用性」菜单项，检测结果单源订阅，批量刷新不整页重建。\n\n### 🧩 书源引擎：rc 前的最后一批对齐\n\n- **字符集**：新增 Shift_JIS / EUC-JP / EUC-KR / CP949 纯 Dart 编解码，Java 别名齐全，不可映射字符写 `?`，坏字节替换后继续解码，不再整页乱码。\n- **jsoup**：补齐 `:hasText` / `:containsWholeText` / `:matchText` 等文本伪类，修正 `:empty` 判定；HTML5 无分号实体与 `&nbsp;` 按基准处理，空元素不再输出闭合标签；解析结果补 `html/body` 外壳并打散游离表格标签；DOM 写操作（text / tagName / removeAttr / empty / replaceWith / wrap / unwrap / clone）落到真实节点。\n- **ECDSA**：支持 prime256v1 / secp384r1 / secp521r1 / secp256k1 / prime192v1 的签名与验签，PKCS#8 / SEC1 私钥、X.509 公钥与 DER 编解码，未知曲线或算法明确抛错。\n- **重放顺序**：按脚本调用顺序分段结算（ajax / WebView / 交互式），`initUrl` 之前发出的请求按基准保留并结算；重放期冻结时间锚点，带时间戳签名的源不再每轮变键、能收敛。\n- **变量**：源变量以整段字符串为权威（键级读写与整段互通），书级大变量按 10000 字符阈值分流，登录信息 Map 补齐 `size/clear/putAll/keySet/values/entrySet` 等方法面。\n- **网络与缓存**：`get/post/head` 对 HTTP 错误抛异常（不再静默返回空正文）；HEAD 探测继承已解析请求身份（鉴权头、重试、字符集）；Cookie 的 Secure / Path / 过期与会话分层；脚本缓存单源 256 条 / 1MiB 上界并淘汰最旧；图片缓存键按书 / 章节隔离，图片解码改结构化字节通道。\n- **导入与规则**：导入宽松化，目录 / 进度 / 缓存顺序对齐；meta 声明按标签顺序解析，位置伪类逐段生效；布尔字段区分缺失与显式非法值；Book 类型只换媒体位、分组按数字语义。\n\n### 🖥 界面与内嵌页\n\n- **源内嵌页面 JS 桥**：书源正文里的内嵌图标可以打开站点自带 HTML，页面里的脚本调用会回到书源引擎的同一作用域求值（复用已绑定的脚本环境与确定性重放），段评这类页面不再空白。\n- **鸿蒙内嵌页排版**：修复「桌面大页面 / 扁平不可选」，面板按组件宽排版，高度与圆角读源声明并对齐 MD3。\n- **设置作用域提示**：漫画 / 小说设置面板加「只对当前作品生效」提示，播放器在「重置该视频设置」条目上说明适用范围，入口文案统一为「全局默认：」。\n- **阅读选区工具条**：横滑性能优化（隔离层放到滚动视图外层），段评入口前移，无需滑动即可看到。\n- **源失败展示统一**：搜索与发现在出错时统一为「加载失败 + 源名·首因 + 详情 + 重试」。\n- **其他**：源列表年龄分级改为名称前色点；桌面卡片去重，年龄限制下不再露出成人内容；崩溃日志附崩溃前运行日志并镜像原生闪退现场。\n\n### 🐛 其他修复\n\n- 鸿蒙上详情页章节解析改为分批让出主线程，修复长时间解析被系统判定阻塞而强杀；源列表搜索框输入后不再自动收起键盘；检测停止即时生效；本地条目删除区分「删除记录」与「删除文件」；渐进目录批次按章节地址合并，迟到的旧批次不再覆盖终稿；主播放列表不再把变体地址当正文。\n\n### 🧪 测试与限制\n\n- 新增搜索合并 / 并发闸门 / 检测 / 重放顺序 / 字符集 / 解析对拍等测试；`dart analyze lib` 0 error。\n- 少数字符集（Shift_JIS 按 Windows-31J 近似）与 Java 能力仍是有意差异；WebView / 内嵌页路径需真机验证；`flutter_js` 对纯计算死循环无中断句柄。\n\n---\n\n## ⬆️ 安装与升级\n\n- 本版是分支测试版，Android / Windows / Linux / macOS / iOS / 鸿蒙产物发布在同一个预发布 Release 下。\n- 沿用同一签名密钥，可直接覆盖安装。鸿蒙 HAP 不带签名，需自行签名后侧载。\n\n## 📄 免责声明\n\n- NexHub 不内置任何内容源，所有内容均来自你自行导入的「源」；请在导入前自行确认来源的合法性与安全性，使用产生的风险由用户自行承担。\n\n---\n\n## English\n\n# NexHub v4.0.0-beta.6 (pre-release)\n\n> All-in-one media aggregator (anime / manga / novels / video) — Source-as-Plugin · co-created community.\n\n---\n\n## The sixth 4.0 test build\n\nbeta.6 builds on beta.5: a **search overhaul** (multi-source result merging, ranking, paging and stall control) plus **source availability probing** (batch probe with failed-source cleanup), while the book-source engine tightens charsets, jsoup, ECDSA, replay ordering and variable semantics. 60 commits since v4.0.0-beta.5.\n\n> - **Still built from the `feature/legado-booksource-compat` branch**, not merged into main; version v4.0.0-beta.6.\n> - **Compatibility**: existing sources, bookshelves / favorites / reading progress are unaffected; engine changes are semantic alignment, so old sources need no edits.\n> - **Beta note**: when reporting, attach Runtime Log → Export log file.\n\n> ⚠️ **This app ships with no content sources.** It is empty on first launch. Import at least one source JSON before you can see anything. Sources are shared by the community; assess their compliance and legality yourself.\n\n---\n\n## ✨ What's new\n\n### 🔎 Search overhaul\n\n- **No more stalls**: multi-source search now uses a concurrency gate (4 lanes on mobile, 6 on desktop) plus 120 ms result-merge throttling, so a large source list no longer spikes CPU or memory and the list is not re-sorted for every arriving source.\n- **Result merging**: entries are deduplicated across pages and sources, duplicates merge their origins (traceable to which sources returned them); ranking is tiered by work > author > tag, a hit on the selected field pins results to the top, ties fall back to origin count and merge order; a 1000-entry cap evicts by score / origin count / recency, and local entries are never evicted.\n- **Book-source search paging**: book sources now take part in paging via `{{page}}` templates (previously judged non-pageable and only page 1 was fetched); when an appended page is non-empty but entirely duplicates, that source leaves the pageable set so it cannot loop on the same page.\n- **Visible failures**: a failing source no longer masquerades as \"no results\" — the banner opens a list of source names and reasons (selectable text), and a distinct empty state covers the all-failed case.\n\n### 🩺 Source availability probe (new)\n\n- The source manager gained \"Probe availability\": enabled sources in the current category each run one real search, 4 concurrent, stoppable at any time; verdicts stay as badges on source rows and survive restarts.\n- Three states: **available** (with latency) / **reachable but empty** / **unavailable** (timeout, site verification required, parse error).\n- **Batch cleanup of failed sources**: failures are grouped by reason; group headers and individual rows can be selected, then disabled or deleted in one go (deletion asks for confirmation and clears probe records); sources left untested after cancelling are never disabled based on past results.\n- Source rows gained a generic badge slot and a \"Probe availability\" menu item; results subscribe per source so batch refreshes do not rebuild the whole page.\n\n### 🧩 Book-source engine: the last alignment pass before RC\n\n- **Charsets**: Shift_JIS / EUC-JP / EUC-KR / CP949 codecs (pure Dart) with Java aliases; unmappable characters become `?` and bad bytes are replaced before continuing, so pages no longer turn into garbage.\n- **jsoup**: `:hasText` / `:containsWholeText` / `:matchText` text pseudo-classes added and `:empty` corrected; HTML5 semicolon-less entities and `&nbsp;` follow the reference semantics; empty elements no longer emit closing tags; parsed documents gain `html/body` wrappers and stray table tags are unwrapped; DOM writes (text / tagName / removeAttr / empty / replaceWith / wrap / unwrap / clone) apply to real nodes.\n- **ECDSA**: signing and verification for prime256v1 / secp384r1 / secp521r1 / secp256k1 / prime192v1 with PKCS#8 / SEC1 private keys, X.509 public keys and DER encoding; unknown curves or algorithms throw explicitly.\n- **Replay order**: replay settles in script call order across ajax / WebView / interactive steps; requests issued before `initUrl` are kept and settled per the reference; the replay clock is frozen so signature-bearing sources stop generating a new request key every round and converge.\n- **Variables**: source variables use the whole-string form as the authority (key-level reads/writes interoperate with the whole string), book-level big variables split at a 10000-character threshold, and the login-info Map gained `size / clear / putAll / keySet / values / entrySet` and friends.\n- **Network and cache**: `get/post/head` throw on HTTP errors instead of returning an empty body; HEAD probing inherits the resolved request identity (auth headers, retry, charset); Cookie Secure / Path / expiry and session layering; script cache capped at 256 entries / 1 MiB per source with oldest-first eviction; image cache keys are isolated per book / chapter and image decoding goes through a structured byte channel.\n- **Import and rules**: lenient imports with TOC / progress / cache ordering aligned; meta declarations parsed in tag order and positional pseudo-classes applied per segment; boolean fields distinguish missing from explicitly invalid; Book type only swaps media bits and grouping follows numeric semantics.\n\n### 🖥 UI and embedded pages\n\n- **Embedded page JS bridge**: inline icons in source content can open the site's own HTML, and scripts in that page evaluate back in the same book-source engine scope (reusing bound script globals and deterministic replay), so comment pages are no longer blank.\n- **HarmonyOS embedded page layout**: fixed \"desktop-sized page / flat and unselectable\"; panels lay out to the component width, with height and corner radius read from the source declaration and MD3 alignment.\n- **Scope hints**: comic / novel settings panels note \"applies to this work only\", the player explains scope on \"reset this video's settings\", and entry descriptions now say \"Global default:\".\n- **Selection toolbar**: horizontal scrolling performance improved (the repaint boundary moved outside the scroll view) and the comment entry moved forward so it is visible without scrolling.\n- **Unified failure display**: search and discovery failures share \"load failed + source·first cause + details + retry\".\n- **Other**: source age rating is a colour dot before the name; home widgets deduplicate and hide adult entries under age restrictions; crash logs include the runtime log preceding the crash and mirror native crash scenes.\n\n### 🐛 Other fixes\n\n- On HarmonyOS, chapter parsing on the detail page now yields the main thread in batches, fixing long parses being killed for blocking; the source-list search box no longer dismisses the keyboard after typing; probe stop takes effect immediately; local item deletion distinguishes \"delete record\" from \"delete file\"; progressive TOC batches merge by chapter URL so late old batches cannot overwrite the final version; the main playlist no longer treats variant URLs as body content.\n\n### 🧪 Tests & limits\n\n- New tests cover search merging / concurrency gate / probing / replay order / charsets / parser parity; `dart analyze lib` reports 0 errors.\n- A few charsets (Shift_JIS is treated as Windows-31J) and Java capabilities remain intentional approximations; WebView / embedded page paths need on-device verification; `flutter_js` has no interrupt handle for pure-computation loops.\n\n---\n\n## ⬆️ Install & upgrade\n\n- This is a branch test build; Android / Windows / Linux / macOS / iOS / HarmonyOS artifacts ship in the same pre-release.\n- The same signing key applies, so overwrite-install works. The HarmonyOS HAP remains unsigned and must be signed before sideloading.\n\n## 📄 Disclaimer\n\n- NexHub ships no content sources. Everything comes from sources you import yourself; verify each source's legality and safety before use. You bear the risk of using them.\n",
         "assets": [
           {
+            "name": "app-arm64-v8a-release.apk",
+            "size": 88387755,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/app-arm64-v8a-release.apk"
+          },
+          {
+            "name": "app-armeabi-v7a-release.apk",
+            "size": 84993595,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/app-armeabi-v7a-release.apk"
+          },
+          {
+            "name": "app-release.apk",
+            "size": 216733267,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/app-release.apk"
+          },
+          {
+            "name": "app-x86_64-release.apk",
+            "size": 94359537,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/app-x86_64-release.apk"
+          },
+          {
+            "name": "NexHub-ios.ipa",
+            "size": 44119107,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-ios.ipa"
+          },
+          {
+            "name": "NexHub-linux-x64.AppImage",
+            "size": 131000824,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-linux-x64.AppImage"
+          },
+          {
+            "name": "NexHub-linux-x64.deb",
+            "size": 30266388,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-linux-x64.deb"
+          },
+          {
+            "name": "NexHub-linux-x64.tar.gz",
+            "size": 37683078,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-linux-x64.tar.gz"
+          },
+          {
+            "name": "NexHub-macos.dmg",
+            "size": 84134733,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-macos.dmg"
+          },
+          {
+            "name": "NexHub-macos.zip",
+            "size": 75186467,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-macos.zip"
+          },
+          {
             "name": "NexHub-ohos-arm64-unsigned.hap",
             "size": 108725281,
             "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-ohos-arm64-unsigned.hap"
+          },
+          {
+            "name": "NexHub-setup-4.0.0-beta.6.exe",
+            "size": 49447712,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-setup-4.0.0-beta.6.exe"
+          },
+          {
+            "name": "NexHub-windows-x64.zip",
+            "size": 67744743,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.6/NexHub-windows-x64.zip"
           }
         ]
       },
@@ -1050,35 +1110,6 @@
       "forkOf": null
     },
     {
-      "id": "xuanjuan",
-      "name": "玄卷",
-      "tag": "xuanjuan",
-      "repo": "24257/novel-helper",
-      "term": "legado-branch-xuanjuan",
-      "note": "基于 Legado 定制的网文小助手。",
-      "stars": 9,
-      "sourceUpdatedAt": "2026-09-30T15:22:43Z",
-      "githubArchived": false,
-      "release": {
-        "name": "玄卷 v0.1.9",
-        "tagName": "v0.1.9",
-        "prerelease": false,
-        "publishedAt": "2026-09-30T15:34:41Z",
-        "createdAt": "2026-09-30T15:22:34Z",
-        "body": "**Full Changelog**: https://github.com/24257/novel-helper/compare/v0.1.8...v0.1.9",
-        "assets": [
-          {
-            "name": "novel-helper.apk",
-            "size": 134077162,
-            "browserDownloadUrl": "https://github.com/24257/novel-helper/releases/download/v0.1.9/novel-helper.apk"
-          }
-        ]
-      },
-      "errors": [],
-      "fork": false,
-      "forkOf": null
-    },
-    {
       "id": "eink",
       "name": "阅读E-ink",
       "tag": "eink",
@@ -1089,7 +1120,7 @@
       "gitee": "lyj09x/legado",
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
-      "stars": 8,
+      "stars": 9,
       "sourceUpdatedAt": "2026-12-05T11:21:15+08:00",
       "githubArchived": false,
       "release": {
@@ -1118,6 +1149,35 @@
         ]
       },
       "errors": []
+    },
+    {
+      "id": "xuanjuan",
+      "name": "玄卷",
+      "tag": "xuanjuan",
+      "repo": "24257/novel-helper",
+      "term": "legado-branch-xuanjuan",
+      "note": "基于 Legado 定制的网文小助手。",
+      "stars": 9,
+      "sourceUpdatedAt": "2026-09-30T15:22:43Z",
+      "githubArchived": false,
+      "release": {
+        "name": "玄卷 v0.1.9",
+        "tagName": "v0.1.9",
+        "prerelease": false,
+        "publishedAt": "2026-09-30T15:34:41Z",
+        "createdAt": "2026-09-30T15:22:34Z",
+        "body": "**Full Changelog**: https://github.com/24257/novel-helper/compare/v0.1.8...v0.1.9",
+        "assets": [
+          {
+            "name": "novel-helper.apk",
+            "size": 134077162,
+            "browserDownloadUrl": "https://github.com/24257/novel-helper/releases/download/v0.1.9/novel-helper.apk"
+          }
+        ]
+      },
+      "errors": [],
+      "fork": false,
+      "forkOf": null
     },
     {
       "id": "iyuedu",
