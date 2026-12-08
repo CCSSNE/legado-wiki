@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:40:53.094Z",
+  "generatedAt": "2026-12-08T02:10:20.695Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47357,
+      "stars": 47360,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7580,
-      "sourceUpdatedAt": "2026-12-07T07:54:31Z",
+      "stars": 7592,
+      "sourceUpdatedAt": "2026-12-07T13:34:41Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.34",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3244,
+      "stars": 3247,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2276,
+      "stars": 2277,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2153,
+      "stars": 2162,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 466,
+      "stars": 467,
       "sourceUpdatedAt": "2026-12-07T09:59:35Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 374,
+      "stars": 377,
       "sourceUpdatedAt": "2026-12-05T08:33:43Z",
       "githubArchived": false,
       "release": {
@@ -387,7 +387,7 @@
       "tag": "r",
       "repo": "refgd/legado",
       "term": "legado-branch-r",
-      "stars": 348,
+      "stars": 349,
       "sourceUpdatedAt": "2026-06-21T19:49:22Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 274,
+      "stars": 275,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 180,
+      "stars": 182,
       "sourceUpdatedAt": "2026-12-04T20:33:35Z",
       "githubArchived": false,
       "release": {
@@ -560,7 +560,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 160,
+      "stars": 161,
       "sourceUpdatedAt": "2026-12-03T18:26:21Z",
       "githubArchived": false,
       "release": {
@@ -604,7 +604,7 @@
       "repo": "ovo066/MoRead",
       "term": "legado-branch-moread",
       "note": "原生 Android 本地小说阅读器 + AI 伴读。",
-      "stars": 151,
+      "stars": 152,
       "sourceUpdatedAt": "2026-11-20T08:45:54Z",
       "githubArchived": false,
       "release": {
@@ -632,7 +632,7 @@
       "tag": "jingshiro",
       "repo": "Jingshiro/legado",
       "term": "legado-branch-jingshiro",
-      "stars": 142,
+      "stars": 143,
       "sourceUpdatedAt": "2026-09-06T09:25:49Z",
       "githubArchived": false,
       "release": {
@@ -981,35 +981,35 @@
       "term": "legado-branch-pp",
       "note": "阅读 Sigma 分支。",
       "stars": 22,
-      "sourceUpdatedAt": "2026-11-21T15:50:08Z",
+      "sourceUpdatedAt": "2026-12-07T16:34:50Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_beta_3.26.112123",
+        "name": "legado_app_beta_3.26.120800",
         "tagName": "beta",
         "prerelease": true,
-        "publishedAt": "2026-11-21T15:50:09Z",
-        "createdAt": "2026-11-21T15:50:07Z",
-        "body": "### 更新内容\n* [修复]：解决删除下载中书籍时的在途并发脏写，及目录加载期删书导致的通知栏死锁 Bug\n\n【问题背景与缺陷分析】\n此前在书籍移出书架或彻底删除时，若该书籍正处于离线缓存任务中，存在两个深层次并发缺陷：\n\n1. 正文章节下载期的“在途网络协程脏写与孤儿文件残留”：\n   - 触发链路：Book.delete() 仅执行了数据库记录清除，而未中断后台在途下载任务。\n   - 缺陷表现：并发下载池（tasks）中正在网络请求的 6 个章节协程仍会继续拉取，并在返回后调用 BookHelp.saveContent(...) 往本地磁盘写入已删书籍正文。这不仅造成无谓的网络流量与电量消耗，更导致磁盘遗留孤儿缓存文件。\n\n2. 初次缓存无本地目录时删书，引发“isLoading 状态死锁与通知栏卡死常驻”：\n   - 触发链路：初次缓存且无本地目录的书籍触发 WebBook.getChapterListAwait(book) 挂起拉取网络目录。若在此网络延迟期间用户删除了书籍，Book.delete() 会删除 books 表中对应记录。\n   - 随后网络目录返回，执行 appDb.bookChapterDao.insert(...) 时，因父表 books 记录已不存在，直接触发 SQLite 外键约束异常（SQLiteConstraintException: FOREIGN KEY constraint failed）导致协程中断。\n   - 根因命中：由于异常中断，后续本应执行的 model.addDownload(...) 被跳过，其末尾的 isLoading = false 无法执行，导致 model.isLoading 永久挂死在 true。\n   - 后果：CacheBookModel 的 onFinally() 因 isLoading == true 判定不满足，无法将该模型移出 cacheBookMap；下载服务 CacheBookService 的调度协程陷入每秒轮询，无法触发 stopSelf()，通知栏永久卡死并常驻显示“正在下载:0|等待中:0|失败:0|成功:0”。\n\n【修复机制与技术方案】\n在 Book.delete() 中精准补全针对缓存模型的响应式清理 CacheBook.cacheBookMap[bookUrl]?.stop()：\n1. 熔断在途网络协程：\n   - CacheBookModel.stop() 内部遍历 tasks.forEach { it.value.cancel() } 并清空任务队列，立刻切断正在运行的网络请求，从源头上杜绝已删书籍被落盘脏写。\n2. 强制复位状态机，破除通知栏死锁：\n   - stop() 方法显式执行 isLoading = false 与 cacheBookMap.remove(book.bookUrl)。\n   - 即使网络目录拉取稍后抛出外键异常，该模型此时早已被安全清出任务池。CacheBookService 的 startProcessJob 调度循环即时检测到 cacheBookMap.isEmpty()，顺利触发 stopSelf() 退出前台服务并销毁通知栏。\n\n【架构与稳定性考量】\n- 纯内存模型调用：相比于通过 Context 发送 IntentAction.remove，直接操作进程单例 CacheBook.cacheBookMap[bookUrl]?.stop() 具备零通信延迟与免 IPC 开销的优势，且彻底规避了 Android 12+ 在后台触发 startService 导致的 ForegroundServiceStartNotAllowedException 崩溃隐患。\n- 保证复用逻辑：维持 CacheBookModel.addDownload 内部 isStopped = false 的重置逻辑不变，确保后续其他合法下载任务的“暂停继续（Resume）”与“区间追加”能力完好如初。\n\n",
+        "publishedAt": "2026-12-07T16:34:52Z",
+        "createdAt": "2026-12-07T16:34:49Z",
+        "body": "### 更新内容\n* [修复]：移除 Test Build 工作流 run 注释中的占位模板表达式，避免工作流解析失败\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.11212317_release.apk",
-            "size": 20500305,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.11212317_release.apk"
+            "name": "legado_beta_3.26.12080023_release.apk",
+            "size": 20498861,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12080023_release.apk"
           },
           {
-            "name": "legado_beta_a_3.26.11212317_releaseA.apk",
-            "size": 20500372,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.11212317_releaseA.apk"
+            "name": "legado_beta_a_3.26.12080023_releaseA.apk",
+            "size": 20498901,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12080023_releaseA.apk"
           },
           {
-            "name": "legado_beta_plus_3.26.11212317_releaseS.apk",
-            "size": 20500367,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.11212317_releaseS.apk"
+            "name": "legado_beta_plus_3.26.12080023_releaseS.apk",
+            "size": 20498890,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12080023_releaseS.apk"
           },
           {
-            "name": "legado_beta_pp_3.26.11212317_releasePP.apk",
-            "size": 20500333,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.11212317_releasePP.apk"
+            "name": "legado_beta_pp_3.26.12080023_releasePP.apk",
+            "size": 20498935,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12080023_releasePP.apk"
           }
         ]
       },
@@ -1121,30 +1121,30 @@
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
       "stars": 9,
-      "sourceUpdatedAt": "2026-12-05T11:21:15+08:00",
+      "sourceUpdatedAt": "2026-12-07T21:47:27+08:00",
       "githubArchived": false,
       "release": {
-        "name": "阅读_E-ink_3.26.120508",
-        "tagName": "阅读_E-ink_3.26.120508",
+        "name": "阅读_E-ink_3.26.120713",
+        "tagName": "阅读_E-ink_3.26.120713",
         "prerelease": false,
-        "publishedAt": "2026-12-05T11:21:15+08:00",
-        "createdAt": "2026-12-05T11:21:15+08:00",
-        "body": "- 微读全安卓协议\r\n- 已新增微读搜索\r\n- 已新增提交想法\r\n- 已新增双端同步\r\n- 长按Ⓟ更换气泡\r\n- 增微读想法评论\r\n- 增微读正文插图\r\n- 恢复底部导航栏\r\n- 主标题长按即可\r\n- 已重构微信读书\r\n- 点击首页进度环\r\n- 已新增隐私模式\r\n- 可搜索输入密码\r\n- 当前时间为密码\r\n- 如19:16就是1916\r\n- 已大量精简优化\r\n- 已压缩应用体积",
+        "publishedAt": "2026-12-07T21:47:27+08:00",
+        "createdAt": "2026-12-07T21:47:27+08:00",
+        "body": "- 已新增微读搜索\r\n- 已新增提交想法\r\n- 已新增双端同步\r\n- 长按Ⓟ更换气泡\r\n- 增微读想法评论\r\n- 增微读正文插图\r\n- 恢复底部导航栏\r\n- 主标题长按即可\r\n- 已重构微信读书\r\n- 点击首页进度环\r\n- 已新增隐私模式\r\n- 可搜索输入密码\r\n- 当前时间为密码\r\n- 如19:16就是1916\r\n- 已大量精简优化\r\n- 已压缩应用体积",
         "assets": [
           {
-            "name": "阅读_E-ink_3.26.120508.apk",
+            "name": "阅读_E-ink_3.26.120713.apk",
             "size": 8157464,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120508/%E9%98%85%E8%AF%BB_E-ink_3.26.120508.apk"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120713/%E9%98%85%E8%AF%BB_E-ink_3.26.120713.apk"
           },
           {
-            "name": "阅读_E-ink_3.26.120508.zip",
+            "name": "阅读_E-ink_3.26.120713.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120508.zip"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120713.zip"
           },
           {
-            "name": "阅读_E-ink_3.26.120508.tar.gz",
+            "name": "阅读_E-ink_3.26.120713.tar.gz",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120508.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120713.tar.gz"
           }
         ]
       },
