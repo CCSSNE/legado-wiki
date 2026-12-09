@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:48:19.731Z",
+  "generatedAt": "2026-12-09T12:52:39.229Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47369,
+      "stars": 47367,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7614,
+      "stars": 7627,
       "sourceUpdatedAt": "2026-12-08T15:24:54Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3253,
+      "stars": 3256,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2277,
+      "stars": 2278,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2175,
+      "stars": 2179,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 468,
+      "stars": 467,
       "sourceUpdatedAt": "2026-12-08T16:19:14Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 377,
+      "stars": 378,
       "sourceUpdatedAt": "2026-12-05T08:33:43Z",
       "githubArchived": false,
       "release": {
@@ -387,7 +387,7 @@
       "tag": "r",
       "repo": "refgd/legado",
       "term": "legado-branch-r",
-      "stars": 349,
+      "stars": 350,
       "sourceUpdatedAt": "2026-06-21T19:49:22Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 276,
+      "stars": 277,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,56 +497,56 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 187,
-      "sourceUpdatedAt": "2026-12-04T20:33:35Z",
+      "stars": 191,
+      "sourceUpdatedAt": "2026-12-09T07:46:52Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.13.0",
-        "tagName": "v2.13.0",
+        "name": "v2.13.1",
+        "tagName": "v2.13.1",
         "prerelease": false,
-        "publishedAt": "2026-12-04T20:53:10Z",
-        "createdAt": "2026-12-04T20:33:33Z",
-        "body": "新增\n- 多端同步可以「打开时下载」（#31）：连接 WebDAV 网盘并开启「同步书籍文件」后，可在「下载方式」里选择。书架先显示网盘里全部的书（带云朵标记），阅读进度、划线和书单照常同步；点开哪本才下载哪本，下载时显示进度，失败可以重试，下载后可离线阅读。每台设备各自选择：新安装默认「打开时下载」，升级前已连接网盘的设备保持原来的「全部下载」。\n\n改进\n- 翻页模式的翻页动画更顺：滑动交给显卡合成，不再被翻页后的计算打断。\n- 竖排书切换为横排后，左右方向键、左右点按与鼠标滚轮按横排的阅读方向翻页；向下翻页、空格和自动翻页在从右往左翻的书里始终是下一页。\n\n修复\n- 「双语对照」开关改为每台设备各自保存，不再随设置同步到其他设备。\n\n说明\n- 还没下载的书不包含在整库备份里；发送到设备、转换为 EPUB、上传到书库前需要先打开一次完成下载。\n- 下载中点「取消」只是不进入阅读页，已开始的下载会在后台完成。\n\n验证\n- 同步、阅读与翻页的自动化测试全部通过，包括两台设备经 WebDAV 同步、打开时下载、断网后重新打开；各种格式的测试书逐本导入并打开；读者反馈回归测试通过。\n\n",
+        "publishedAt": "2026-12-09T08:10:58Z",
+        "createdAt": "2026-12-09T07:46:51Z",
+        "body": "修复\n- Windows 安装器（#32）：把安装位置改到「Program Files」这类受系统保护的文件夹时，安装器不再逐个文件报「Error opening file for writing」，也不会在点「忽略」后留下一条没有文件、无法卸载的安装记录。现在开始安装前会先检查所选文件夹能否写入，写不进去就说明原因并停止，重新运行后使用默认文件夹或换一个有写入权限的位置即可。\n\n说明\n- 轻阅在 Windows 上只为当前用户安装，不申请管理员权限，默认位置是「用户文件夹\\AppData\\Local\\LightRead」。不建议用管理员身份安装到「Program Files」，否则之后的应用内更新会写不进去。\n- 之前安装失败并留下坏记录的读者：重新运行安装程序，在「已安装」一步保留「添加/重新安装」，再把安装位置改成默认文件夹，装完后记录会恢复正常。\n- macOS 与 Linux 版本除版本号外没有变化。\n\n验证\n- 已在 Windows 上验证：没有管理员权限时安装到受保护的文件夹会给出提示且不留下安装记录；安装到普通文件夹（包括带空格的路径）正常完成。读者反馈回归测试通过。\n\n\n",
         "assets": [
           {
-            "name": "LightRead-2.13.0-1.x86_64.rpm",
-            "size": 32970333,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead-2.13.0-1.x86_64.rpm"
+            "name": "LightRead-2.13.1-1.x86_64.rpm",
+            "size": 32968085,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead-2.13.1-1.x86_64.rpm"
           },
           {
-            "name": "LightRead_2.13.0_aarch64.dmg",
-            "size": 29622886,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_aarch64.dmg"
+            "name": "LightRead_2.13.1_aarch64.dmg",
+            "size": 29625322,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead_2.13.1_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.13.0_amd64.AppImage",
-            "size": 108734968,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_amd64.AppImage"
+            "name": "LightRead_2.13.1_amd64.AppImage",
+            "size": 108718584,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead_2.13.1_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.13.0_amd64.deb",
-            "size": 32970652,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_amd64.deb"
+            "name": "LightRead_2.13.1_amd64.deb",
+            "size": 32968698,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead_2.13.1_amd64.deb"
           },
           {
-            "name": "LightRead_2.13.0_arm64-installer.exe",
-            "size": 21247230,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_arm64-installer.exe"
+            "name": "LightRead_2.13.1_arm64-installer.exe",
+            "size": 21248041,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead_2.13.1_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.13.0_x64-setup.exe",
-            "size": 22766596,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_x64-setup.exe"
+            "name": "LightRead_2.13.1_x64-setup.exe",
+            "size": 22762189,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead_2.13.1_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.13.0_x64.dmg",
-            "size": 31966422,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/LightRead_2.13.0_x64.dmg"
+            "name": "LightRead_2.13.1_x64.dmg",
+            "size": 31973578,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/LightRead_2.13.1_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 673,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.0/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.13.1/SHA256SUMS"
           }
         ]
       },
@@ -785,7 +785,7 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 94,
+      "stars": 95,
       "sourceUpdatedAt": "2026-12-06T01:33:16Z",
       "githubArchived": false,
       "release": {
@@ -946,7 +946,7 @@
       "tag": "m",
       "repo": "syq17496152/legado",
       "term": "legado-branch-m",
-      "stars": 28,
+      "stars": 29,
       "sourceUpdatedAt": "2026-12-08T14:58:18Z",
       "githubArchived": false,
       "release": {
@@ -974,57 +974,13 @@
       "forkOf": null
     },
     {
-      "id": "pp",
-      "name": "阅读PP",
-      "tag": "pp",
-      "repo": "damifan3/legadoPP",
-      "term": "legado-branch-pp",
-      "note": "阅读 Sigma 分支。",
-      "stars": 22,
-      "sourceUpdatedAt": "2026-12-07T16:34:50Z",
-      "githubArchived": false,
-      "release": {
-        "name": "legado_app_beta_3.26.120800",
-        "tagName": "beta",
-        "prerelease": true,
-        "publishedAt": "2026-12-07T16:34:52Z",
-        "createdAt": "2026-12-07T16:34:49Z",
-        "body": "### 更新内容\n* [修复]：移除 Test Build 工作流 run 注释中的占位模板表达式，避免工作流解析失败\n\n",
-        "assets": [
-          {
-            "name": "legado_beta_3.26.12080023_release.apk",
-            "size": 20498861,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12080023_release.apk"
-          },
-          {
-            "name": "legado_beta_a_3.26.12080023_releaseA.apk",
-            "size": 20498901,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12080023_releaseA.apk"
-          },
-          {
-            "name": "legado_beta_plus_3.26.12080023_releaseS.apk",
-            "size": 20498890,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12080023_releaseS.apk"
-          },
-          {
-            "name": "legado_beta_pp_3.26.12080023_releasePP.apk",
-            "size": 20498935,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12080023_releasePP.apk"
-          }
-        ]
-      },
-      "errors": [],
-      "fork": true,
-      "forkOf": "Luoyacheng/legado-E"
-    },
-    {
       "id": "sk",
       "name": "阅读 SK",
       "tag": "sk",
       "repo": "skxingyu/legado-sk",
       "term": "legado-branch-sk",
       "note": "阅读 C 分支：听书界面与体验优化，内置 Edge Next 语音引擎。",
-      "stars": 22,
+      "stars": 23,
       "sourceUpdatedAt": "2026-11-16T05:54:06Z",
       "githubArchived": false,
       "release": {
@@ -1050,6 +1006,50 @@
       "errors": [],
       "fork": false,
       "forkOf": null
+    },
+    {
+      "id": "pp",
+      "name": "阅读PP",
+      "tag": "pp",
+      "repo": "damifan3/legadoPP",
+      "term": "legado-branch-pp",
+      "note": "阅读 Sigma 分支。",
+      "stars": 22,
+      "sourceUpdatedAt": "2026-12-09T03:02:56Z",
+      "githubArchived": false,
+      "release": {
+        "name": "legado_app_beta_3.26.120910",
+        "tagName": "beta",
+        "prerelease": true,
+        "publishedAt": "2026-12-09T03:02:57Z",
+        "createdAt": "2026-12-09T03:02:55Z",
+        "body": "### 更新内容\n* [优化]：校对-长按正文选区进入编辑窗口时自动将光标置于选区之后并弹出输入法\n\n- 暴露选区终点坐标：在 ContentTextView 与 PageView 中公开 selectEnd / selectEndPos。\n- 优化选区坐标换算：在 ReadBookActivity 中新增 calcChapterPos，按 relativePagePos 定位真实 TextPage，累加列字符长度并兼容滚动模式跨页与跨章边界，分别传入显示起点 chapterPos、光标位置 cursorChapterPos 及 showSoftInput 标记。\n- 完善编辑弹窗定位与软键盘交互：在 ContentEditDialog 中配置 SOFT_INPUT_ADJUST_RESIZE，在来自长按选区时自动聚焦、将光标放置到选中内容之后并主动弹出输入法；通过 computeSelectionScrollY 保持显示起点在选区起点，并在大选区或软键盘弹出压缩高度时优先确保光标处于可视区域内。\n- 抽离纯 Kotlin 偏移与滚动计算，同时补充阅读排版实体的相关注释（非选区入口行为保持不变）。\n\n",
+        "assets": [
+          {
+            "name": "legado_beta_3.26.12091052_release.apk",
+            "size": 20499899,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12091052_release.apk"
+          },
+          {
+            "name": "legado_beta_a_3.26.12091052_releaseA.apk",
+            "size": 20499932,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12091052_releaseA.apk"
+          },
+          {
+            "name": "legado_beta_plus_3.26.12091052_releaseS.apk",
+            "size": 20499931,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12091052_releaseS.apk"
+          },
+          {
+            "name": "legado_beta_pp_3.26.12091052_releasePP.apk",
+            "size": 20499935,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12091052_releasePP.apk"
+          }
+        ]
+      },
+      "errors": [],
+      "fork": true,
+      "forkOf": "Luoyacheng/legado-E"
     },
     {
       "id": "x",
@@ -1120,31 +1120,31 @@
       "gitee": "lyj09x/legado",
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
-      "stars": 9,
-      "sourceUpdatedAt": "2026-12-09T00:55:24+08:00",
+      "stars": 10,
+      "sourceUpdatedAt": "2026-12-09T14:15:22+08:00",
       "githubArchived": false,
       "release": {
-        "name": "阅读_E-ink_3.26.120901",
-        "tagName": "阅读_E-ink_3.26.120901",
+        "name": "阅读_E-ink_3.26.120911",
+        "tagName": "阅读_E-ink_3.26.120911",
         "prerelease": false,
-        "publishedAt": "2026-12-09T00:55:24+08:00",
-        "createdAt": "2026-12-09T00:55:24+08:00",
-        "body": "- 已重构漫画逻辑\r\n- 重构左右和滚动\r\n- 漫画加点击区域",
+        "publishedAt": "2026-12-09T14:15:22+08:00",
+        "createdAt": "2026-12-09T14:15:22+08:00",
+        "body": "- 已重构漫画逻辑\r\n- 重构左右和滚动\r\n- 漫画加点击区域\r\n- 修复漫画翻跳页",
         "assets": [
           {
-            "name": "阅读_E-ink_3.26.120901.apk",
+            "name": "阅读_E-ink_3.26.120911.apk",
             "size": 8169808,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120901/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.apk"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120911/%E9%98%85%E8%AF%BB_E-ink_3.26.120911.apk"
           },
           {
-            "name": "阅读_E-ink_3.26.120901.zip",
+            "name": "阅读_E-ink_3.26.120911.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.zip"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120911.zip"
           },
           {
-            "name": "阅读_E-ink_3.26.120901.tar.gz",
+            "name": "阅读_E-ink_3.26.120911.tar.gz",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120911.tar.gz"
           }
         ]
       },
