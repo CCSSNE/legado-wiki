@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:21:19.158Z",
+  "generatedAt": "2026-12-09T00:48:19.731Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 238,
+      "stars": 239,
       "sourceUpdatedAt": "2026-12-01T03:35:18Z",
       "githubArchived": false,
       "release": {
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 88,
+          "stars": 89,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47362,
+      "stars": 47369,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7604,
-      "sourceUpdatedAt": "2026-12-07T13:34:41Z",
+      "stars": 7614,
+      "sourceUpdatedAt": "2026-12-08T15:24:54Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.34",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3250,
+      "stars": 3253,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2170,
+      "stars": 2175,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -282,65 +282,65 @@
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
       "stars": 468,
-      "sourceUpdatedAt": "2026-12-07T09:59:35Z",
+      "sourceUpdatedAt": "2026-12-08T16:19:14Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.120717",
-        "tagName": "beta-3.26.120717",
+        "name": "legado_app_3.26.120900",
+        "tagName": "beta-3.26.120900",
         "prerelease": true,
-        "publishedAt": "2026-12-07T09:59:36Z",
-        "createdAt": "2026-12-07T08:32:48Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\nMerge pull request #414 from livelazily/fix/read-multiwindow-top-inset\n\nfix(阅读): 修复悬浮小窗及恢复全屏后正文顶行重叠的问题\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **1** 个 PR、**1** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.120523...a6608a9`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.120523...a6608a932202e430f2314e167b797adee7cb8544)\n> 已忽略 1 条合并提交。\n\n#### 📌 PR 一览\n\n| PR | 标题 | 贡献者 |\n| --- | --- | --- |\n| [#414](https://github.com/Suml-1/Legado_Max/pull/414) | fix(阅读): 修复悬浮小窗及恢复全屏后正文顶行重叠的问题 | [@livelazily](https://github.com/livelazily) |\n\n#### 👤 按贡献者查看\n\n##### [@livelazily](https://github.com/livelazily) — 1 个提交 · 1 个 PR\n\n**PR**\n\n- [#414](https://github.com/Suml-1/Legado_Max/pull/414) fix(阅读): 修复悬浮小窗及恢复全屏后正文顶行重叠的问题\n\n**提交记录**\n\n- [`112c6c0`](https://github.com/Suml-1/Legado_Max/commit/112c6c08981c332f9fb88d563b156b41f0c5c398) fix(阅读): 修复悬浮小窗及恢复全屏后正文顶行重叠的问题\n\n",
+        "publishedAt": "2026-12-08T16:19:15Z",
+        "createdAt": "2026-12-08T15:58:38Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* chore(网络): 升级 Cronet 到 143.0.7499.203\n* feat(阅读记录): 阅读日历新增日/周/月/年统计周期选择\n* style(阅读记录): 日历统计卡片时长改为可换行显示\n* fix(缓存): 离线缓存页恢复显示本地书籍\n* fix(导出): TXT 导出图片的章节目录前缀序号改为 1 起编号\n* feat(书源/订阅源/净化规则): 管理列表分组名改小字独立成行\n* fix(书源/订阅源/净化规则): 开关与图标改为与名称行垂直居中对齐\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**7** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.120717...377f6ac`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.120717...377f6acbe26098e242289c89cb1f04db0ff1f4d9)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### [@Suml-1](https://github.com/Suml-1) — 7 个提交\n\n**提交记录**\n\n- [`8450fcd`](https://github.com/Suml-1/Legado_Max/commit/8450fcd92053d87dfdb6c6a294501fde54050570) chore(网络): 升级 Cronet 到 143.0.7499.203\n- [`29e4b35`](https://github.com/Suml-1/Legado_Max/commit/29e4b35720b7e9df40d4c6c51c501417b5886630) feat(阅读记录): 阅读日历新增日/周/月/年统计周期选择\n- [`3ead6d1`](https://github.com/Suml-1/Legado_Max/commit/3ead6d1affb02e5edf206848d44921b93f717a5c) style(阅读记录): 日历统计卡片时长改为可换行显示\n- [`e34d821`](https://github.com/Suml-1/Legado_Max/commit/e34d821b613dbb9429f7c060437521e182434df1) fix(缓存): 离线缓存页恢复显示本地书籍\n- [`541f817`](https://github.com/Suml-1/Legado_Max/commit/541f81789f320cace85e38d995eb59a050488ac6) fix(导出): TXT 导出图片的章节目录前缀序号改为 1 起编号\n- [`f8f9b5c`](https://github.com/Suml-1/Legado_Max/commit/f8f9b5ca570929339e009731f72ca4aaad95a885) feat(书源/订阅源/净化规则): 管理列表分组名改小字独立成行\n- [`377f6ac`](https://github.com/Suml-1/Legado_Max/commit/377f6acbe26098e242289c89cb1f04db0ff1f4d9) fix(书源/订阅源/净化规则): 开关与图标改为与名称行垂直居中对齐\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.120717_release_arm64-v8a.apk",
-            "size": 23728331,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_beta_3.26.120717_release_arm64-v8a.apk"
+            "name": "legado_beta_3.26.120900_release_arm64-v8a.apk",
+            "size": 23749690,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_beta_3.26.120900_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.120717_release_armeabi-v7a.apk",
-            "size": 23087984,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_beta_3.26.120717_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.26.120900_release_armeabi-v7a.apk",
+            "size": 23109335,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_beta_3.26.120900_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.120717_release_universal.apk",
-            "size": 31743155,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_beta_3.26.120717_release_universal.apk"
+            "name": "legado_beta_3.26.120900_release_universal.apk",
+            "size": 31764515,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_beta_3.26.120900_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.120717_legacy_arm64-v8a.apk",
-            "size": 23728318,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_compat_3.26.120717_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.26.120900_legacy_arm64-v8a.apk",
+            "size": 23749662,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_compat_3.26.120900_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.120717_legacy_armeabi-v7a.apk",
-            "size": 23087967,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_compat_3.26.120717_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.26.120900_legacy_armeabi-v7a.apk",
+            "size": 23109312,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_compat_3.26.120900_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.120717_legacy_universal.apk",
-            "size": 31743147,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_compat_3.26.120717_legacy_universal.apk"
+            "name": "legado_compat_3.26.120900_legacy_universal.apk",
+            "size": 31764483,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_compat_3.26.120900_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.120717_releaseS_arm64-v8a.apk",
-            "size": 23728332,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_plus_3.26.120717_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.26.120900_releaseS_arm64-v8a.apk",
+            "size": 23749690,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_plus_3.26.120900_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.120717_releaseS_armeabi-v7a.apk",
-            "size": 23087978,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_plus_3.26.120717_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.26.120900_releaseS_armeabi-v7a.apk",
+            "size": 23109341,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_plus_3.26.120900_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.120717_releaseS_universal.apk",
-            "size": 31743168,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_plus_3.26.120717_releaseS_universal.apk"
+            "name": "legado_plus_3.26.120900_releaseS_universal.apk",
+            "size": 31764523,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_plus_3.26.120900_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.120717_universal.apk",
-            "size": 71009028,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120717/legado_z_debug_3.26.120717_universal.apk"
+            "name": "legado_z_debug_3.26.120900_universal.apk",
+            "size": 71079577,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_z_debug_3.26.120900_universal.apk"
           }
         ]
       },
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 275,
+      "stars": 276,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 186,
+      "stars": 187,
       "sourceUpdatedAt": "2026-12-04T20:33:35Z",
       "githubArchived": false,
       "release": {
@@ -947,25 +947,25 @@
       "repo": "syq17496152/legado",
       "term": "legado-branch-m",
       "stars": 28,
-      "sourceUpdatedAt": "2026-11-14T17:06:20Z",
+      "sourceUpdatedAt": "2026-12-08T14:58:18Z",
       "githubArchived": false,
       "release": {
-        "name": "3.26.111500",
-        "tagName": "3.26.111500",
+        "name": "3.26.120822",
+        "tagName": "3.26.120822",
         "prerelease": false,
-        "publishedAt": "2026-11-14T17:25:23Z",
-        "createdAt": "2026-11-14T16:28:02Z",
-        "body": "3.26.111121 → 3.26.111500\n\n### 新增\n- 全盘文件访问引导与多目录授权，可直接读任意目录\n\n### 优化\n- 移动网络下也会提前缓存，可在播放设置关闭\n- 播完可立即续播，不用再等 3 秒（播放设置可开）\n- 预载前先确认真的在看（实播 15 秒），减少无效抢网\n- 高倍速播放时优先保证播放流畅，缓存主动让出带宽\n- 看视频时持续把整集缓存到本地，不再缓冲一会就停\n- 进度条灰条显示真实就绪范围，一眼看出缓冲进度\n- 缓冲按轮推进并实时刷新，长时间预取不再像卡住\n- 视频按网速自动调档预取，整集缓存在本地，播放更流畅\n- 播完 3 秒倒计时可取消，下一集提前缓存\n\n### 修复\n- 沉浸模式底部缓冲进度条来回跳的问题\n- 修复部分视频（fMP4/多码率/分片共用文件）完全不预缓冲\n- 直播误判导致视频不缓存的问题\n- 修复直链视频提前缓存不生效的问题\n- 修复缓冲进度条来回跳，直链也显示已缓存进度\n- 直播播放中不再因清单缓存中断\n- 搜索输入帮助层不再遮挡搜索结果\n- 新建书源不再打开空白页\n- 备份导出选系统文件夹不再失败\n- 内存紧张时主动降载，减少后台被杀",
+        "publishedAt": "2026-12-08T14:58:19Z",
+        "createdAt": "2026-12-08T14:24:34Z",
+        "body": "3.26.111500 → 3.26.120822\n\n### 新增\n- Web 与 MCP 新增免鉴权直连开关，默认关闭，可一键恢复鉴权\n- 发现与订阅文件夹支持拖拽排序，拖到边缘插入、中心合并\n- 书架文件夹、成员与根页书籍可按手动顺序排序\n- 拖拽时显示插入位置、边缘自动滚动，松手弹性归位\n- 排序支持 5 秒内一键撤销\n- 文件夹封面改用缩略图缓存，滚动更省内存\n- 文件夹内成员可长按拖拽排序\n- 本地漫画支持导入 .cbz 文件\n- 书架搜索支持中文全文索引，命中更准\n- 隐藏分组后，其书籍在全部与搜索结果中一并隐藏\n- 视频超分（实验）：低分辨率视频可实时提升画质，默认关闭\n- 回收站支持批量移入书源、订阅与规则，按分类查看\n- 回收站设置移到页内右上角，我的新增一级入口\n- 移入回收站后可一键撤销\n- 回收站内书源与订阅源可直接编辑调试\n- 回收站支持搜索排序，还原冲突可覆盖或保留两者\n- 移入前提示被引用书籍数与文章删除风险\n- 规则回收站永久保存，支持按类型筛选\n- 书源、订阅与各类规则都可手动移入回收站\n- 我的页搜索可直达精准管理与回收站\n- 字体支持导入字体包，导入前逐个检测可用性\n- 字体列表显示家族名并支持 TTC，打开即列出本地字体\n- 书架、订阅与发现的桌面文件夹统一为正方形格子\n- 文件夹改为整页展开面板，顶部可关闭\n- 拖拽时原位半透明、可落点高亮，松手后可一键撤销\n- 可拖入空文件夹并合并，单本书只移动自身\n- 同名分组不再互相覆盖\n- 发现页现代模式也默认显示桌面文件夹\n- 书架空分组也会显示为文件夹\n- 订阅搜索的筛选范围跟随当前布局\n- 播放页新增播放统计浮层，默认关闭\n- Web 服务端口被占用时自动改用下一个可用端口\n- 关于页重做，集中展示产品定位与版本信息\n- 我的页指标可直达对应页面，新增阅读统计入口\n- 帮助入口改为可检索的帮助目录\n- 阅读设置新增高级折叠区，常用项保持常显\n- 阅读背景新增 OLED 纯黑开关\n- 新增慢图超时与重试开关，默认关闭\n- 精确管理集中日志悬浮球、规则回收站与调试工具\n- AI 设置按职责重新分区，位置更集中\n- 主题、顶栏、底栏、封面图集与气泡合并为一个管理页\n- 调试面板新增登录校验与视频探针\n- 订阅源支持用单个 JS 文件编写，可导入与编辑\n- JS 书源可实现章节段评与点击事件接管\n- 传统播放页可上下拖动调整画面与详情比例\n- 播放页简介默认 3 行，点击展开全文\n- 选集标题固定，集数单独滚动，每行改为 6 格\n- 选集标出本机无法播放的集，换线路后可恢复\n- 播放设置新增优先使用 DRM 开关，默认关闭\n- 播放器记住音量与静音状态\n- 搜索结果可按字数与分类关键词筛选\n- 选集以淡字标出已看集数\n- 阅读菜单新增本章段评\n- 自动追更只补最近 72 小时更新，单次最多 5 章\n- 单个设置项损坏时只重置该项\n- 正文插图新增超时与重试保护，默认关闭\n- 播放器新增锁定屏幕，防止误触\n- 传统播放页信息区改为卡片样式\n- 加密视频可正常播放，密钥仅保留在内存\n- 播放失败可一键导出脱敏诊断\n- 发现页翻页支持按参数自动拼接页码\n- 段评气泡只保留文字与站内链接\n- 日志中心可按模块筛选并实时刷新，敏感值默认隐藏\n- 新增统一的翻页设置页\n- 新增资源中心，集中查看主题与阅读模板\n- 阅读预设可导出为资源包分享\n- 听书切回上次进度可直接续播\n- AI 提案可否决并记忆 7 天\n- 阅读页可叠加 AI 校对，结果可回退\n- AI 花费可设每日与单书预算，超限先确认\n- 追更书籍刷新后自动缓存新章\n- 下一章遇未购 VIP 自动跳过\n- 换源前核对目录，避免换到同名异书\n- 内存紧张时优先保证当前页阅读\n- 定时任务支持断点续跑\n- 缓存管理支持多选批量清理并重算字数\n- 定时任务只在执行期间占用唤醒锁\n- 网页登录改为独立窗口，完成后自动交回\n- 支持导入 HTML 与 Markdown 本地书，自动转换为 EPUB\n- 阅读页可直接重新导入当前书的书源\n- 选中菜单可拖拽调整显示顺序\n- 阅读样式可存为预设并一键切换\n- 圆角屏上阅读页四角与屏幕一致\n- 换封面可按书源分组筛选范围\n- 高亮可设置背景图并调整填充与外扩\n- 仿真翻页支持快速轻扫，松手回弹更自然\n- 漫画缺图时自动到其它书源补齐该章\n- 新增段落阅读模式，滚动阅读更接近网页\n- 登录页可选限制跨站请求携带登录信息\n- 漫画超长单页可分条加载，翻页更省内存\n- 高亮规则可单独设置夜间配色\n- 正文自动清理页码与下一页等噪音，可关\n- 阅读菜单可开启标题段评图，默认关\n\n### 优化\n- 在线视频缓冲更快、播放中卡顿明显减少（预取保底码率、卡顿不停预取、取消卡顿降档\n- 全局搜索框圆角统一，颜色跟随主题\n- 新增弹性内存治理，图片与缓存按压力收缩，压力解除自动恢复\n- 朗读、HLS 下载与投屏的峰值内存下降，能力不受影响\n- 免鉴权模式下不再受限流影响，并拒绝外部跨源写入\n- 装扮中心首屏更紧凑，当前装扮与套装一屏可见\n- 资源中心新增统计概览、搜索与分类筛选\n- 订阅多源文章换源更可靠，阅读中也能继续换源\n- 订阅源管理页移除导入与导出 OPML 入口\n- 首次安装自动应用一套默认外观\n- 阅读菜单的正文处理收为二级菜单\n- 背景透明度说明改为百分比更直观\n- 主题页分区更清晰，页面模板入口统一\n- 墨水屏翻页改为全刷，减少残影\n- 字体导入上限 30 个，超出会提示\n- 播放页信息区去掉卡片边框，边距更统一\n\n### 修复\n- 带登录的书源与订阅源点击登录不再一闪即退\n- 登录页顶栏按钮不再被状态栏遮挡，样式跟随主题\n- 设置开关整行可点，读屏按开关语义播报名称与状态\n- 阅读页返回与关闭按钮补充读屏名称\n- 浅色强调色下自动选用对比度更高的字色\n- 投屏适配 Android 17 网络权限，弱网建连放宽到 8 秒\n- 投屏先解析真实视频地址，缓存按堆收敛，控制地址异常可读报错\n- 字典、正文与目录遇空响应时按空内容处理\n- 导出范围为空或含非法章节时给出明确提示\n- MCP 批量删除超过三项需手机端确认，危险工具必须先确认\n- Web 参数非法返回参数错误，限流兼容回拨与未授权请求\n- 缓存列表拷贝移出全局锁，读取后仍按 TTL 失效，删前停批量任务\n- 字号切换与重排自动接管，翻章不再串进度，目录刷新重新锚定\n- 换书时书目与进度一起切换，旧进度不再覆盖新书\n- 书源空段与畸形正则不再中断解析，删除文件限制越界\n- 备份成功后更新时间，云端下载校验书籍身份，失败回滚配额\n- 订阅相对封面补全为绝对地址，并发配置异常时兜底\n- 视频分页取消不再卡住，退出结算进度，下载续传防写坏\n- 听书切章不再误判缓存，朗读越界收敛，TTS 错误页不当音频\n- AI 停止生成不再继续请求，超长消息按预算截断\n- 自动任务开启后可正常排程，Cookie 回写不再丢令牌\n- 书架更新队列不再丢书，搜索通配符修正\n- EPUB 缓存失效与损坏降级，修复错章与残章\n- 本地书原子写入，TXT 分章按字符边界截断\n- 漫画切书后旧图不再串到新书，阅读统计不再丢增量\n- 封面集合并发增删不再互相覆盖，图标缓存不再阻塞请求\n- 导入超大文件增加大小上限并明确报错，阅读问 AI 不再并入旧对话\n- 视频播放历史保留 30 天\n- 玻璃背景主题下文件夹面板不再透底\n- 自动缓存只在书籍确有新增章节时触发\n- 阅读时长按系统时间校验，回拨不再产生负值\n- 发现页右上角改为文件夹与列表一键切换\n- 切换图标随视图变化并跟随主题色\n- 书源详情返回后回到来源文件夹\n- 文件夹模式禁用下拉刷新，进入更流畅\n- 损坏字体自动回落系统字体并记录日志\n- 带 BOM 的 Markdown 导入不再丢失首章\n- 书架文件夹补齐内置分组，内置分组只读\n- 发现文件夹点击书源可进入分类详情并返回文件夹\n- 文件夹缩略图内的小图标圆角收敛\n- 视频沉浸模式移除重复的倍速按钮\n- 长按文件夹可改名、换封面或删除\n- 长按书籍、书源或订阅源恢复原菜单操作\n- 订阅源文件夹内的图标不再被放大\n- 视频多线路目录不再丢失后续线路，空白线路名显示为线路N\n- 标签去重不再受语言影响，带空格的标签可正常勾选\n- 带前导零的编号按数值排序，第7章排在第8章前\n- 正文不再残留含尖括号的 HTML 注释\n- 段评气泡模板中斜杠写法的事件处理器不再绕过校验\n- 音频与视频文件可用正确的应用打开\n- 大目录按大小或时间排序时不再偶发错乱\n- 负步长的目录区间不再漏掉中间条目\n- 多段规则合并时不再因分隔符空白丢失结果\n- 缓存清理只统计真正删除的条目，失败会重试\n- WebDAV 服务器使用默认命名空间时目录不再显示为空\n- 登录页地址含用户名时不再误判为跨域\n- 替换规则导入时单条格式错误不再导致整批丢失\n- 字体反爬字库异常时不再导致整章解析失败\n- 存储统计遇到异常文件大小时不再崩溃\n- 损坏的 MOBI 书籍不再把非正文内容当正文\n- S3 云备份可自动识别区域，特殊字符文件名不再签名失败\n- 拖拽与撤销后立即显示最新结果，无需重启\n- 无 GMS 设备启动时不再误记崩溃日志\n- 书源里写错的正则不再让播放页嗅探崩溃\n- 书源链接参数编码修正，非拉丁文字搜索不再失效\n- 书源 JS 的网址处理与浏览器一致，规则不再整条失败\n- 旧版朗读引擎配置可正确显示与使用\n- EPUB 感叹号后带空格的 important 样式正常生效\n- EPUB 括号与引号内的逗号不再切错选择器\n- EPUB 字体地址按远程地址处理，不再导入失败\n- 付费章节连续跳过后正确停在免费章\n- 换源预览不再把双重转义显示成标签\n- 只有 3 字节 BOM 的文件不再把 BOM 当正文\n- 段评气泡改为紧跟段落文字显示，旧缓存无需清理\n- 点段评气泡总能打开段评，不再被误判成翻页\n- 段评弹窗配色跟随阅读背景与夜间模式\n- 切章后立即退到后台，正文与漫画继续加载\n- 网络重试只针对服务端错误，404 等不再重放\n- 目录加载被取消后不再持续提示获取失败\n- 自定义朗读的跨域跳转不再携带请求头与密钥\n- 视频下载转 mp4 时先校验再替换，不再留下花屏文件\n- 播放器锁定后不再上下滑动切集\n- 播放器锁按钮图标与状态一致\n- 移除视频全局入口等重复入口\n- 选集分组标签与真实集号对应\n- 不支持 DRM 的设备改为本地解密后播放\n- 加密视频在部分机型上可正常播放与拖动\n- 切换播放器布局不再偶发闪退\n- 默认静音按设置生效，换集沿用当前选择\n- 传统布局选集入口统一为一处\n- 沉浸式锁按钮更容易点中且不会自动隐藏\n- 锁定后按钮显示为解锁图标\n- 锁定后播放器底栏一并隐藏，避免误触\n- 短剧发现与搜索不再因缺少加密组件报错\n- 书源本地导入支持 .js 单文件\n- 取消请求不再提示服务器内部错误\n- 翻页进度合并不再频繁写库，退出不丢进度\n- 搜索结果重复条目不再导致列表崩溃\n- 仅支持 VVC 的集直接提示暂不支持\n- 播放失败重试会重新解析，不再反复用旧地址\n- 启动清理单步失败不再影响开机\n- 网络错误按类型处理，断网自动退避重试\n- 清理缓存不再误删正在阅读的章节\n- 缓存按正文、图片、音视频分档限额\n- 整本缓存的书不会被自动清理\n- 备份可一并保存阅读字体，换机后仍生效\n- 恢复书架时同一作品只保留一条\n- 同一地址的重复请求会自动合并\n- 开关正文替换后书签与划线不再错位\n- Markdown 本地书的图片与表格可正常显示\n- 登录窗口异常时自动回到内置登录\n- 定时任务闹钟被清理后 15 分钟内自动补回\n- 书源错切成两行的对白可自动接回，可关闭\n- 目录需要登录时直接给出登录入口并自动重试\n- 批量导入不再静默覆盖本机修改过的书源\n- 短时间内重复进入同一分类或订阅更快\n- 反复展开同一书源的分类不再重复读取规则\n- 低电量且未充电时暂停自动预下载\n- WebDAV 默认只接受加密地址，认证失败不清除密码\n- 网页链接改用内置浏览器打开，本地与内网地址拦截\n- 自引用模板不再导致闪退，改为明确报错\n- 登录页面不再把代理配置随请求发给目标站点\n- 定时任务之间不再串登录状态\n- 换源后手动划线不再错位\n- 反转目录后书签与阅读进度不再错位\n- Web 调试连接静置较久不再被断开\n- 同时调试多个源互不干扰\n- 切换前后台后列表刷新不再报错\n- 多个定时任务可并排执行不再互相拖延\n- 连续切集后弹幕不再越看越卡\n- 多段合并视频的进度与总时长更准确\n- 订阅内容被改动时会先确认再导入\n- 粘贴单个订阅源对象也能正常导入\n- 快速连续搜索时结果列表不再丢条\n- 网页视频全屏会自动横屏，退出还原\n- 大体积 TXT 编码识别更准，减少乱码\n- 关闭设置面板不再误恢复自动翻页\n- 高刷屏开启高刷新率后界面更顺滑\n- 阅读满设定时长后未上架的书可自动入架\n- 连续调色时页面不再反复闪重建\n- 连点切换章节不再重复加载\n- 同时播放与预载时请求头不再互相串用\n- 连续换源时不再出现旧源内容覆盖\n- 同一站点并发请求过多时自动排队，减少被限流\n- Android 15 上后台服务不再被系统限时中断\n- 备份中断或空选择不再损坏已有备份\n- 书源校验可识别固定书单与后段付费\n- 导出文件名含特殊字符不再失败\n- 章节图片缓存损坏时会自动重下\n- 断网时不再用本地进度覆盖云端进度\n- 书名含空格等特殊字符的进度可正常同步\n- 超大插图不再撑爆内存导致闪退\n- 刷新目录失败不再清空已缓存章节\n- 反复切换 MOBI 书不再出现读不出\n- 批量缓存多图章节更流畅，图片不再闪现消失\n- 仅试听不再把书自动加入书架\n- 快速切书后新书不再一直加载空白\n- 刷新目录不再把损坏缓存迁到新章节\n- 部分书源上传与表单请求不再报错\n- 视频通知栏不再显示 null\n- 损坏的 UMD 书导入不再卡死\n- 截断的 UMD 书不再显示乱码\n- 自动更新订阅不再每次启动重复下载\n- 长弹幕不再只显示最后一小段\n- 导出时个别章节失败不再中断整本\n- 字典与目录规则可生成分享口令\n- 下载管理上滑后列表内容被整片遮住\n- 订阅源分组图标点击无弹窗",
         "assets": [
           {
-            "name": "legado_miss_app_3.26.111500.apk",
-            "size": 32613870,
-            "browserDownloadUrl": "https://github.com/syq17496152/legado/releases/download/3.26.111500/legado_miss_app_3.26.111500.apk"
+            "name": "legado_miss_app_3.26.120822.apk",
+            "size": 33199787,
+            "browserDownloadUrl": "https://github.com/syq17496152/legado/releases/download/3.26.120822/legado_miss_app_3.26.120822.apk"
           },
           {
-            "name": "legado_miss_app_debug_3.26.111500.apk",
-            "size": 31131168,
-            "browserDownloadUrl": "https://github.com/syq17496152/legado/releases/download/3.26.111500/legado_miss_app_debug_3.26.111500.apk"
+            "name": "legado_miss_app_debug_3.26.120822.apk",
+            "size": 31799189,
+            "browserDownloadUrl": "https://github.com/syq17496152/legado/releases/download/3.26.120822/legado_miss_app_debug_3.26.120822.apk"
           }
         ]
       },
@@ -1121,30 +1121,30 @@
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
       "stars": 9,
-      "sourceUpdatedAt": "2026-12-07T21:47:27+08:00",
+      "sourceUpdatedAt": "2026-12-09T00:55:24+08:00",
       "githubArchived": false,
       "release": {
-        "name": "阅读_E-ink_3.26.120713",
-        "tagName": "阅读_E-ink_3.26.120713",
+        "name": "阅读_E-ink_3.26.120901",
+        "tagName": "阅读_E-ink_3.26.120901",
         "prerelease": false,
-        "publishedAt": "2026-12-07T21:47:27+08:00",
-        "createdAt": "2026-12-07T21:47:27+08:00",
-        "body": "- 已新增微读搜索\r\n- 已新增提交想法\r\n- 已新增双端同步\r\n- 长按Ⓟ更换气泡\r\n- 增微读想法评论\r\n- 增微读正文插图\r\n- 恢复底部导航栏\r\n- 主标题长按即可\r\n- 已重构微信读书\r\n- 点击首页进度环\r\n- 已新增隐私模式\r\n- 可搜索输入密码\r\n- 当前时间为密码\r\n- 如19:16就是1916\r\n- 已大量精简优化\r\n- 已压缩应用体积",
+        "publishedAt": "2026-12-09T00:55:24+08:00",
+        "createdAt": "2026-12-09T00:55:24+08:00",
+        "body": "- 已重构漫画逻辑\r\n- 重构左右和滚动\r\n- 漫画加点击区域",
         "assets": [
           {
-            "name": "阅读_E-ink_3.26.120713.apk",
-            "size": 8157464,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120713/%E9%98%85%E8%AF%BB_E-ink_3.26.120713.apk"
+            "name": "阅读_E-ink_3.26.120901.apk",
+            "size": 8169808,
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.120901/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.apk"
           },
           {
-            "name": "阅读_E-ink_3.26.120713.zip",
+            "name": "阅读_E-ink_3.26.120901.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120713.zip"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.zip"
           },
           {
-            "name": "阅读_E-ink_3.26.120713.tar.gz",
+            "name": "阅读_E-ink_3.26.120901.tar.gz",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120713.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.120901.tar.gz"
           }
         ]
       },
