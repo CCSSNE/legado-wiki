@@ -1465,9 +1465,9 @@
     "yedu": {
       "name": "夜讀",
       "repo": "bennytsai1234/Night-Reader",
-      "status": "normal",
-      "message": "正常同步",
-      "since": "2026-11-19T12:04:45.036Z",
+      "status": "error",
+      "message": "同步后的分支 SHA 验证失败",
+      "since": "2026-12-10T09:56:43.316Z",
       "backupRepo": "legado-backup/legado-yedu",
       "activeBranch": "backup/v2-2334a9869949008425524664eadd1d084859ca35",
       "events": [
@@ -1500,6 +1500,11 @@
           "at": "2026-11-19T12:04:45.036Z",
           "type": "restored",
           "message": "恢复同步；bennytsai1234/Night-Reader:beta → legado-backup/legado-yedu:backup/v2-2334a9869949008425524664eadd1d084859ca35 已同步"
+        },
+        {
+          "at": "2026-12-10T09:56:43.316Z",
+          "type": "error",
+          "message": "同步后的分支 SHA 验证失败"
         }
       ]
     },
@@ -1520,5 +1525,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-09T21:37:52.662Z"
+  "checkedAt": "2026-12-10T09:56:44.290Z"
 }
