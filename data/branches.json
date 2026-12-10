@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:52:39.229Z",
+  "generatedAt": "2026-12-10T04:14:39.478Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47367,
+      "stars": 47369,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7627,
-      "sourceUpdatedAt": "2026-12-08T15:24:54Z",
+      "stars": 7640,
+      "sourceUpdatedAt": "2026-12-09T14:54:11Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.34",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3256,
+      "stars": 3260,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2278,
+      "stars": 2279,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2179,
+      "stars": 2186,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 713,
+      "stars": 715,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -281,66 +281,66 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 467,
-      "sourceUpdatedAt": "2026-12-08T16:19:14Z",
+      "stars": 468,
+      "sourceUpdatedAt": "2026-12-09T18:06:59Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.120900",
-        "tagName": "beta-3.26.120900",
+        "name": "legado_app_3.26.121001",
+        "tagName": "beta-3.26.121001",
         "prerelease": true,
-        "publishedAt": "2026-12-08T16:19:15Z",
-        "createdAt": "2026-12-08T15:58:38Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* chore(网络): 升级 Cronet 到 143.0.7499.203\n* feat(阅读记录): 阅读日历新增日/周/月/年统计周期选择\n* style(阅读记录): 日历统计卡片时长改为可换行显示\n* fix(缓存): 离线缓存页恢复显示本地书籍\n* fix(导出): TXT 导出图片的章节目录前缀序号改为 1 起编号\n* feat(书源/订阅源/净化规则): 管理列表分组名改小字独立成行\n* fix(书源/订阅源/净化规则): 开关与图标改为与名称行垂直居中对齐\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**7** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.120717...377f6ac`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.120717...377f6acbe26098e242289c89cb1f04db0ff1f4d9)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### [@Suml-1](https://github.com/Suml-1) — 7 个提交\n\n**提交记录**\n\n- [`8450fcd`](https://github.com/Suml-1/Legado_Max/commit/8450fcd92053d87dfdb6c6a294501fde54050570) chore(网络): 升级 Cronet 到 143.0.7499.203\n- [`29e4b35`](https://github.com/Suml-1/Legado_Max/commit/29e4b35720b7e9df40d4c6c51c501417b5886630) feat(阅读记录): 阅读日历新增日/周/月/年统计周期选择\n- [`3ead6d1`](https://github.com/Suml-1/Legado_Max/commit/3ead6d1affb02e5edf206848d44921b93f717a5c) style(阅读记录): 日历统计卡片时长改为可换行显示\n- [`e34d821`](https://github.com/Suml-1/Legado_Max/commit/e34d821b613dbb9429f7c060437521e182434df1) fix(缓存): 离线缓存页恢复显示本地书籍\n- [`541f817`](https://github.com/Suml-1/Legado_Max/commit/541f81789f320cace85e38d995eb59a050488ac6) fix(导出): TXT 导出图片的章节目录前缀序号改为 1 起编号\n- [`f8f9b5c`](https://github.com/Suml-1/Legado_Max/commit/f8f9b5ca570929339e009731f72ca4aaad95a885) feat(书源/订阅源/净化规则): 管理列表分组名改小字独立成行\n- [`377f6ac`](https://github.com/Suml-1/Legado_Max/commit/377f6acbe26098e242289c89cb1f04db0ff1f4d9) fix(书源/订阅源/净化规则): 开关与图标改为与名称行垂直居中对齐\n\n",
+        "publishedAt": "2026-12-09T18:06:59Z",
+        "createdAt": "2026-12-09T17:27:40Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* style(书源/订阅源/净化规则): 收紧条目间距与名称分组间距\n* docs(MCP): 新增 MCP 服务移植方案\n* docs(MCP): 补充并行实施约定与接口契约\n* feat(MCP): 引入 MCP 协议内核与工具模块目录\n* feat(MCP): 新增 MCP 前台服务与精准管理入口\n* feat(MCP): 移植书架工具并新增标签工具与用例层\n* feat(MCP): 移植设置、订阅与发现工具\n* feat(MCP): 全量工具接入协议层并补书源与调试日志工具\n* docs(MCP): 修正工具总数口径（116→102+13=115）\n* refactor(MCP): 标签工具并入书架模块\n* feat(MCP): 管理页模块行可展开工具清单并新增帮助文档\n* docs(MCP): 新增接口手册、架构说明与用户更新日志\n* docs(MCP): 方案落地完成后归档到 docs/archive\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**13** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.120900...414d01d`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.120900...414d01dd601a188770e055eceb3a9ff860aa3376)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### [@Suml-1](https://github.com/Suml-1) — 13 个提交\n\n**提交记录**\n\n- [`fcb8fc6`](https://github.com/Suml-1/Legado_Max/commit/fcb8fc660815986022331e0f6ec2dc2f9fb6f919) style(书源/订阅源/净化规则): 收紧条目间距与名称分组间距\n- [`6beafc4`](https://github.com/Suml-1/Legado_Max/commit/6beafc48b139042f6337ae8233f519b56db8382d) docs(MCP): 新增 MCP 服务移植方案\n- [`fd5058c`](https://github.com/Suml-1/Legado_Max/commit/fd5058c752e2b271a4ccbdc5ac86d76e753d36d1) docs(MCP): 补充并行实施约定与接口契约\n- [`e54491e`](https://github.com/Suml-1/Legado_Max/commit/e54491e4542d70bea288f7028b3ef2afff313093) feat(MCP): 引入 MCP 协议内核与工具模块目录\n- [`01eff0d`](https://github.com/Suml-1/Legado_Max/commit/01eff0d7d3e5a04a90e1241570a43d083a61fd4e) feat(MCP): 新增 MCP 前台服务与精准管理入口\n- [`5d98104`](https://github.com/Suml-1/Legado_Max/commit/5d9810463e970994d010924d77b86753832b3099) feat(MCP): 移植书架工具并新增标签工具与用例层\n- [`2c958ce`](https://github.com/Suml-1/Legado_Max/commit/2c958ce02405f35642cc13cb598f81b1be23a66d) feat(MCP): 移植设置、订阅与发现工具\n- [`2292649`](https://github.com/Suml-1/Legado_Max/commit/2292649528b401c12f703ea66d236af6afb99d59) feat(MCP): 全量工具接入协议层并补书源与调试日志工具\n- [`eadc863`](https://github.com/Suml-1/Legado_Max/commit/eadc8633efca3ed3db59d26f93c8cadf7e316471) docs(MCP): 修正工具总数口径（116→102+13=115）\n- [`ba84adf`](https://github.com/Suml-1/Legado_Max/commit/ba84adfe0edb614ba0c65adec9e509f57937a4d8) refactor(MCP): 标签工具并入书架模块\n- [`c1f0c33`](https://github.com/Suml-1/Legado_Max/commit/c1f0c33d20b4fd32c9abefc201b2c666e5040cc0) feat(MCP): 管理页模块行可展开工具清单并新增帮助文档\n- [`380ba3a`](https://github.com/Suml-1/Legado_Max/commit/380ba3a6b88f7806b566ef2255c2acc2dc20412c) docs(MCP): 新增接口手册、架构说明与用户更新日志\n- [`414d01d`](https://github.com/Suml-1/Legado_Max/commit/414d01dd601a188770e055eceb3a9ff860aa3376) docs(MCP): 方案落地完成后归档到 docs/archive\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.120900_release_arm64-v8a.apk",
-            "size": 23749690,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_beta_3.26.120900_release_arm64-v8a.apk"
+            "name": "legado_beta_3.26.121001_release_arm64-v8a.apk",
+            "size": 23879388,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_beta_3.26.121001_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.120900_release_armeabi-v7a.apk",
-            "size": 23109335,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_beta_3.26.120900_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.26.121001_release_armeabi-v7a.apk",
+            "size": 23239043,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_beta_3.26.121001_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.120900_release_universal.apk",
-            "size": 31764515,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_beta_3.26.120900_release_universal.apk"
+            "name": "legado_beta_3.26.121001_release_universal.apk",
+            "size": 31894203,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_beta_3.26.121001_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.120900_legacy_arm64-v8a.apk",
-            "size": 23749662,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_compat_3.26.120900_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.26.121001_legacy_arm64-v8a.apk",
+            "size": 23879385,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_compat_3.26.121001_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.120900_legacy_armeabi-v7a.apk",
-            "size": 23109312,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_compat_3.26.120900_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.26.121001_legacy_armeabi-v7a.apk",
+            "size": 23239029,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_compat_3.26.121001_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.120900_legacy_universal.apk",
-            "size": 31764483,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_compat_3.26.120900_legacy_universal.apk"
+            "name": "legado_compat_3.26.121001_legacy_universal.apk",
+            "size": 31894205,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_compat_3.26.121001_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.120900_releaseS_arm64-v8a.apk",
-            "size": 23749690,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_plus_3.26.120900_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.26.121001_releaseS_arm64-v8a.apk",
+            "size": 23879393,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_plus_3.26.121001_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.120900_releaseS_armeabi-v7a.apk",
-            "size": 23109341,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_plus_3.26.120900_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.26.121001_releaseS_armeabi-v7a.apk",
+            "size": 23239042,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_plus_3.26.121001_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.120900_releaseS_universal.apk",
-            "size": 31764523,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_plus_3.26.120900_releaseS_universal.apk"
+            "name": "legado_plus_3.26.121001_releaseS_universal.apk",
+            "size": 31894201,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_plus_3.26.121001_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.120900_universal.apk",
-            "size": 71079577,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.120900/legado_z_debug_3.26.120900_universal.apk"
+            "name": "legado_z_debug_3.26.121001_universal.apk",
+            "size": 71389621,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121001/legado_z_debug_3.26.121001_universal.apk"
           }
         ]
       },
@@ -387,7 +387,7 @@
       "tag": "r",
       "repo": "refgd/legado",
       "term": "legado-branch-r",
-      "stars": 350,
+      "stars": 351,
       "sourceUpdatedAt": "2026-06-21T19:49:22Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 277,
+      "stars": 278,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -746,7 +746,7 @@
       "repo": "GEd520/legados",
       "term": "legado-branch-max-cichen",
       "note": "独立仓库，有自己的 APK 发布。",
-      "stars": 105,
+      "stars": 107,
       "sourceUpdatedAt": "2026-11-23T10:47:55Z",
       "githubArchived": false,
       "release": {
