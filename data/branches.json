@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:17:04.183Z",
+  "generatedAt": "2026-12-12T19:51:09.198Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 243,
+      "stars": 244,
       "sourceUpdatedAt": "2026-12-01T03:35:18Z",
       "githubArchived": false,
       "release": {
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 91,
+          "stars": 92,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47378,
+      "stars": 47381,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7670,
+      "stars": 7687,
       "sourceUpdatedAt": "2026-12-11T14:26:00Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3272,
+      "stars": 3274,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2203,
+      "stars": 2215,
       "sourceUpdatedAt": "2026-11-23T15:07:01Z",
       "githubArchived": false,
       "release": {
@@ -281,66 +281,66 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 474,
-      "sourceUpdatedAt": "2026-12-11T16:14:10Z",
+      "stars": 475,
+      "sourceUpdatedAt": "2026-12-12T11:39:59Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.121122",
-        "tagName": "beta-3.26.121122",
+        "name": "legado_app_3.26.121219",
+        "tagName": "beta-3.26.121219",
         "prerelease": true,
-        "publishedAt": "2026-12-11T15:04:59Z",
-        "createdAt": "2026-12-11T14:46:40Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* fix(图片加载): 跳过 data URL 的二次解密\n* fix(图片加载): data URL 解密增加结果校验与回退\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**2** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.121119...9981745`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.121119...99817451c63291ecb8e3b6294b6e4f86a97eeaff)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### [@Suml-1](https://github.com/Suml-1) — 2 个提交\n\n**提交记录**\n\n- [`ce3a1f7`](https://github.com/Suml-1/Legado_Max/commit/ce3a1f769079d7a91e2e891f6af50b1372e01e99) fix(图片加载): 跳过 data URL 的二次解密\n- [`9981745`](https://github.com/Suml-1/Legado_Max/commit/99817451c63291ecb8e3b6294b6e4f86a97eeaff) fix(图片加载): data URL 解密增加结果校验与回退\n\n",
+        "publishedAt": "2026-12-12T11:40:00Z",
+        "createdAt": "2026-12-12T11:05:27Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\nfix(主题): 删除主题时清理残留的背景图与底栏图标文件\n\n- ThemeConfig.delConfig 删除主题后清理其专属背景图：仅清理 backgroundImage/backgroundImageNight 管理目录内的拷贝，仍被其它主题或当前阅读偏好引用的文件保留，URL 背景图按无引用清理本地缓存\n- ApplicationThemeManager.deleteWithComponents 勾选删除关联底栏时，同时删除 navigationBarIcons/<id> 图标目录\n- 更新 updateLog 2026/12/12 条目\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **1** 个 PR、**200** 个提交、**5** 位贡献者。\n> 对比范围：[`beta-3.26.121122...8d511ab`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.121122...8d511ab8c023a92c016ce8b94c4832ed335104bb)\n> 已忽略 27 条合并提交、3 条自动构建提交。\n> 提交数量超过上限，仅统计最近 200 个提交。\n\n#### 📌 PR 一览\n\n| PR | 标题 | 贡献者 |\n| --- | --- | --- |\n| [#355](https://github.com/Luoyacheng/legado-E/pull/355) | Refine regex pattern for image source extraction | [@xiaohan231](https://github.com/xiaohan231) |\n\n#### 👤 按贡献者查看\n\n##### @Luoyacheng — 156 个提交\n\n**提交记录**\n\n- [`8bd7499`](https://github.com/Suml-1/Legado_Max/commit/8bd7499745115c2c088deb1d45739a5955444e9a) [优化]：登录选择框细节优化、视频播放器进度保存优化\n- [`c85116c`](https://github.com/Suml-1/Legado_Max/commit/c85116cd1797fdea3002a6c05ea431d927daa9ae) [优化]：美化下拉选择框外观\n- [`a59c1e9`](https://github.com/Suml-1/Legado_Max/commit/a59c1e926e11a2898926e930d6aeae2fffe6556d) [功能]：给对话框类规则编辑加上未保存提示\n- [`4aba8ab`](https://github.com/Suml-1/Legado_Max/commit/4aba8ab5dec1cc563c367978968b40106aaa8344) [功能]：增加边缘点击阈值设置，防止正文阅读时误触\n- [`00a062b`](https://github.com/Suml-1/Legado_Max/commit/00a062b7384412c5bdeb7b1a5f11dc424eae5676) [优化]：对话框类编辑规则提示逻辑\n- [`50d7820`](https://github.com/Suml-1/Legado_Max/commit/50d7820de71ccabe8a24fcbf9cf9d99350a8beaa) [功能]：保障tts源和书源在网络请求出错时仍会执行一次登录检查\n- [`af10722`](https://github.com/Suml-1/Legado_Max/commit/af107229694fe8cd8f1cc4b1fd4b90540f38570a) [功能]：StrResponse对象支持callTime()获取响应时间\n- [`13a0b8d`](https://github.com/Suml-1/Legado_Max/commit/13a0b8def1c08eabaad1d361a94f1537353ba5c0) [功能]：并发访问函数支持skipRateLimit参数，绕过源并发率限制\n- [`24d4394`](https://github.com/Suml-1/Legado_Max/commit/24d43944c9dd13393eebbc5345e34aee7b94a751) [功能]：完善，让订阅源支持登录检查js规则\n- [`6e48fe9`](https://github.com/Suml-1/Legado_Max/commit/6e48fe9a0a179e8cf4b6a8d676f7391644f6f062) [优化]：提升登录select类型action键权限\n- [`08cf92d`](https://github.com/Suml-1/Legado_Max/commit/08cf92d7b713465096bd3db223a8d154876ae22c) [优化]：正文下划线 、 正文点九背景 、upLoginData函数\n- [`0fd5341`](https://github.com/Suml-1/Legado_Max/commit/0fd534107b014b1ca78f41af44627d3d41f8dab7) [优化]：优化代码\n- [`fb3af03`](https://github.com/Suml-1/Legado_Max/commit/fb3af03489e054b36dbada65cde60e8961fa6758) [日志]：更新日志\n- [`c157601`](https://github.com/Suml-1/Legado_Max/commit/c15760172f6507ff50e1f0bcb8cddd838be97805) [优化]：优化源登录检查代码\n- [`84d063d`](https://github.com/Suml-1/Legado_Max/commit/84d063df15d9bb65e6d12e478ce48eafe7a96749) [功能]：新增java.reLoginView()函数，刷新登录界面\n- [`d0043c0`](https://github.com/Suml-1/Legado_Max/commit/d0043c0795032fa4b44e5ae014cf9a9b1747997a) [功能]：书源发现支持登录那一套新增样式\n- [`1c434d8`](https://github.com/Suml-1/Legado_Max/commit/1c434d8f6625fc9e8e5ebe17b519252df1b7cd47) [优化]：去除音频内容链接前后的多余空格 #271\n- [`60cd4ad`](https://github.com/Suml-1/Legado_Max/commit/60cd4adb339985c74507ba7db1a74ca9967b1f6c) [优化]：完善丰富的发现按钮类型\n- [`faab371`](https://github.com/Suml-1/Legado_Max/commit/faab3717df7856d547b0a810fb3f1461e8eb06cf) [功能]：新增java.refreshExplore()函数\n- [`b01676a`](https://github.com/Suml-1/Legado_Max/commit/b01676ae490709e3b34428e6140e4485315f3321) [功能]：java.open函数支持打开登录界面\n- [`6f03004`](https://github.com/Suml-1/Legado_Max/commit/6f030049e6786814ff8d29c86e65785e3a1c9b09) [优化]：优化发现刷新和文本输入按钮\n- [`0f1846b`](https://github.com/Suml-1/Legado_Max/commit/0f1846bc0553f91747da59c2a8d2a1cfc95ff998) [修复]：修大间距时最后一行下划线不显示\n- [`5611541`](https://github.com/Suml-1/Legado_Max/commit/56115417b6f7967b99f2ba40e4934daa7a17a060) [修复]：视频锁定屏幕自动下一集后ui显示异常#274\n- [`f34cd0b`](https://github.com/Suml-1/Legado_Max/commit/f34cd0ba500f444140af4e2552ee9564c4a84f25) [功能]：书源简介支持<html>标签包裹，显示html样式\n- [`511e807`](https://github.com/Suml-1/Legado_Max/commit/511e807a217ff0425ec3cb339f1a1518e0937af5) [优化]：优化发现按钮界面刷新\n- [`1f77727`](https://github.com/Suml-1/Legado_Max/commit/1f77727bc811fd9aeb72d3ea453c582667d92a98) [优化]：发现的infoMap支持保存，补充对应说明文档\n- [`e0810c1`](https://github.com/Suml-1/Legado_Max/commit/e0810c102791c14b1962752b6359afc46bd8c063) [功能]：字典规则支持gif图加载 修复一个正文刷新概率崩溃\n- [`be3d605`](https://github.com/Suml-1/Legado_Max/commit/be3d6052ca9d349db01fcf65a4ef55688cb3cb0b) [功能]：书籍详情页和字典规则支持按钮标签(详见源规则帮助)\n- [`8c0f497`](https://github.com/Suml-1/Legado_Max/commit/8c0f4976e5cc40670066138b6036694b1b4c71d1) [修复]：修无障碍手机无法点击发现页按钮的问题\n- [`fe7a3e6`](https://github.com/Suml-1/Legado_Max/commit/fe7a3e62c095b739136fcf5c806fd17e0e1a9e69) [功能]：支持自定义控制图片显示尺寸\n- [`69706a0`](https://github.com/Suml-1/Legado_Max/commit/69706a0c3f2c8dfda47fe18ac012524e51c67ff9) [优化]：微调详情页，左右对齐\n- [`acf1e7e`](https://github.com/Suml-1/Legado_Max/commit/acf1e7ee203c0903c5e5fb5b35054730f165637b) [功能]：简介图片支持data链接\n- [`e26d9fe`](https://github.com/Suml-1/Legado_Max/commit/e26d9fe0d547a952f151442f0395fc8e2c4bb1ca) [功能]：简介支持markdown语法编写\n- [`6a808aa`](https://github.com/Suml-1/Legado_Max/commit/6a808aa3c5b63d3452cb16ed98ff6df5a0a06932) [优化]：；优化简介gif图片加载\n- [`8165a94`](https://github.com/Suml-1/Legado_Max/commit/8165a9451d3ec30efeb186dae09ab327b31c5198) [优化]：优化净化规则代码\n- [`802e462`](https://github.com/Suml-1/Legado_Max/commit/802e462af396044cf6a527134c71122ef0d80725) [优化]：优化代码\n- [`8f418f6`](https://github.com/Suml-1/Legado_Max/commit/8f418f67989dbf17e90f1da6a46f219bbc339dbb) [优化]：优化代码\n- [`4cbb3f2`](https://github.com/Suml-1/Legado_Max/commit/4cbb3f26702903a4cbb13bb7a74501909f3fc6d7) [功能]：新增java.showBrowser函数\n- [`3913a19`](https://github.com/Suml-1/Legado_Max/commit/3913a19abaee10859e8d8e771cf607f0309b5e29) [功能]：支持图片链接click键，支持点击图片用showBrowser函数打开\n- [`375c5bb`](https://github.com/Suml-1/Legado_Max/commit/375c5bbbe5f851f4ace3ac7825fd027676b47048) [优化]：showBrowser展示效果\n- [`8cc4c61`](https://github.com/Suml-1/Legado_Max/commit/8cc4c6136b44cb7e317fc12123940abcdae6a0f6) [优化]：重新支持订阅源息屏后继续播放视频\n- [`86b8997`](https://github.com/Suml-1/Legado_Max/commit/86b899794eaaa2a9556a822c5a02f36dc14f3db5) [功能]：点图看段评异常的需要设置里开启兼容， 支持正文html内的图片标签\n- [`f012213`](https://github.com/Suml-1/Legado_Max/commit/f0122130802d30cdff96c541298c294e9c039243) [优化]：补充软件使用说明\n- [`182a3e3`](https://github.com/Suml-1/Legado_Max/commit/182a3e3f2fa8b174ff87b88932c7c5285930946f) [功能]：新增chapter.update()函数\n- [`6778693`](https://github.com/Suml-1/Legado_Max/commit/67786935bd1367613c09f001009affa121f7b6f0) [功能]：showBrowser函数支持打开在线链接\n- [`cc1e488`](https://github.com/Suml-1/Legado_Max/commit/cc1e4889f5b066c5473f1e7e5ada27e90d02dec6) [优化]：优化showBrowser网页日志输出，方便调试\n- [`03a0ef4`](https://github.com/Suml-1/Legado_Max/commit/03a0ef4b471880de5c0fb886ded4758c21f70160) [功能]：showBrowser函数支持配置参数\n- [`63205ea`](https://github.com/Suml-1/Legado_Max/commit/63205eaf932ea06cd39cf5b2160904dec37164bb) [优化]：优化浏览器注入js代码\n- [`fdc60ad`](https://github.com/Suml-1/Legado_Max/commit/fdc60ad304e2a824b427c69d4ff4b38673993e07) [优化]：优化注入浏览器js代码\n- [`7c104c6`](https://github.com/Suml-1/Legado_Max/commit/7c104c675e40eedee9e6e651b7c103204f244e8d) [优化]：优化书源回调规则执行环境\n- [`b9a2a0c`](https://github.com/Suml-1/Legado_Max/commit/b9a2a0c45163b2cdd272b345ee8910552c9256c4) [修复]：低于安卓10浏览器没法及时响应夜间模式变化\n- [`4bdcd5b`](https://github.com/Suml-1/Legado_Max/commit/4bdcd5b9ac36f4d2a980437f35a27a76f219d985) [修复]：支持低安卓版本showBrowser圆角\n- [`d15ddaa`](https://github.com/Suml-1/Legado_Max/commit/d15ddaa45b4bf67d4f1690ac002a3c8c80209da8) [优化]：提升webview函数获取js结果速度\n- [`f1bea89`](https://github.com/Suml-1/Legado_Max/commit/f1bea8976b157b2eb6e8c26d4d42d43e744182db) [优化]：showBrowser函数全屏效果\n- [`f82c912`](https://github.com/Suml-1/Legado_Max/commit/f82c91295d169371b55bbfa0cd3d15a963216e5f) [功能]：支持订阅源启动页html用js返回空 #291\n- [`69b1eac`](https://github.com/Suml-1/Legado_Max/commit/69b1eacea7fa4b25675d9c49d8620d94d4f18159) [修复]：小米无法授权文件访问导致的崩溃 #288\n- [`f394889`](https://github.com/Suml-1/Legado_Max/commit/f3948890d154f792b2b31c454034f91f09ee6707) [功能]：支持在主界面长按订阅源弹出登录按钮\n- [`881fdf1`](https://github.com/Suml-1/Legado_Max/commit/881fdf13931a7fd4aec7565ef7c73d42cfa1c73a) [功能]：showBrowser支持长按保存图片 ，支持java.upConfig更新界面配置\n- [`ef4ebc9`](https://github.com/Suml-1/Legado_Max/commit/ef4ebc9f29aea91ee007aff3bfb619a886b228a2) [功能]：支持设定段评图双击执行\n- [`6e5650b`](https://github.com/Suml-1/Legado_Max/commit/6e5650b9c9980f2dbc7e3f38727af16527f22c9b) [优化]：提升showBrowser界面调整能力\n- [`a2fcb14`](https://github.com/Suml-1/Legado_Max/commit/a2fcb140446536151eb30638d9a8cab82183264e) [优化]：优化showBrowset和回调规则代码\n- [`aa5ceeb`](https://github.com/Suml-1/Legado_Max/commit/aa5ceeb3257f3995100c29a9002cc7be7c505414) [功能]：新增java.showPhoto函数\n- [`7c70eb2`](https://github.com/Suml-1/Legado_Max/commit/7c70eb21c0a9a85979f5268f535e8aab9004d202) [优化]：补充上一个提交缺失的类型转化\n- [`9ce1adc`](https://github.com/Suml-1/Legado_Max/commit/9ce1adc8638c36f3e474c5ab563b22587714f88d) [优化]：优化编辑器代码，返回时也能带上位置\n- [`5802f86`](https://github.com/Suml-1/Legado_Max/commit/5802f8669660e4523e547636df8c125a86376d93) [优化]：showPhoto函数效果\n- [`8cf8212`](https://github.com/Suml-1/Legado_Max/commit/8cf8212a650946c1d558237c9c73ece2e39846da) [功能]：新增java.refreshContent()函数\n- [`51d39c4`](https://github.com/Suml-1/Legado_Max/commit/51d39c4e0c58548dea0391a531ddcb9f8783b9c1) [日志]：更新日志\n- [`6e5fbd2`](https://github.com/Suml-1/Legado_Max/commit/6e5fbd216fe30fda3084fca8d134eeb03a0fe73e) [优化]：支持浏览器调用showphoto\n- [`2b5c4a1`](https://github.com/Suml-1/Legado_Max/commit/2b5c4a144328be8e6a4802ccb4c770abd2b1ee44) [修复]：一个登录异常崩溃 #295\n- [`4a74ae3`](https://github.com/Suml-1/Legado_Max/commit/4a74ae3379fce3371d6d07423f214d4f0132583d) [修复]：webview概率加载异常 #294\n- [`c3e7e79`](https://github.com/Suml-1/Legado_Max/commit/c3e7e79a93d46f5bf0674f5bb3933a491c28e5b4) [优化]：修复reLoginView()函数概率失效\n- [`e0652a1`](https://github.com/Suml-1/Legado_Max/commit/e0652a10caf9df65014b09a0a65eb64f2bd66ecd) [优化]：稳定机器人自动上传\n- [`479a2d5`](https://github.com/Suml-1/Legado_Max/commit/479a2d5e6148c207c20656f300e41166fb919aeb) [优化]：支持详情页清除缓存按钮被回调拦截 #298\n- [`9acd45c`](https://github.com/Suml-1/Legado_Max/commit/9acd45c7f0c10404536278181154131240e32e08) [优化]：优化登录界面代码\n- [`d12cf14`](https://github.com/Suml-1/Legado_Max/commit/d12cf14008f4ce0ae7a3b111f487950dfae481b7) [优化]：优化登录界面代码\n- [`9c0e9cd`](https://github.com/Suml-1/Legado_Max/commit/9c0e9cd50d82504f221bf8f4a38c7f9aa2357c9b) [优化]：优化代码\n- [`e018f97`](https://github.com/Suml-1/Legado_Max/commit/e018f97169bc3048ebdb6f03098574473c18ce3f) [优化]：showBrowser导航栏效果 、 正文支持反向横屏\n- [`3589c5b`](https://github.com/Suml-1/Legado_Max/commit/3589c5b0a51ea6a83d72b497d081c0753174f1c3) [日志]：更新日志\n- [`ec127c2`](https://github.com/Suml-1/Legado_Max/commit/ec127c29bfc5e2c024a0dea33365c22e33f5156b) [修复]：修webview概率异常\n- [`61ad724`](https://github.com/Suml-1/Legado_Max/commit/61ad7244ccfd534882426514bc7819f890d2741b) [修复]：段评浏览器在系统切换夜间模式时崩溃\n- [`728122b`](https://github.com/Suml-1/Legado_Max/commit/728122bb7fcc29ca4ecab7e417c138c1a938e6ea) [优化]：让正文朗读走系统媒体播放通道\n- [`23b0e0b`](https://github.com/Suml-1/Legado_Max/commit/23b0e0ba9337406619e85d587daa4eab4f953478) [优化]：适配安卓超最大亮度的情况 https://github.com/gedoor/legado/issues/5694\n- [`ded6ea3`](https://github.com/Suml-1/Legado_Max/commit/ded6ea31c28ce1eccbd1cbd11b3cc718df1c7e1f) [优化]：优化刷新登录界面函数\n- [`9589b83`](https://github.com/Suml-1/Legado_Max/commit/9589b83261eeda89f2587769b6c938e6c9ee7df3) [优化]：优化js刷新函数作用时机\n- [`fe4fe76`](https://github.com/Suml-1/Legado_Max/commit/fe4fe76affb4461e1920dfc52cb97840a1561210) [优化]：更新默认字典规则\n- [`6ea18fc`](https://github.com/Suml-1/Legado_Max/commit/6ea18fc052f80f4084d6815bd8fd8fc3c8dac02d) [优化]：优化web注入js相关代码\n- [`fe89cdb`](https://github.com/Suml-1/Legado_Max/commit/fe89cdb5c1ac1361f3233a14768fdde42992bd11) [功能]：新增java.refreshBookToc函数\n- [`28df45f`](https://github.com/Suml-1/Legado_Max/commit/28df45fca318574dc8ccacd06c0f308182376b51) [优化]：提升购买按钮权限\n- [`bc94bfb`](https://github.com/Suml-1/Legado_Max/commit/bc94bfb194d0316977d568c9431cccbf964753e2) [功能]：支持webjs规则\n- [`1359204`](https://github.com/Suml-1/Legado_Max/commit/135920492a857182dddbd8b6e68f004a8bfdbfb0) [优化]：优化webjs规则类型\n- [`ef74267`](https://github.com/Suml-1/Legado_Max/commit/ef74267bfd0300e33068d6721edd1464490dc23c) [优化]：webjs规则支持调试输出\n- [`d448c3a`](https://github.com/Suml-1/Legado_Max/commit/d448c3a23d6e2e90a3c476dfb398394079fa3b62) [优化]：文件类书源可通过type指定后缀\n- [`41aa645`](https://github.com/Suml-1/Legado_Max/commit/41aa6456c55862b4198e55a90498d69f7647e80d) [优化]：同步上游\n- [`ef243a8`](https://github.com/Suml-1/Legado_Max/commit/ef243a8a00a3cbe1483b9a02a1bdca1351d16c91) [优化]：优化webview回收\n- [`1a2d062`](https://github.com/Suml-1/Legado_Max/commit/1a2d062f9a7ae424423f5e4ac354ad2558553908) [优化]：webview回收复用\n- [`4b62068`](https://github.com/Suml-1/Legado_Max/commit/4b62068aa5055551fb14f5d2ca172029f2d92f74) [优化]：提升登录数据更新函数健壮性\n- [`4cfe9f7`](https://github.com/Suml-1/Legado_Max/commit/4cfe9f7fd2f64507a80357c672c165cfee8d4c3c) [日志]：更新日志\n- [`576ba77`](https://github.com/Suml-1/Legado_Max/commit/576ba77a52c9eb34ef48bbbe69db87eafdcba01b) [优化]：订阅源获取规则代码\n- [`6c0ac04`](https://github.com/Suml-1/Legado_Max/commit/6c0ac045250e6d03f7634699ae2b02f323cb909b) [修复]：部分旧安卓采用内置浏览器播放视频报错\n- [`60b67da`](https://github.com/Suml-1/Legado_Max/commit/60b67da12a59255abebabc598b146805c4a57c0a) [优化]：优化内置检查更新逻辑\n- [`d7334cd`](https://github.com/Suml-1/Legado_Max/commit/d7334cd37b3b2185ffd39866382b7455286ea285) [修复]：webjs调用函数重载冲突\n- [`f50f62a`](https://github.com/Suml-1/Legado_Max/commit/f50f62ad563a0e1cf611bb720c537df9606e3eb5) [修复]：修多个web调用时意外停用的一种情况\n- [`432f426`](https://github.com/Suml-1/Legado_Max/commit/432f426a337300ec678f6edee9f88d9218b27957) [优化]：优化订阅源异步函数参数识别\n- [`39fe5e9`](https://github.com/Suml-1/Legado_Max/commit/39fe5e9035e421a8ec71c3d28a01235d679bf68b) [优化]：视频悬浮窗时进行媒体播放通知\n- [`24c97e7`](https://github.com/Suml-1/Legado_Max/commit/24c97e72e0d96caed5307c3f2a42c4ee8651dc4d) [功能]：净化规则js支持java.log #299\n- [`2a946fa`](https://github.com/Suml-1/Legado_Max/commit/2a946facc24fe5ed8e3dd910cac81620f17a5520) [优化]：优化目录章节字数更新\n- [`4197f81`](https://github.com/Suml-1/Legado_Max/commit/4197f81b8363ac281ba515072c3bdaa00a50aecb) [修复]：startBrowse调用run函数异常\n- [`e2fbe96`](https://github.com/Suml-1/Legado_Max/commit/e2fbe96eaffbabe6d8a6b4f2c925f297bf46b56d) [修复]：代码编辑器搜索替换支持反向引用 #325\n- [`806303e`](https://github.com/Suml-1/Legado_Max/commit/806303e00a9e7394faa4e2c74982d6c49cbbb4a9) [优化]：优化open函数打开订阅源\n- [`cc45cad`](https://github.com/Suml-1/Legado_Max/commit/cc45cad28dffe670d1074a35a7e900c8aee4020b) [修复]：修书源正文资源规则异常 #294\n- [`068b9ce`](https://github.com/Suml-1/Legado_Max/commit/068b9ce0591f8d359cb04650711b14c177d4a5eb) [优化]：优化订阅源代码\n- [`9621d77`](https://github.com/Suml-1/Legado_Max/commit/9621d7766abaed264603db1d957540c1ccec7eb4) [优化]：修复书架位置错误偏移#326 、优化书架分组布局\n- [`396c4b9`](https://github.com/Suml-1/Legado_Max/commit/396c4b9f4b1c8166a952caed88780cb010ac7dc5) [优化]：优化订阅源代码\n- [`ff716cc`](https://github.com/Suml-1/Legado_Max/commit/ff716cc54d15a79d03b729bb2b88d7d6b9c57e35) [修复]：修视频过快关闭后台播放的情况 #329\n- [`aebed98`](https://github.com/Suml-1/Legado_Max/commit/aebed9854309ae949f7314e107e567831056c580) [优化]：搜索结果对分类信息的识别处理\n- [`94e047a`](https://github.com/Suml-1/Legado_Max/commit/94e047a53185c1314c912a4f14f34ba60009dbb4) [优化]：更换默认文本强调色为红色\n- [`8aa80c0`](https://github.com/Suml-1/Legado_Max/commit/8aa80c0c3e8d7e1c70c50b51e903cb9c6f87ee60) [优化]：修改低安卓版本的桌面图标\n- [`efe6493`](https://github.com/Suml-1/Legado_Max/commit/efe64932f0b9ee248d8576a03b6e9d979510e573) [修复]：正文html布局时行距计算异常\n- [`5f1cc9e`](https://github.com/Suml-1/Legado_Max/commit/5f1cc9e89e1f64c0e421a5a4a418d5fbef1981e7) [功能]：增加自动检查app更新\n- [`7d44fc4`](https://github.com/Suml-1/Legado_Max/commit/7d44fc41a26d028dcb486a3c971868982710dea8) [优化]：开始阅读回调事件对chapter的读取\n- [`f8470af`](https://github.com/Suml-1/Legado_Max/commit/f8470af33781fa0c45f9d86a7dfcc5359affaf95) [优化]：优化java.open函数打开登录界面\n- [`9f2983e`](https://github.com/Suml-1/Legado_Max/commit/9f2983e011b2661c9790a8bfb34dfff5b55f0c4c) [日志]：更新日志、优化js帮助说明\n- [`883cdb3`](https://github.com/Suml-1/Legado_Max/commit/883cdb361e9edc3e0a401c6ebb50a243cc84f486) [优化]：修净化规则可能引起的oom gedoor#5716\n- [`9796853`](https://github.com/Suml-1/Legado_Max/commit/97968534e1712b89ed41804cc7db1005f9c659ac) [修复]：修源登录为内置浏览器时加载异常\n- [`32ca3a7`](https://github.com/Suml-1/Legado_Max/commit/32ca3a7bcbbcec643e07af5b8b8c30eabe208070) [优化]：不再允许订阅源保存时源地址可为空\n- [`0b11cfd`](https://github.com/Suml-1/Legado_Max/commit/0b11cfd515aaeb50759211df4b498a4f4cd00d96) [优化]：优化图片TEXT样式在部分字体显示过短的问题\n- [`a879525`](https://github.com/Suml-1/Legado_Max/commit/a87952515ec0c3698fbeed6b0434d1b81cc28f4e) [优化]：startRead监听事件通知时机\n- [`c53f9c1`](https://github.com/Suml-1/Legado_Max/commit/c53f9c1a4cfa5f930b862e090d6d3275525ff5a9) [修复]：本地小说目录规则匹配数小于3时无法自动适配规则\n- [`1ac57fd`](https://github.com/Suml-1/Legado_Max/commit/1ac57fd6ce5aa988d41f91211f93ada40a075cae) [优化]：代码编辑器支持查看过长的网页源码文本内容\n- [`eee0d0f`](https://github.com/Suml-1/Legado_Max/commit/eee0d0fecd94ec2cb7b1aaed975306a0e8f76d3e) [优化]：使用后台webview时，若没有js代码执行，延时1秒获取结果 #346\n- [`ea1389c`](https://github.com/Suml-1/Legado_Max/commit/ea1389c641c8b6e35040c93a51fdb0876217154c) [修复]：订阅源低概率快速切换标签引起的崩溃 #322\n- [`48f0f2a`](https://github.com/Suml-1/Legado_Max/commit/48f0f2ad80da383bd1c83620c4c13e1a056a04ec) [优化]：封面加载成功后低概率显示绘制的书名 #343\n- [`624b9b9`](https://github.com/Suml-1/Legado_Max/commit/624b9b9d21f9f7941c428ba4d6ae209dfb8aa2ed) [日志]：更新日志\n- [`ba6ad7d`](https://github.com/Suml-1/Legado_Max/commit/ba6ad7de0ef32fb9ce155579cca8eb294b50a443) [优化]：md格式简介加载多张高清图时卡顿 #353\n- [`41965f1`](https://github.com/Suml-1/Legado_Max/commit/41965f15366bb13b21095bbf63c714bee2f02fc8) [优化]：调整音频播放倍数上限为3\n- [`c20f00d`](https://github.com/Suml-1/Legado_Max/commit/c20f00d97552856d04f890b7844511a4e204d6b6) [功能]：链接规则请求支持HEAD类型\n- [`b6436b3`](https://github.com/Suml-1/Legado_Max/commit/b6436b35af537c51eb8412c4cff26251bca677f0) [功能]：回调事件支持点击详情页标签事件\n- [`b9b5517`](https://github.com/Suml-1/Legado_Max/commit/b9b5517dbb23cfd83f6fd71f355ac0e836441942) [功能]：简介图片支持点击执行js，支持长按图片查看\n- [`270ea65`](https://github.com/Suml-1/Legado_Max/commit/270ea650a3742c1f590f5b0ee38e88d733ad5d24) Bump web v3.26.031415\n- [`9743638`](https://github.com/Suml-1/Legado_Max/commit/9743638711fbdfda1da77e58c0af6c17f0d47e37) [优化]：web端能正确加载段落图片\n- [`eb7dd6d`](https://github.com/Suml-1/Legado_Max/commit/eb7dd6ddec0d06e07bb4a070717a1eabb9843c1c) [优化]：优化web端图片获取\n- [`be3a072`](https://github.com/Suml-1/Legado_Max/commit/be3a0729634eb031416e669ed149d3764a9976a8) Bump web v3.26.031516\n- [`189784a`](https://github.com/Suml-1/Legado_Max/commit/189784a0e6c990879389160f19a4b716f0b9506c) [优化]：净化规则处理为跨行usehtml时解析报错\n- [`c30b7fb`](https://github.com/Suml-1/Legado_Max/commit/c30b7fb749146d6d7a683b8a0794fe6bedf67674) Bump web v3.26.031523\n- [`86b252f`](https://github.com/Suml-1/Legado_Max/commit/86b252f1a0e3d3a90282a9acc930ba4369a64278) [优化]：web端加载data链接图片\n- [`67934e7`](https://github.com/Suml-1/Legado_Max/commit/67934e7222ff9652a4d109719b381994382a6ca0) Bump web v3.26.031600\n- [`57204b6`](https://github.com/Suml-1/Legado_Max/commit/57204b6858dfe00eede70787b1f79049872310b5) [修复]：修正文html格式出现字符堆叠\n- [`f410acf`](https://github.com/Suml-1/Legado_Max/commit/f410acff84e9759b2670f2987964e5686f65e8a8) [功能]：净化规则支持java.put、get\n- [`0850e0a`](https://github.com/Suml-1/Legado_Max/commit/0850e0abcd6bc2ccb9ab47697b2633bf5e71f3d4) [功能]：usehtml支持ht标签\n- [`adb4d38`](https://github.com/Suml-1/Legado_Max/commit/adb4d3881473ac534de1679249ecd4fb5956e701) [优化]：支持java.searchBook(\"name\", source)\n- [`e536dc6`](https://github.com/Suml-1/Legado_Max/commit/e536dc63d64db90863f00c65fba78635ee5cc4be) [优化]：默认支持点击详情页标签进行搜索\n- [`3101f12`](https://github.com/Suml-1/Legado_Max/commit/3101f124fde6184db98df4d7a4324e1ca9428678) [功能]：简介支持useweb用浏览器渲染\n- [`ceb6433`](https://github.com/Suml-1/Legado_Max/commit/ceb64339b796a996821753d89da41f21ff87268a) [优化]：简介渲染web\n- [`7d3467b`](https://github.com/Suml-1/Legado_Max/commit/7d3467bcea8c404e9049b89dac36877fc1443a94) [优化]：优化发现结果无障碍\n- [`18c5713`](https://github.com/Suml-1/Legado_Max/commit/18c571336a68ce29345bf0efe3c2dbf3b1a30d7d) [优化]：支持视频播放简介的web渲染\n- [`44e07fe`](https://github.com/Suml-1/Legado_Max/commit/44e07fea541287804cc58d0168940a756cd11cfd) [优化]：低安卓上图标圆角\n\n##### @821938089 — 33 个提交\n\n**提交记录**\n\n- [`2075ffd`](https://github.com/Suml-1/Legado_Max/commit/2075ffdb14300aaa9f0787554bad47aed085203f) 优化\n- [`01489a7`](https://github.com/Suml-1/Legado_Max/commit/01489a76692a53a24d1a2efda413526708f24991) 优化 #5653\n- [`d9fd278`](https://github.com/Suml-1/Legado_Max/commit/d9fd2788046e3a67e9c644792a65fb90c18fff0a) 优化 #5655\n- [`5c368d2`](https://github.com/Suml-1/Legado_Max/commit/5c368d27cda59cb7b4fafa8d0b9e833ac204f13a) 优化 #5656\n- [`c863424`](https://github.com/Suml-1/Legado_Max/commit/c8634241be83a132d3a932cf56c01f5ab7bf4372) 优化\n- [`4cd96d8`](https://github.com/Suml-1/Legado_Max/commit/4cd96d857d0fb18176b4472b78f5db4bc5b118f5) 优化 #5660\n- [`20b31d7`](https://github.com/Suml-1/Legado_Max/commit/20b31d724482a975266981a3cafca460c0afbe9c) 优化 #5662\n- [`b5f25ed`](https://github.com/Suml-1/Legado_Max/commit/b5f25ed4baa14827a69c51663a1675a755583e2b) 优化\n- [`702fd78`](https://github.com/Suml-1/Legado_Max/commit/702fd78b1513a6c202c1bb0783a3082235730bc6) 优化 #5665\n- [`11c33de`](https://github.com/Suml-1/Legado_Max/commit/11c33de8d280e538381d9e0407fc333faf5d7dfb) 优化 #5664\n- [`3dd12b0`](https://github.com/Suml-1/Legado_Max/commit/3dd12b0d760707a787a806e6c178bc929f9f2d94) 优化\n- [`40647f5`](https://github.com/Suml-1/Legado_Max/commit/40647f528a638ee92c3b0cfc1bf9fd6c618d20a4) 优化 #5670\n- [`f49043c`](https://github.com/Suml-1/Legado_Max/commit/f49043ceaa2ee396199179e2f244adac8ff0ac1f) 优化 #5685\n- [`46aacd1`](https://github.com/Suml-1/Legado_Max/commit/46aacd1275069c817433b650e433e168bac74352) 优化\n- [`db18afe`](https://github.com/Suml-1/Legado_Max/commit/db18afed047ef063343c9f2da9e1e7efbdd66693) 优化 #5695\n- [`fc6a1e3`](https://github.com/Suml-1/Legado_Max/commit/fc6a1e38fd05aa1c39a59b4f38bc6771ac39f312) 优化\n- [`94e7aa4`](https://github.com/Suml-1/Legado_Max/commit/94e7aa464c351a17d2e6f37449ee72601057eb0d) 优化 #5696\n- [`5f5d314`](https://github.com/Suml-1/Legado_Max/commit/5f5d31404af9957684703747ecee2b91e7161f1d) 优化 #5701\n- [`9dede91`](https://github.com/Suml-1/Legado_Max/commit/9dede91d8dd1fed4d65ebe4f58571b2ad3301143) 优化\n- [`0de75c4`](https://github.com/Suml-1/Legado_Max/commit/0de75c4ef7102cca3290e2448ac09b8b28381c65) 优化 #5713\n- [`847d268`](https://github.com/Suml-1/Legado_Max/commit/847d268db096c1ec62b6dabf2848ec619c88f694) 优化\n- [`c8e7591`](https://github.com/Suml-1/Legado_Max/commit/c8e7591f06f4fb3c2faabf9653a27f7195da66db) 优化 #5716\n- [`78ec322`](https://github.com/Suml-1/Legado_Max/commit/78ec3228dfe23379aef45402e9728a3087eee856) 优化 #5720\n- [`0747315`](https://github.com/Suml-1/Legado_Max/commit/074731553ffa38c0fd04478711677443eebd6b50) 优化\n- [`6eefa71`](https://github.com/Suml-1/Legado_Max/commit/6eefa71ebc0cf6c8a4625d0fc0f388e936b716b6) 优化 #5721\n- [`cbff4df`](https://github.com/Suml-1/Legado_Max/commit/cbff4df25702b3bf5170c6c49bb6051b909073be) 优化 #5725\n- [`24687a4`](https://github.com/Suml-1/Legado_Max/commit/24687a44039ce35896503110b0642b5f27102d97) 优化 #5726\n- [`404923c`](https://github.com/Suml-1/Legado_Max/commit/404923cf58e69e4e576c2f300a8d204f9da6e2f9) 优化 #5730\n- [`9edb961`](https://github.com/Suml-1/Legado_Max/commit/9edb9611886b814a6dcac3b23da1a38d24ad3c21) 优化 #5737\n- [`a9a3876`](https://github.com/Suml-1/Legado_Max/commit/a9a38768b7bdf36da4a4b5171cbd396b32502ee3) Bump web v3.26.031514\n- [`2d83a6e`](https://github.com/Suml-1/Legado_Max/commit/2d83a6eed144183aac51c2654d0821e73b7361fe) 优化 #5737\n- [`e969aca`](https://github.com/Suml-1/Legado_Max/commit/e969aca5f8e028056ae9d926a506a68af618172b) Bump web v3.26.031517\n- [`0486da3`](https://github.com/Suml-1/Legado_Max/commit/0486da3c0255bb5b2d13427c7c4cb829ac37dd0d) 优化 #5739\n\n##### @Suml-1 — 9 个提交\n\n**提交记录**\n\n- [`33ca2f2`](https://github.com/Suml-1/Legado_Max/commit/33ca2f2fdfa085ee063ad5f0f2024c6d7645b5e2) ci(发布说明): 贡献者昵称改用裸 @提及，交给 GitHub 自动生成头像列表\n- [`e066165`](https://github.com/Suml-1/Legado_Max/commit/e066165f29ffcdd68743d7a49115f358e2304415) docs(文档): 重构中英文 README 为结构统一的规范化文档\n- [`0888f77`](https://github.com/Suml-1/Legado_Max/commit/0888f77d20e2af3c61214186064afd4907719187) docs(文档): 修正 Sigma 上游仓库地址并新增贡献者墙\n- [`5c2eeba`](https://github.com/Suml-1/Legado_Max/commit/5c2eeba319730a5af623d9cd4b1697aafad85bd2) perf(漫画): 图片下载与书籍缓存合流，预加载不再重复下载\n- [`7c7e9a0`](https://github.com/Suml-1/Legado_Max/commit/7c7e9a037d2e47cb88749e45c09dc3f2a7b752fc) perf(漫画): 预取直写书籍缓存与按比例占位，回看走内存缓存\n- [`da64f65`](https://github.com/Suml-1/Legado_Max/commit/da64f65180e8ab35a2673a6ba1c97fc1885a8e71) fix(漫画): 图片缓存只落真图片，预取改队列避免被逐帧取消\n- [`90946df`](https://github.com/Suml-1/Legado_Max/commit/90946df50001ecbe5960d549c211f7df913e8b78) fix(漫画): 坏图只对漫画书拒绝落盘，文本模式保留原策略\n- [`da2d5e3`](https://github.com/Suml-1/Legado_Max/commit/da2d5e3db57cbf4a327baed4daecfa05dc0a6003) chore(漫画): 移除图片加载耗时探针与 debug 导出页等测试设施\n- [`8d511ab`](https://github.com/Suml-1/Legado_Max/commit/8d511ab8c023a92c016ce8b94c4832ed335104bb) fix(主题): 删除主题时清理残留的背景图与底栏图标文件\n\n##### @xiaohan231 — 1 个提交 · 1 个 PR\n\n**PR**\n\n- [#355](https://github.com/Luoyacheng/legado-E/pull/355) Refine regex pattern for image source extraction\n\n**提交记录**\n\n- [`ce8058e`](https://github.com/Suml-1/Legado_Max/commit/ce8058ef3f8c90a4bfd4444bc5efa97fdbf0442d) Refine regex pattern for image source extraction (#355)\n\n##### JeffreyGu — 1 个提交\n\n**提交记录**\n\n- [`c86abbc`](https://github.com/Suml-1/Legado_Max/commit/c86abbc3c4706c5d96204b4e3d61c0b8a4249a06) fix: Chinese dictionary doesn't work\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.121122_release_arm64-v8a.apk",
-            "size": 23915742,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_beta_3.26.121122_release_arm64-v8a.apk"
+            "name": "legado_beta_3.26.121219_release_arm64-v8a.apk",
+            "size": 23916187,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_beta_3.26.121219_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.121122_release_armeabi-v7a.apk",
-            "size": 23275391,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_beta_3.26.121122_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.26.121219_release_armeabi-v7a.apk",
+            "size": 23275832,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_beta_3.26.121219_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.121122_release_universal.apk",
-            "size": 31930562,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_beta_3.26.121122_release_universal.apk"
+            "name": "legado_beta_3.26.121219_release_universal.apk",
+            "size": 31931010,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_beta_3.26.121219_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.121122_legacy_arm64-v8a.apk",
-            "size": 23915726,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_compat_3.26.121122_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.26.121219_legacy_arm64-v8a.apk",
+            "size": 23916160,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_compat_3.26.121219_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.121122_legacy_armeabi-v7a.apk",
-            "size": 23275372,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_compat_3.26.121122_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.26.121219_legacy_armeabi-v7a.apk",
+            "size": 23275811,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_compat_3.26.121219_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.121122_legacy_universal.apk",
-            "size": 31930538,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_compat_3.26.121122_legacy_universal.apk"
+            "name": "legado_compat_3.26.121219_legacy_universal.apk",
+            "size": 31930984,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_compat_3.26.121219_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.121122_releaseS_arm64-v8a.apk",
-            "size": 23915746,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_plus_3.26.121122_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.26.121219_releaseS_arm64-v8a.apk",
+            "size": 23916191,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_plus_3.26.121219_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.121122_releaseS_armeabi-v7a.apk",
-            "size": 23275394,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_plus_3.26.121122_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.26.121219_releaseS_armeabi-v7a.apk",
+            "size": 23275832,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_plus_3.26.121219_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.121122_releaseS_universal.apk",
-            "size": 31930568,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_plus_3.26.121122_releaseS_universal.apk"
+            "name": "legado_plus_3.26.121219_releaseS_universal.apk",
+            "size": 31931003,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_plus_3.26.121219_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.121122_universal.apk",
-            "size": 71442480,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121122/legado_z_debug_3.26.121122_universal.apk"
+            "name": "legado_z_debug_3.26.121219_universal.apk",
+            "size": 71459322,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.121219/legado_z_debug_3.26.121219_universal.apk"
           }
         ]
       },
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 280,
+      "stars": 281,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,56 +497,56 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 197,
-      "sourceUpdatedAt": "2026-12-11T21:19:11Z",
+      "stars": 201,
+      "sourceUpdatedAt": "2026-12-12T19:44:36Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.14.1",
-        "tagName": "v2.14.1",
+        "name": "v2.15.0",
+        "tagName": "v2.15.0",
         "prerelease": false,
-        "publishedAt": "2026-12-12T01:22:51Z",
-        "createdAt": "2026-12-11T21:19:10Z",
-        "body": "release: v2.14.1\n\n新增\n- 离线朗读改用 Qwen3-TTS，带 9 个官方音色：女声 Serena、Vivian、Ono Anna、Sohee，男声 Uncle Fu、Dylan、Eric、Ryan、Aiden。在听书面板选「离线」，下载一次后不联网也能听。Windows（x64）和 Apple 芯片 Mac 上可用，属于实验性功能；电脑读得不够快时会自动改用在线语音。\n- 朗读前会整理文字：数字、年份、日期、百分数、单位和常见缩写读得出来，脚注号和分隔线不再被念出，繁体书按简体读音朗读。\n- 听书的「API」里新增阿里云百炼（北京 / 新加坡），用你自己的 Key 朗读，按字数收费。\n- 正文翻译：可选「双语」或「仅译文」，跟着阅读位置翻译，也可以一次译完整本，尽量保留版式；新增离线翻译模型 Hy-MT3。\n- 书籍信息：书卡菜单 / 右键新增「书籍信息」，显示字数、进度、累计阅读、预计剩余时间等；可以删除一本书的阅读记录，进度、书签和划线保留。\n- AI 解读的提示词可以在设置里修改。\n\n改进\n- 原来的 Kokoro 离线语音已去掉。之前选它的设置会自动改为新的离线语音或在线语音，并提示一次；已下载的 Kokoro 语音包会被删除，释放空间。\n- 听书面板、AI 助手和离线翻译的说明与提示改写得更好懂，出错时会说明可以怎么做。\n- 修改解读提示词时，把框删空不会再立刻填回默认内容。\n\n说明\n- 离线朗读需要先下载约 700 MB；Linux、Intel 芯片的 Mac 和 Windows ARM 电脑暂时没有离线朗读，在线、系统和 API 语音不受影响。\n- 阿里云百炼按官方文档接入，发布前没有用真实账号试过；如遇问题请反馈。\n\n验证\n- 已在 Windows 上验证安装、离线朗读与音色切换，在 macOS 上验证安装与签名；阅读、同步、翻译、听书的自动化测试、格式兼容测试与读者反馈回归测试全部通过。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n\n",
+        "publishedAt": "2026-12-12T13:28:48Z",
+        "createdAt": "2026-12-12T12:58:58Z",
+        "body": "release: v2.15.0\n\n新增\n- 离线朗读可以「提前缓存」：预设 15 分钟、30 分钟、1 小时，也可以自定义 1–180 分钟。听书时一直往后合成，暂停时也接着合成，存在电脑上不多占内存；听书面板里点「开始缓存」，不听的时候也能先合成好。缓存占多少、清除缓存，在听书面板和「设置 → AI 服务」的离线语音一栏都能看到和操作；删除离线语音时缓存一起删掉。\n- 离线音色新增 20 个社区音色（中、英、日、韩、俄、德、法、西、意、葡各一男一女，CC0 授权），每种性别先列 3 个，点「更多音色」看其余；默认音色改为「普通话女声」「普通话男声」，以前一直用的「女声」「男声」保留。只读一种语言的音色标出「只读中文」等。\n- 正文翻译按书记：每本书单独记显示方式（关 / 双语 / 仅译文）和译成的语言，新打开的书默认不翻译，和目标语言相同的书不会被翻译。翻译面板里可以直接选「译成」。\n- 保存的译文看得到、删得掉：书籍信息里显示这本书的译文占多少，可以删除；「设置 → 数据」可以清除全部译文。\n- 划选段落可以「重新翻译这段」；正文翻译出错时显示原因并可以重试。\n- 本机模型（离线语音、翻译、对话）的下载可以停止，没下完的部分可以删掉。\n\n改进\n- 离线朗读更连贯：按整句合成，送去合成的每段至少约 20 字，不再一顿一顿；合成跟不上时先缓冲一段再播（显示「正在缓冲 8 / 30 秒」），只有慢得太多才改用在线语音。听书时显示「已提前准备 N 分钟」。\n- AI 助手：对话框标明是哪家服务在回答、联网还是不联网；回答写到一半时再点「AI 解读」会停下前一个、接着问新的；回答过长被截断时可以「继续」；离开这本书再回来，对话还在；离线 AI 还没准备好时给出下载、重试或临时改用内置 AI 的办法，问题不会丢。\n- 选「离线 AI」只在这台设备生效，不会随同步改掉其他设备的 AI 服务。\n- 解读提示词：「恢复默认」可以撤销，认得全角或带空格的 {text}，并显示发给 AI 的预览，输入框随内容变高。\n- PDF 划词解读的浮卡显示「正在解读」，出错可以重试，不再跑出屏幕。\n- 阿里云百炼：Key 报无效时提醒可能是地域选错；改语速不再重复收费（用已下载的音频在本机变速）；选项标「实验」。API 语音的服务商与地域跟着 Key 一起同步。\n- 删过阅读记录后，「预计还需」不再算得离谱；删除按钮与确认说明删的是这本书所有日期的记录。\n\n修复\n- 正文翻译时，模型不能用了不再一直显示「翻译中」；暂停或译完的书打开时不再重新准备整本。\n- 合成中应用被结束一次不再停用离线语音。\n\n说明\n- 正文翻译的显示方式改为每本书单独记：升级后，只有正在整本翻译的书沿用原来的显示方式，其余的书从「关」开始。\n- 离线朗读仍是实验性功能，需要先下载约 700 MB（12 GB 以上内存的 Apple 芯片 Mac 约 1.5 GB）。\n\n验证\n- 已在 macOS 上验证签名与公证；阅读、同步、听书、翻译、AI 的自动化测试，格式兼容测试与读者反馈回归测试全部通过。\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n",
         "assets": [
           {
-            "name": "LightRead-2.14.1-1.x86_64.rpm",
-            "size": 20991828,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead-2.14.1-1.x86_64.rpm"
+            "name": "LightRead-2.15.0-1.x86_64.rpm",
+            "size": 21051888,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead-2.15.0-1.x86_64.rpm"
           },
           {
-            "name": "LightRead_2.14.1_aarch64.dmg",
-            "size": 28786562,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead_2.14.1_aarch64.dmg"
+            "name": "LightRead_2.15.0_aarch64.dmg",
+            "size": 37908543,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead_2.15.0_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.14.1_amd64.AppImage",
-            "size": 98269688,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead_2.14.1_amd64.AppImage"
+            "name": "LightRead_2.15.0_amd64.AppImage",
+            "size": 98331128,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead_2.15.0_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.14.1_amd64.deb",
-            "size": 20992102,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead_2.14.1_amd64.deb"
+            "name": "LightRead_2.15.0_amd64.deb",
+            "size": 21051654,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead_2.15.0_amd64.deb"
           },
           {
-            "name": "LightRead_2.14.1_arm64-installer.exe",
-            "size": 20791546,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead_2.14.1_arm64-installer.exe"
+            "name": "LightRead_2.15.0_arm64-installer.exe",
+            "size": 28670137,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead_2.15.0_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.14.1_x64-setup.exe",
-            "size": 23998117,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead_2.14.1_x64-setup.exe"
+            "name": "LightRead_2.15.0_x64-setup.exe",
+            "size": 31935694,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead_2.15.0_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.14.1_x64.dmg",
-            "size": 27383036,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/LightRead_2.14.1_x64.dmg"
+            "name": "LightRead_2.15.0_x64.dmg",
+            "size": 36470855,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/LightRead_2.15.0_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 673,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.14.1/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.15.0/SHA256SUMS"
           }
         ]
       },
@@ -604,7 +604,7 @@
       "repo": "ovo066/MoRead",
       "term": "legado-branch-moread",
       "note": "原生 Android 本地小说阅读器 + AI 伴读。",
-      "stars": 153,
+      "stars": 152,
       "sourceUpdatedAt": "2026-11-20T08:45:54Z",
       "githubArchived": false,
       "release": {
@@ -785,7 +785,7 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 97,
+      "stars": 98,
       "sourceUpdatedAt": "2026-12-11T13:13:18Z",
       "githubArchived": false,
       "release": {
@@ -874,7 +874,7 @@
       "repo": "DaLongZhuaZi/manxia",
       "term": "legado-branch-manxia",
       "note": "阅读原版重构，鸿蒙 Next 版。",
-      "stars": 62,
+      "stars": 63,
       "sourceUpdatedAt": "2026-11-25T14:27:27Z",
       "githubArchived": false,
       "release": {
@@ -1015,35 +1015,35 @@
       "term": "legado-branch-pp",
       "note": "阅读 Sigma 分支。",
       "stars": 22,
-      "sourceUpdatedAt": "2026-12-09T03:02:56Z",
+      "sourceUpdatedAt": "2026-12-12T13:48:52Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_beta_3.26.120910",
+        "name": "legado_app_beta_3.26.121221",
         "tagName": "beta",
         "prerelease": true,
-        "publishedAt": "2026-12-09T03:02:57Z",
-        "createdAt": "2026-12-09T03:02:55Z",
-        "body": "### 更新内容\n* [优化]：校对-长按正文选区进入编辑窗口时自动将光标置于选区之后并弹出输入法\n\n- 暴露选区终点坐标：在 ContentTextView 与 PageView 中公开 selectEnd / selectEndPos。\n- 优化选区坐标换算：在 ReadBookActivity 中新增 calcChapterPos，按 relativePagePos 定位真实 TextPage，累加列字符长度并兼容滚动模式跨页与跨章边界，分别传入显示起点 chapterPos、光标位置 cursorChapterPos 及 showSoftInput 标记。\n- 完善编辑弹窗定位与软键盘交互：在 ContentEditDialog 中配置 SOFT_INPUT_ADJUST_RESIZE，在来自长按选区时自动聚焦、将光标放置到选中内容之后并主动弹出输入法；通过 computeSelectionScrollY 保持显示起点在选区起点，并在大选区或软键盘弹出压缩高度时优先确保光标处于可视区域内。\n- 抽离纯 Kotlin 偏移与滚动计算，同时补充阅读排版实体的相关注释（非选区入口行为保持不变）。\n\n",
+        "publishedAt": "2026-12-12T13:48:53Z",
+        "createdAt": "2026-12-12T13:48:51Z",
+        "body": "### 更新内容\n* [修复]：修复 CacheBookService 销毁后通知栏偶现卡死在“正在下载”且点击取消无效的问题\n\n【问题现象与根因】\n1. 后台自动更新或离线缓存期间，CacheBookService 通过 notificationManager.notify() 周期性刷新带有 setOngoing(true) 的通知；当所有下载任务完成调用 stopSelf() 并销毁服务时，旧版 onDestroy() 仅调用 super.onDestroy()，未显式调用 stopForeground(..., STOP_FOREGROUND_REMOVE) 与 notificationManager.cancel(NotificationId.CacheBookService)。\n2. 在 Android 12+ / 息屏后台等场景下，仅依赖系统对前台通知的隐式回收容易出现时序不一致，导致最后一次 notify() 发出的常驻通知（例如“正在下载:1|等待中:0|失败:0|成功:9”）与前台服务绑定脱钩并永久残留；且由于 onDestroy() 未主动 cancel，用户再次点击通知栏“取消”按钮拉起服务走完 stopSelf() -> onDestroy() 后依然无法清除该僵尸通知。\n3. 此外，onCreate() 中的每秒轮询协程未保存 Job 句柄，且 upCacheBookNotification() 缺少服务运行态守卫，在服务停止临界期存在多线程切换后重复 notify() 的竞态风险。\n\n【修改内容】\n- 在 CacheBookService 中新增 upNotificationJob 句柄记录 onCreate() 启动的通知轮询协程，并在 download() 完成及 onDestroy() 中显式 cancel。\n- 在 upCacheBookNotification() 入口增加 `if (!isRun) return` 守卫，阻止服务停止/销毁后异步回调继续通过 notify() 发出通知。\n- 在 onDestroy() 中同步调用 `ServiceCompat.stopForeground(this, ServiceCompat.STOP_FOREGROUND_REMOVE)`，并在 `super.onDestroy()` 前后显式执行 `notificationManager.cancel(NotificationId.CacheBookService)` 确保彻底撤销通知栏。\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.12091052_release.apk",
-            "size": 20499899,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12091052_release.apk"
+            "name": "legado_beta_3.26.12122139_release.apk",
+            "size": 20500276,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12122139_release.apk"
           },
           {
-            "name": "legado_beta_a_3.26.12091052_releaseA.apk",
-            "size": 20499932,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12091052_releaseA.apk"
+            "name": "legado_beta_a_3.26.12122139_releaseA.apk",
+            "size": 20500300,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12122139_releaseA.apk"
           },
           {
-            "name": "legado_beta_plus_3.26.12091052_releaseS.apk",
-            "size": 20499931,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12091052_releaseS.apk"
+            "name": "legado_beta_plus_3.26.12122139_releaseS.apk",
+            "size": 20500286,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12122139_releaseS.apk"
           },
           {
-            "name": "legado_beta_pp_3.26.12091052_releasePP.apk",
-            "size": 20499935,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12091052_releasePP.apk"
+            "name": "legado_beta_pp_3.26.12122139_releasePP.apk",
+            "size": 20500281,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12122139_releasePP.apk"
           }
         ]
       },
@@ -1121,35 +1121,35 @@
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
       "stars": 10,
-      "sourceUpdatedAt": "2026-12-10T20:39:12+08:00",
+      "sourceUpdatedAt": "2026-12-13T02:22:40+08:00",
       "githubArchived": false,
       "release": {
-        "name": "阅读_E-ink_3.26.121021",
-        "tagName": "阅读_E-ink_3.26.121021",
+        "name": "阅读_E-ink_3.26.121302",
+        "tagName": "阅读_E-ink_3.26.121302",
         "prerelease": false,
-        "publishedAt": "2026-12-10T20:39:12+08:00",
-        "createdAt": "2026-12-10T20:39:12+08:00",
-        "body": "- 新增手环控制阅读上下翻页\r\n- 目前只暂时只支持小米手环\r\n- 需要手环安装我写的快应用\r\n- 使用设备安装小米运动健康\r\n- 快应用到我的开源库去下载",
+        "publishedAt": "2026-12-13T02:22:40+08:00",
+        "createdAt": "2026-12-13T02:22:40+08:00",
+        "body": "- 快速切换夜间\r\n- 修复已知问题\r\n- 新增未知问题",
         "assets": [
           {
-            "name": "阅读_E-ink_3.26.121021.apk",
-            "size": 8178000,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121021/%E9%98%85%E8%AF%BB_E-ink_3.26.121021.apk"
+            "name": "阅读_E-ink_3.26.121302.apk",
+            "size": 8182152,
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121302/%E9%98%85%E8%AF%BB_E-ink_3.26.121302.apk"
           },
           {
-            "name": "阅读遥控-晃动翻页.rpk",
-            "size": 141062,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121021/%E9%98%85%E8%AF%BB%E9%81%A5%E6%8E%A7-%E6%99%83%E5%8A%A8%E7%BF%BB%E9%A1%B5.rpk"
+            "name": "阅读遥控-v1.2.0.rpk",
+            "size": 141152,
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121302/%E9%98%85%E8%AF%BB%E9%81%A5%E6%8E%A7-v1.2.0.rpk"
           },
           {
-            "name": "阅读_E-ink_3.26.121021.zip",
+            "name": "阅读_E-ink_3.26.121302.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121021.zip"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121302.zip"
           },
           {
-            "name": "阅读_E-ink_3.26.121021.tar.gz",
+            "name": "阅读_E-ink_3.26.121302.tar.gz",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121021.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121302.tar.gz"
           }
         ]
       },
