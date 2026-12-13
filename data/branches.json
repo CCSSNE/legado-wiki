@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:51:09.198Z",
+  "generatedAt": "2026-12-13T08:41:00.486Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47381,
+      "stars": 47386,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7687,
+      "stars": 7695,
       "sourceUpdatedAt": "2026-12-11T14:26:00Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3274,
+      "stars": 3276,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 715,
+      "stars": 716,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 383,
+      "stars": 384,
       "sourceUpdatedAt": "2026-12-11T11:21:36Z",
       "githubArchived": false,
       "release": {
@@ -415,7 +415,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 281,
+      "stars": 282,
       "sourceUpdatedAt": "2026-12-01T02:39:48Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 201,
+      "stars": 204,
       "sourceUpdatedAt": "2026-12-12T19:44:36Z",
       "githubArchived": false,
       "release": {
@@ -785,81 +785,81 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 98,
-      "sourceUpdatedAt": "2026-12-11T13:13:18Z",
+      "stars": 100,
+      "sourceUpdatedAt": "2026-12-13T08:03:19Z",
       "githubArchived": false,
       "release": {
-        "name": "NexHub v4.0.0-beta.7",
-        "tagName": "v4.0.0-beta.7",
+        "name": "NexHub v4.0.0-beta.8",
+        "tagName": "v4.0.0-beta.8",
         "prerelease": true,
-        "publishedAt": "2026-12-11T13:28:12Z",
-        "createdAt": "2026-12-11T13:13:01Z",
-        "body": "# NexHub v4.0.0-beta.7（预发布测试版）\n\n> 四合一媒体聚合客户端（动漫 / 漫画 / 小说 / 影视）—— 源即插件 · 共创社区。\n\n---\n\n## 🧪 4.0 的第七个测试版\n\nbeta.7 主要修「用着别扭」的地方：**发现页不再静默空白**（报错能看懂、缓存坏了会自愈）、**目录与搜索能停就停**（退出页面 / 换关键词立即中断）、**下载暂停真的暂停**、**本地归档与来源更新能用**，以及**备份终于完整**（收藏 / 历史 / 下载 / 源 / 订阅都进备份，云端 ZIP 可直接导入）。相对 v4.0.0-beta.6 共 63 个提交。\n\n> - **本次仍是 `feature/legado-booksource-compat` 分支构建**，未合并主分支；版本号 v4.0.0-beta.7。\n> - **兼容性**：现有源、书架 / 收藏 / 阅读进度不受影响；源状态与发现缓存改为按源分键存储，首次读取自动迁移。\n> - **测试版提醒**：遇到问题请用「设置 → 高级 → 运行日志 → 导出日志文件」反馈；发现页问题已带诊断文案，直接截图也有用。\n\n> ⚠️ **本应用不内置任何内容源**，首次打开是空的。请先导入至少一个源 JSON 才能看到内容。源由社区共享维护，请自行评估其合规性与内容合法性。\n\n---\n\n## ✨ 本次更新内容\n\n### 🧩 发现页与书源稳定性\n\n- **不再静默空白**：发现页脚本报错会直接显示「源名 + 首因」，整页失败有独立错误态与重试；错误文案自带诊断信息，不翻日志也能看懂。\n- **预置脚本自愈**：修复 `source` / `java` 等全局在首次求值或重启后偶发未定义的问题（此前会导致整个发现页空白）；每次求值前复查并补注入，源内嵌页面桥也先落桩再升级，页面不再报「source 未定义」。\n- **坏缓存自愈**：发现页分类缓存损坏或为空时自动重抓，不再长期卡在空白；命中缓存也补一条日志，便于定位。\n- **`<useweb>` 布局**：发现页支持以整页 HTML 作为布局（书城导航类源），并兜住没有前缀标记的整页 HTML。\n- **无书上下文**：回调里没有书籍身份时按 null 绑定，不再发送空壳 book。\n\n### 📚 目录 / 搜索：能停就停\n\n- **详情页目录渐进加载**：章节列表边解析边回传，不再等整份目录才显示。\n- **退出即停**：退出详情页会立即中断在跑的目录分页请求；分页改为按阶段预算协作停止，不会一直后台拉。\n- **截断有提示**：目录被页数上限或时间预算截断时显示黄条说明，而不是悄悄变短。\n- **搜索可取消**：换关键词或退出搜索页会取消上一轮还在飞的请求，不再占着网络与解析资源。\n\n### ⬇️ 下载与本地内容\n\n- **暂停/继续真正生效**：暂停可中断在飞请求，进度不再被后台回写；继续从原位置接着下。\n- **流式落盘**：网络文件下载改为边下边写 `.part`，完成后再原子改名，大文件不再整块进内存；失败清理残片。\n- **归档条目更完整**：本地归档保留归档身份与归档内相对路径，换目录重导也不会变成死链；同一路径重导入会刷新记录而不是产生重复项。\n- **本地书可从来源更新**：导入历史里对有来源地址的条目增加「刷新」，重新获取并原地替换（归档条目按归档内路径精准替换）。\n- **打开与判型**：本地单文件可直接打开；类型判定统一按「显示名 → 路径 → MIME」，mobi / azw3 也能识别；本地结果字段缺失时按 id 兜底打开。\n- **归档产物生命周期**：解压目录按内容版本命名、失败整目录回滚、清理时保留已登记条目，避免误删上次导入的书。\n\n### ☁️ 备份与恢复（一次补齐）\n\n- **云端 ZIP 可直接导入**：备份导入支持 ZIP，能识别云端备份内部结构并转换成本地可恢复格式。\n- **不再是增量残片**：云同步改为整包快照，恢复时不会因为「很久没变的数据不在最新分片里」而丢内容。\n- **收藏 / 历史 / 下载任务进备份**：这三类此前存在文件型偏好里、完全没进备份；现在按分类打包并参与冲突预览。\n- **源与订阅进备份**：导入的源、源的启用 / 隐藏 / 发现开关、排序、RSS 订阅与阅读状态、Cookie 与网络覆盖等偏好都纳入备份；勾「其它」时自动并入未归类数据。\n- **恢复后立即生效**：恢复成功会刷新源库、RSS、收藏、历史与下载任务的内存缓存，不用重启；跨平台的本地路径会被剔除，避免指向不存在的文件。\n- **黑洞修复**：默认六类备份补齐到覆盖全部存储 box（此前高亮、正文改写、图片收藏、阅读统计、媒体服务器、字幕记忆等从未进备份）。\n\n### 🎯 书源规则细节\n\n- **jsoup 选择器**：补齐 `:containsData` / `:containsWholeOwnText` / `:matchesWholeText` / `:matchesWholeOwnText` 等文本伪类；`[^prefix]` 与 `[attr~=正则]` 支持；`pre/plaintext/textarea` 保留原始空白；`:contains` 按基准折叠空白（含 NBSP、忽略零宽字符）。\n- **两路径一致**：`:header` / `:first` / `:last` / `@abs:` 在规则侧与 JS 侧语义统一；解析失败的选择器改为「恒不命中」，不再意外全命中。\n- **页码判定**：修复把正则字面量（如 `/page/`）误判成引用宿主 `page` 的问题，少显示无用的翻页入口。\n- **正则方言**：补齐中途 `i` / `s` / `m` / `d` 标志展开、`\\Q..\\E` 与量词顺序、字符类首 `]` 等边界。\n- **请求与超时**：HTTP 调用增加总截止（跨重试）与发送超时、取消令牌；转发代理补 flush 上界；超时不再重复发送 POST。\n- **源状态分键**：源变量、发现选项、发现缓存、Cookie、页面缓存改为「一源一键」，避免大 JSON 互相覆盖；旧键首次读取自动迁移。\n- **其它**：`__webview` 与批量 `__fetchUrls` 明确互斥；meta 缺处理器立即收口、预取命中验证墙会重新抛出；内置源视频缓存请求头重算、回灌补 `detailUrl` 兜底。\n\n### 📄 文档\n\n- 书源规则选择器速查补到中英两份开发文档；平台支持与 ECH 说明按实际产物修正；源作者文档同步选择器与占位符说明。\n\n### 🧪 测试与限制\n\n- 新增/更新对拍与单测（选择器 70 条、JS 语义 23 条、源变量 20 条、页码判定 27 条、备份 ZIP、归档身份、分键存储等）；`dart analyze lib` 0 error（官方依赖集）。\n- 归档换目录、WebDAV 来源刷新等少数路径仍缺自动化端到端验收，需真机走查；QuickJS 纯计算死循环仍无法中断。\n\n---\n\n## ⬆️ 安装与升级\n\n- 本版是分支测试版，Android / Windows / Linux / macOS / iOS / 鸿蒙产物发布在同一个预发布 Release 下。\n- 沿用同一签名密钥，可直接覆盖安装。鸿蒙 HAP 不带签名，需自行签名后侧载。\n\n## 📄 免责声明\n\n- NexHub 不内置任何内容源，所有内容均来自你自行导入的「源」；请在导入前自行确认来源的合法性与安全性，使用产生的风险由用户自行承担。\n\n---\n\n## English\n\n# NexHub v4.0.0-beta.7 (pre-release)\n\n> All-in-one media aggregator (anime / manga / novels / video) — Source-as-Plugin · co-created community.\n\n---\n\n## The seventh 4.0 test build\n\nbeta.7 targets the rough edges: **discovery pages no longer go silently blank** (readable errors, self-healing caches), **TOC and search can actually stop** (leaving the page or changing keywords cancels immediately), **download pause really pauses**, **local archives and source refresh work**, and **backups are finally complete** (favorites / history / downloads / sources / feeds are included, and cloud ZIP restores directly). 63 commits since v4.0.0-beta.6.\n\n> - **Still built from the `feature/legado-booksource-compat` branch**, not merged into main; version v4.0.0-beta.7.\n> - **Compatibility**: existing sources, bookshelves / favorites / reading progress are unaffected; per-source state and discovery caches now use per-source keys and migrate automatically on first read.\n> - **Beta note**: when reporting, use Settings → Advanced → Runtime Log → Export log file. Discovery errors now carry diagnostic text, so a screenshot helps too.\n\n> ⚠️ **This app ships with no content sources.** It is empty on first launch. Import at least one source JSON before you can see anything. Sources are shared by the community; assess their compliance and legality yourself.\n\n---\n\n## ✨ What's new\n\n### 🧩 Discovery pages and source stability\n\n- **No more silent blanks**: discovery script failures show \"source + first cause\" directly, and whole-page failures get a dedicated error state with retry; messages carry diagnostics so you do not need the log to understand them.\n- **Preset self-healing**: fixed `source` / `java` globals occasionally being undefined on first evaluation or after a restart (which blanked the whole discovery page); globals are re-checked and re-injected before every evaluation, and the embedded page bridge installs stubs before upgrading, so pages no longer throw \"source is not defined\".\n- **Cache self-healing**: corrupt or empty discovery category caches are refetched instead of sticking on a blank page; cache hits are logged too.\n- **`<useweb>` layouts**: discovery pages accept a full HTML document as layout (bookstore navigation sources), including pages without the prefix marker.\n- **No-book context**: callbacks without a book identity bind `null` instead of sending an empty book shell.\n\n### 📚 TOC and search: stoppable\n\n- **Progressive TOC**: the detail page streams chapters as they parse instead of waiting for the whole list.\n- **Stop on exit**: leaving the detail page immediately aborts in-flight TOC paging; paging stops cooperatively against the stage budget instead of polling in the background.\n- **Truncation notice**: when the TOC is capped by page limit or time budget, a warning bar explains it instead of silently shortening.\n- **Cancellable search**: changing keywords or leaving the search page cancels the previous round's in-flight requests.\n\n### ⬇️ Downloads and local content\n\n- **Pause/resume works**: pausing aborts in-flight requests and progress is no longer written back; resume continues from where it stopped.\n- **Streaming writes**: network file downloads stream to `.part` and rename atomically when done, so large files no longer sit in memory; partial files are cleaned on failure.\n- **Better archive entries**: local archives keep their archive identity and in-archive relative path, so moving folders no longer creates dead entries; re-importing the same path refreshes the record instead of duplicating it.\n- **Refresh from source**: imported items with a source URL gain \"Refresh\" in import history, re-fetching and replacing in place (archive items by in-archive path).\n- **Open and classify**: local single files open directly; classification is unified as name → path → MIME and covers mobi / azw3; missing local result fields fall back to the id.\n- **Archive lifecycle**: extraction folders are versioned by content, failures roll back the whole folder, and cleanup keeps registered entries so a previous import is never deleted by accident.\n\n### ☁️ Backup and restore (completed)\n\n- **Cloud ZIP imports directly**: backup import accepts ZIP, detects the cloud structure and converts it into a restorable bundle.\n- **No more partial snapshots**: cloud sync uploads whole snapshots, so restoring cannot miss data that simply had not changed recently.\n- **Favorites / history / download tasks included**: these lived in file-based preferences and were never backed up; they are now packaged by category and appear in conflict previews.\n- **Sources and feeds included**: imported sources, enable/hidden/discovery toggles, ordering, RSS feeds and read state, cookies and network overrides are all backed up; ticking \"other\" merges uncategorised data automatically.\n- **Effective immediately after restore**: source library, RSS, favorites, history and download tasks reload their in-memory caches without a restart; local paths from other platforms are dropped.\n- **Coverage gap fixed**: the six default categories now cover every storage box (highlights, content edits, image favorites, reading stats, media servers, subtitle memory and others previously fell through).\n\n### 🎯 Source rule details\n\n- **jsoup selectors**: added `:containsData` / `:containsWholeOwnText` / `:matchesWholeText` / `:matchesWholeOwnText`; `[^prefix]` and `[attr~=regex]` supported; `pre/plaintext/textarea` preserve raw whitespace; `:contains` normalises whitespace like the reference (NBSP counts, zero-width dropped).\n- **Path parity**: `:header` / `:first` / `:last` / `@abs:` behave the same on the rule side and the JS side; a selector that fails to parse now matches nothing instead of everything.\n- **Page detection**: regex literals such as `/page/` are no longer mistaken for the host `page` variable, removing dead paging entries.\n- **Regex dialect**: mid-pattern `i` / `s` / `m` / `d` flags, `\\Q..\\E` quantifier order, leading `]` in character classes and similar edges.\n- **Requests and timeouts**: HTTP calls gain an overall deadline across retries, send timeouts and cancellation tokens; the forwarding proxy flushes with an upper bound; timeouts no longer re-send POSTs.\n- **Per-source state**: source variables, discovery options, discovery caches, cookies and page caches use one key per source instead of a single shared blob; legacy keys migrate on first read.\n- **Other**: `__webview` and batch `__fetchUrls` are explicitly mutually exclusive; missing meta processors stop immediately and prefetch hits on a verification wall rethrow; built-in sources recompute video cache headers and fall back to `detailUrl` on rendered HTML.\n\n### 📄 Docs\n\n- Selector cheat sheets added to both language versions of the developer guide; platform support and ECH notes corrected against actual artifacts; source-author docs updated for selectors and placeholders.\n\n### 🧪 Tests & limits\n\n- New and updated parity tests and unit tests (70 selector cases, 23 JS semantics, 20 source-variable, 27 page-detection, backup ZIP, archive identity, sharded storage); `dart analyze lib` reports 0 errors against official dependencies.\n- A few paths (archive folder moves, WebDAV source refresh) still lack end-to-end automation and need on-device checks; QuickJS pure-computation loops still cannot be interrupted.\n\n---\n\n## ⬆️ Install & upgrade\n\n- This is a branch test build; Android / Windows / Linux / macOS / iOS / HarmonyOS artifacts ship in the same pre-release.\n- The same signing key applies, so overwrite-install works. The HarmonyOS HAP remains unsigned and must be signed before sideloading.\n\n## 📄 Disclaimer\n\n- NexHub ships no content sources. Everything comes from sources you import yourself; verify each source's legality and safety before use. You bear the risk of using them.\n",
+        "publishedAt": "2026-12-13T08:18:53Z",
+        "createdAt": "2026-12-13T08:03:02Z",
+        "body": "# NexHub v4.0.0-beta.8（预发布测试版）\n\n> 四合一媒体聚合客户端（动漫 / 漫画 / 小说 / 影视）—— 源即插件 · 共创社区。\n\n---\n\n## 🧪 4.0 的第八个测试版\n\nbeta.8 主打 **RSS 订阅体验大升级**：更新能在后台自动检测、通知按文章一条条发且点开直达正文、文章之间滑动切换、标题长文不再截断；同时继续补齐**书源兼容与安全加固**（SOCKS 代理、请求头、安全存储降级修复等）。相对 v4.0.0-beta.7 共 24 个提交。\n\n> - **本次仍是 `feature/legado-booksource-compat` 分支构建**，未合并主分支；版本号 v4.0.0-beta.8。\n> - **兼容性**：无破坏性数据变更，现有源、书架 / 收藏 / 阅读进度不用改、不用重新导入；沿用同一签名密钥可直接覆盖安装。\n> - **测试版提醒**：遇到问题请用「设置 → 高级 → 运行日志 → 导出日志文件」反馈，附机型与场景更有助于定位。\n\n> ⚠️ **本应用不内置任何内容源**，首次打开是空的。请先导入至少一个源 JSON 才能看到内容。源由社区共享维护，请自行评估其合规性与内容合法性。\n\n---\n\n## ✨ 本次更新内容\n\n### 📰 RSS 订阅：真正后台化、按篇通知\n\n- **后台自动检测（安卓 / 鸿蒙）**：订阅更新不再只在应用开着时检查。安卓用系统定时任务（最短 15 分钟）、鸿蒙用延迟任务（受系统配额约束），退到后台甚至进程被回收后也会按周期唤醒检测；设置页新增「后台检测」一行，显示系统实际生效间隔与上次检测结果，登记失败可点一下重试。\n- **通知列出具体文章**：不再只说「有 N 条新内容」，而是直接列出文章标题；点通知能直接打开那篇文章（缓存没有也能从历史记录进），隐私「隐藏通知内容」开启时仍只显示中性提示。一次更新超过 10 条会折叠成「另有 N 条」。\n- **通知按文章拆分**：一条通知对应一篇文章，点哪条进哪篇；同一篇的通知 ID 固定，重复检测不会冒出两条。\n- **订阅标题兜底**：标题为空或就等于地址时，自动取地址末段当可读标题；订阅地址抓取失败时列表里也不会挂一长串 URL。\n- **RSSHub 路由订阅**：填 `rsshub://` 开头的路由会自动拼成你设置的 RSSHub 实例地址，输入时实时显示转换结果；换实例时，用旧实例的订阅会跟着迁移过去。\n\n### 📖 文章阅读：滑动切篇、标题不截断\n\n- **滑动切换上下篇**：文章之间可以直接左右滑或上下滑切换（方向在「设置 → 播放与阅读 → RSS 阅读设置」里选），底部「上一篇 / 下一篇」按钮取消；纵向要先读到顶 / 底再继续拉才切，不会误触。\n- **切篇跟手 + 转场**：横向拖动时正文跟手移动、松手按位移和速度决定是否切篇，不够就回弹；切换时有顺滑的滑入过渡。\n- **逐页翻页**（横向模式）：一页一篇，滑动时能看到相邻文章，进入即标记已读。\n- **长标题循环滚动**：标题不再被省略号截断；首屏加载时先静置约 2.5 秒再滚，避免抖动；切篇后每篇都从顶部开始读。\n- **阅读设置归位**：切换方向、字体、颜色等集中在「设置 → 播放与阅读 → RSS 阅读设置」，漫画 / 小说阅读设置页也有入口；自动抓取全文的勾选现在改了立即生效。\n\n### 🧩 书源兼容与解析加固\n\n- **书源 SOCKS 代理**：书源声明 `socks4://` / `socks5://` 代理时会真正走代理建连（含账号密码与域名远端解析），失败不偷偷回落直连；顺带修好了全局网络设置与源「网络覆盖」里的 SOCKS5。\n- **页面宿主回取**：`@webjs` 规则可同步调用 `java.ajax` / `get` / `post` 等接口，无头渲染时站点自发的弹窗不再卡住。\n- **字体反爬**：字形键改用轮廓坐标串，同一字形不同编码也能还原。\n- **请求头聚合**：静默渲染、直连、验证页、视频嗅探等链路统一补齐防盗链头 / 站点头 / 路由头，解决「列表能进、播放页空白」。\n- **规则引擎**：XPath 谓词求不出来时不再静默全量命中；Base64 编解码与 Cookie 归一、时间格式化、EC 显式曲线参数对齐宿主语义；文件运算进入分段结算，不再空转到预算耗尽。\n- **检测接入关键字校验**：源声明了搜索关键字后，「检测可用性」会校验结果确实命中该关键字，避免误判可用。\n\n### 🔐 稳定与安全\n\n- **安全存储降级不再永久生效**：此前只要有一次读写失败（如启动早期插件未就绪），整个会话的凭据都会明文落盘；现在失败后会重试，安全存储恢复即回到加密路径，并清掉明文副本。\n- **社区文件**：新增行为准则、贡献指南与安全策略（含中英文），安全渠道改为 GitHub 私密漏洞报告。\n\n---\n\n## ⬆️ 安装与升级\n\n- 本版是分支测试版，Android / Windows / Linux / macOS / iOS / 鸿蒙产物发布在同一个预发布 Release 下。\n- 沿用同一签名密钥，可直接覆盖安装。鸿蒙 HAP 不带签名，需自行签名后侧载。\n\n## 📄 已知限制\n\n- 归档换目录、WebDAV 来源刷新等少数路径仍缺端到端自动化验收，需真机走查；纯 JS 死循环仍无法中断。\n- 部分解析 / 兼容改动已完成代码对拍，真机与真实代理环境验收仍以实际使用为准。\n\n## 📄 免责声明\n\n- NexHub 不内置任何内容源，所有内容均来自你自行导入的「源」；请在导入前自行确认来源的合法性与安全性，使用产生的风险由用户自行承担。\n\n---\n\n## English\n\n# NexHub v4.0.0-beta.8 (pre-release)\n\n> All-in-one media aggregator (anime / manga / novels / video) — Source-as-Plugin · co-created community.\n\n---\n\n## The eighth 4.0 test build\n\nbeta.8 is a major upgrade to the **RSS experience**: updates are checked in the background, notifications arrive one per article and open straight into it, articles swipe between each other, and long titles no longer get truncated. It also continues to improve **source compatibility and hardening** (SOCKS proxies, request headers, secure-storage downgrade fix, and more). 24 commits since v4.0.0-beta.7.\n\n> - **Still built from the `feature/legado-booksource-compat` branch**, not merged into main; version v4.0.0-beta.8.\n> - **Compatibility**: no breaking data changes — existing sources, bookshelves / favorites / reading progress need no edits or re-import; the same signing key applies, so overwrite-install works.\n> - **Beta note**: when reporting, use Settings → Advanced → Runtime Log → Export log file; include your device model and scenario to help pinpoint issues.\n\n> ⚠️ **This app ships with no content sources.** It is empty on first launch. Import at least one source JSON before you can see anything. Sources are shared by the community; assess their compliance and legality yourself.\n\n---\n\n## ✨ What's new\n\n### 📰 RSS: truly backgrounded, per-article notifications\n\n- **Background auto-check (Android / HarmonyOS)**: feed updates are no longer checked only while the app is open. Android uses a system periodic task (15 min minimum); HarmonyOS uses a deferred task (subject to system quota), so checks still wake up in the background or after the process is reclaimed. A new \"Background check\" row in settings shows the system's effective interval and last result, with a retry if registration fails.\n- **Notifications list actual articles**: no more \"N new items\" — article titles are listed directly; tapping opens that article (falls back to history if not cached). Privacy \"hide notification content\" still shows only a neutral message. More than 10 items in one batch collapse into \"and N more\".\n- **One notification per article**: each article gets its own notification; tap the one you want. Notification IDs are stable per article, so repeated checks never produce duplicates.\n- **Feed title fallback**: when a title is empty or just the URL, the last path segment is used as a readable title; a failed RSSHub fetch no longer leaves a long URL in the list.\n- **RSSHub route subscriptions**: addresses starting with `rsshub://` are expanded with your configured RSSHub instance (preview shown as you type); switching instances migrates existing subscriptions over.\n\n### 🔧 Source compatibility and parsing hardening\n\n- **SOCKS proxies for sources**: a source declaring `socks4://` / `socks5://` now actually connects through the proxy (including auth and remote DNS), with no silent fallback to direct. Also fixes SOCKS5 in global network settings and per-source overrides.\n- **Page host callbacks**: `@webjs` rules can synchronously call `java.ajax` / `get` / `post`; spontaneous `prompt` dialogs no longer stall headless rendering.\n- **Font anti-scraping**: glyph keys now use outline coordinate strings, so the same glyph maps across different encodings.\n- **Request headers**: silent rendering, direct fetch, verification pages and video sniffing now share the anti-hotlink / site / route header aggregation — fixing \"list loads but player is blank\".\n- **Rule engine**: XPath predicates no longer silently match everything when unevaluable; Base64, cookie normalization, date formatting and explicit EC curve parameters align with host semantics; file operations join replay settlement instead of spinning until the budget runs out.\n- **Probe keyword check**: when a source declares a search keyword, \"Check availability\" verifies results actually contain it.\n\n### 🔐 Stability and security\n\n- **Secure-storage downgrade is no longer permanent**: previously a single failed read/write (e.g. plugin not ready at startup) made credentials fall back to plaintext for the whole session. It now retries on the next access and returns to the encrypted path once secure storage recovers, clearing the plaintext copy.\n- **Community files**: added a code of conduct, contribution guide and security policy (both languages), with GitHub private vulnerability reporting as the security channel.\n\n---\n\n## ⬆️ Install & upgrade\n\n- This is a branch test build; Android / Windows / Linux / macOS / iOS / HarmonyOS artifacts ship in the same pre-release.\n- The same signing key applies, so overwrite-install works. The HarmonyOS HAP remains unsigned and must be signed before sideloading.\n\n## 📄 Known limitations\n\n- A few paths (archive folder moves, WebDAV source refresh) still lack end-to-end automation and need on-device checks; pure-JS infinite loops still cannot be interrupted.\n- Some parsing / compatibility changes have passed code-level parity checks; on-device and real-proxy acceptance still depends on actual use.\n\n## 📄 Disclaimer\n\n- NexHub ships no content sources. Everything comes from sources you import yourself; verify each source's legality and safety before use. You bear the risk of using them.\n",
         "assets": [
           {
             "name": "app-arm64-v8a-release.apk",
-            "size": 88584943,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/app-arm64-v8a-release.apk"
+            "size": 89162186,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/app-arm64-v8a-release.apk"
           },
           {
             "name": "app-armeabi-v7a-release.apk",
-            "size": 85272699,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/app-armeabi-v7a-release.apk"
+            "size": 85800794,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/app-armeabi-v7a-release.apk"
           },
           {
             "name": "app-release.apk",
-            "size": 217471123,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/app-release.apk"
+            "size": 218392434,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/app-release.apk"
           },
           {
             "name": "app-x86_64-release.apk",
-            "size": 94622253,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/app-x86_64-release.apk"
+            "size": 95199500,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/app-x86_64-release.apk"
           },
           {
             "name": "NexHub-ios.ipa",
-            "size": 44216113,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-ios.ipa"
+            "size": 44274557,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-ios.ipa"
           },
           {
             "name": "NexHub-linux-x64.AppImage",
-            "size": 131099128,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-linux-x64.AppImage"
+            "size": 131172856,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-linux-x64.AppImage"
           },
           {
             "name": "NexHub-linux-x64.deb",
-            "size": 30337438,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-linux-x64.deb"
+            "size": 30402676,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-linux-x64.deb"
           },
           {
             "name": "NexHub-linux-x64.tar.gz",
-            "size": 37792066,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-linux-x64.tar.gz"
+            "size": 37844409,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-linux-x64.tar.gz"
           },
           {
             "name": "NexHub-macos.dmg",
-            "size": 84674526,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-macos.dmg"
+            "size": 85359457,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-macos.dmg"
           },
           {
             "name": "NexHub-macos.zip",
-            "size": 75394431,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-macos.zip"
+            "size": 75501576,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-macos.zip"
           },
           {
             "name": "NexHub-ohos-arm64-unsigned.hap",
-            "size": 108972096,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-ohos-arm64-unsigned.hap"
+            "size": 109153537,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-ohos-arm64-unsigned.hap"
           },
           {
-            "name": "NexHub-setup-4.0.0-beta.7.exe",
-            "size": 49520845,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-setup-4.0.0-beta.7.exe"
+            "name": "NexHub-setup-4.0.0-beta.8.exe",
+            "size": 49555987,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-setup-4.0.0-beta.8.exe"
           },
           {
             "name": "NexHub-windows-x64.zip",
-            "size": 67854357,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.7/NexHub-windows-x64.zip"
+            "size": 67916902,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.8/NexHub-windows-x64.zip"
           }
         ]
       },
@@ -1058,7 +1058,7 @@
       "repo": "XziXmn/legado-X",
       "term": "legado-branch-x",
       "note": "阅读 Sigma 分支。",
-      "stars": 18,
+      "stars": 19,
       "sourceUpdatedAt": "2026-09-03T01:00:22Z",
       "githubArchived": false,
       "release": {
@@ -1121,35 +1121,35 @@
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
       "stars": 10,
-      "sourceUpdatedAt": "2026-12-13T02:22:40+08:00",
+      "sourceUpdatedAt": "2026-12-13T05:25:14+08:00",
       "githubArchived": false,
       "release": {
-        "name": "阅读_E-ink_3.26.121302",
-        "tagName": "阅读_E-ink_3.26.121302",
+        "name": "阅读_E-ink_3.26.121305",
+        "tagName": "阅读_E-ink_3.26.121305",
         "prerelease": false,
-        "publishedAt": "2026-12-13T02:22:40+08:00",
-        "createdAt": "2026-12-13T02:22:40+08:00",
-        "body": "- 快速切换夜间\r\n- 修复已知问题\r\n- 新增未知问题",
+        "publishedAt": "2026-12-13T05:25:14+08:00",
+        "createdAt": "2026-12-13T05:25:14+08:00",
+        "body": "- 正文对话字号分离调节\r\n- 阅读页面快速切换夜间",
         "assets": [
-          {
-            "name": "阅读_E-ink_3.26.121302.apk",
-            "size": 8182152,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121302/%E9%98%85%E8%AF%BB_E-ink_3.26.121302.apk"
-          },
           {
             "name": "阅读遥控-v1.2.0.rpk",
             "size": 141152,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121302/%E9%98%85%E8%AF%BB%E9%81%A5%E6%8E%A7-v1.2.0.rpk"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121305/%E9%98%85%E8%AF%BB%E9%81%A5%E6%8E%A7-v1.2.0.rpk"
           },
           {
-            "name": "阅读_E-ink_3.26.121302.zip",
-            "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121302.zip"
+            "name": "阅读_E-ink_3.26.121305.apk",
+            "size": 8182152,
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121305/%E9%98%85%E8%AF%BB_E-ink_3.26.121305.apk"
           },
           {
-            "name": "阅读_E-ink_3.26.121302.tar.gz",
+            "name": "阅读_E-ink_3.26.121305.zip",
             "size": null,
-            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121302.tar.gz"
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121305.zip"
+          },
+          {
+            "name": "阅读_E-ink_3.26.121305.tar.gz",
+            "size": null,
+            "browserDownloadUrl": "https://gitee.com/lyj09x/legado/archive/refs/tags/%E9%98%85%E8%AF%BB_E-ink_3.26.121305.tar.gz"
           }
         ]
       },
