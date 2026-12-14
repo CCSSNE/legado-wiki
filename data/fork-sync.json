@@ -427,9 +427,16 @@
       "upstreamRepo": "Kototoro-app/Kototoro",
       "upstreamBranch": "devel",
       "backupRepo": "legado-backup/legado-kototoro",
-      "activeBranch": "devel",
-      "generation": 1,
-      "retired": [],
+      "activeBranch": "backup/v2-0244b0ef979168b0d1eaf2958f840b442915d517",
+      "generation": 2,
+      "retired": [
+        {
+          "branch": "devel",
+          "head": "254b30695f8cf61e47f8db4b727288ef66570cdd",
+          "retiredAt": "2026-12-14T08:13:39.013Z",
+          "reason": "diverged"
+        }
+      ],
       "status": "active"
     },
     "kaiyuan": {
@@ -1315,9 +1322,9 @@
       "repo": "Kototoro-app/Kototoro",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-11-20T18:47:27.358Z",
+      "since": "2026-12-14T08:13:40.752Z",
       "backupRepo": "legado-backup/legado-kototoro",
-      "activeBranch": "devel",
+      "activeBranch": "backup/v2-0244b0ef979168b0d1eaf2958f840b442915d517",
       "events": [
         {
           "at": "2026-10-05T01:30:04.857Z",
@@ -1343,6 +1350,11 @@
           "at": "2026-11-20T18:47:27.358Z",
           "type": "restored",
           "message": "恢复同步；Kototoro-app/Kototoro:devel → legado-backup/legado-kototoro:devel 已同步"
+        },
+        {
+          "at": "2026-12-14T08:13:40.752Z",
+          "type": "rotated",
+          "message": "历史 diverged：旧分支已保留，legado-backup/legado-kototoro/backup/v2-0244b0ef979168b0d1eaf2958f840b442915d517 接收新历史"
         }
       ]
     },
@@ -1530,5 +1542,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-13T18:22:22.383Z"
+  "checkedAt": "2026-12-14T08:13:51.491Z"
 }
