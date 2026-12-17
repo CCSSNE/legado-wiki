@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:17:00.376Z",
+  "generatedAt": "2026-12-17T18:31:08.638Z",
   "branches": [
     {
       "id": "c",
@@ -10,20 +10,20 @@
       "pinned": true,
       "note": "站长开发。",
       "stars": 249,
-      "sourceUpdatedAt": "2026-12-17T03:30:04Z",
+      "sourceUpdatedAt": "2026-12-17T17:15:16Z",
       "githubArchived": false,
       "release": {
-        "name": "公开版 Pre：日志分享与书架修复 v3.26.103013",
-        "tagName": "v3.26.103013",
-        "prerelease": true,
-        "publishedAt": "2026-10-30T13:38:10Z",
+        "name": "阅读C 正式版 v3.26.121715（10916）",
+        "tagName": "v3.26.121715",
+        "prerelease": false,
+        "publishedAt": "2026-12-17T17:13:48Z",
         "createdAt": "2026-08-30T00:00:00Z",
-        "body": "Pre 预览版：含未广泛验证的新功能，Latest 标记保持在正式版不动。\n\n相对 v3.26.103011 的变化（均为开源构建包含的主代码功能）：\n- 日志面板补分享入口：崩溃日志、普通日志、AI 日志均可直接分享，降低日志收集成本\n- 修复书架 diff 热路径性能问题：不再在每次对比时拼接 shelfKey 字符串，改为直接比较身份字段，解决书架内容变化时可能触发的内存溢出崩溃\n- 图片缓存动态扩容上限收紧为堆预算的 25%，不再逼近整个堆上限，降低大图场景下的内存压力\n- 应用冻结检测去重：重复 init 不再叠加多重 postDelayed 检测链\n\n包名 io.legado.app.c，可与自用版（io.legado.app.dev）共存安装。\n",
+        "body": "阅读C 正式版 v3.26.121715（10916）：眼动翻页功能与相机能力完善。\n\n本次为正式版，含眼动翻页相关更新（均为开源构建包含的 main 主代码功能）：\n\n- 新增眼动图像处理设置：可实时查看摄像头预览与识别质量（人脸检出率、有效视线率、眼宽、视线抖动、采样帧率），并提供可拖动悬浮预览窗。\n- 曝光能力完善：支持手动曝光（ISO/快门）、曝光补偿 EV、AE 帧率下限、降噪、抗闪烁、采集分辨率与数码变焦；新增程序接管曝光（低光下按设定帧率下限自动延长曝光）。\n- 图像处理参数可调：数字亮度增益、Gamma、对比度、饱和度、黑场/白场；识别阈值、翻页触发区百分比、停留时间等全部暴露可调。\n- 调试辅助：全屏底部判定辅助线、停留倒计时悬浮框、每次采样点位置日志，方便观察触发逻辑。\n- 相机能力探测：启动时读取并记录本机支持的曝光/ISO/帧率/变焦/降噪/抗闪烁能力，参数按设备能力收敛。\n\n包名 io.legado.app.c，可与自用版（io.legado.app.dev）共存安装。",
         "assets": [
           {
-            "name": "legado_oss_3.26.103013_10915.apk",
-            "size": 44424373,
-            "browserDownloadUrl": "https://github.com/CCSSNE/legadoC/releases/download/v3.26.103013/legado_oss_3.26.103013_10915.apk"
+            "name": "legado_oss_3.26.121715_10916.apk",
+            "size": 44546649,
+            "browserDownloadUrl": "https://github.com/CCSSNE/legadoC/releases/download/v3.26.121715/legado_oss_3.26.121715_10916.apk"
           }
         ]
       },
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7767,
+      "stars": 7771,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2259,
+      "stars": 2262,
       "sourceUpdatedAt": "2026-12-14T15:05:47Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 395,
+      "stars": 396,
       "sourceUpdatedAt": "2026-12-11T11:21:36Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 216,
+      "stars": 217,
       "sourceUpdatedAt": "2026-12-12T19:44:36Z",
       "githubArchived": false,
       "release": {
@@ -604,7 +604,7 @@
       "repo": "ovo066/MoRead",
       "term": "legado-branch-moread",
       "note": "原生 Android 本地小说阅读器 + AI 伴读。",
-      "stars": 155,
+      "stars": 156,
       "sourceUpdatedAt": "2026-11-20T08:45:54Z",
       "githubArchived": false,
       "release": {
@@ -1133,7 +1133,7 @@
         "assets": [
           {
             "name": "阅读遥控-v1.9.5.rpk",
-            "size": null,
+            "size": 215466,
             "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121521/%E9%98%85%E8%AF%BB%E9%81%A5%E6%8E%A7-v1.9.5.rpk"
           },
           {
