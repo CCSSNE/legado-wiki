@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:12:46.306Z",
+  "generatedAt": "2026-12-17T05:59:57.234Z",
   "branches": [
     {
       "id": "c",
@@ -10,7 +10,7 @@
       "pinned": true,
       "note": "站长开发。",
       "stars": 250,
-      "sourceUpdatedAt": "2026-12-16T15:28:43Z",
+      "sourceUpdatedAt": "2026-12-17T03:30:04Z",
       "githubArchived": false,
       "release": {
         "name": "公开版 Pre：日志分享与书架修复 v3.26.103013",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47409,
+      "stars": 47411,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7755,
+      "stars": 7759,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3298,
+      "stars": 3301,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -904,35 +904,35 @@
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
       "stars": 43,
-      "sourceUpdatedAt": "2026-12-16T10:57:35Z",
+      "sourceUpdatedAt": "2026-12-17T03:05:26Z",
       "githubArchived": false,
       "release": {
-        "name": "Pre-release 3.26.17-beta.47",
-        "tagName": "3.26.17-beta.47",
+        "name": "Pre-release 3.26.17-beta.48",
+        "tagName": "3.26.17-beta.48",
         "prerelease": true,
-        "publishedAt": "2026-12-15T08:27:51Z",
-        "createdAt": "2026-12-15T07:09:28Z",
-        "body": "**此版本为测试版，会存在不稳定问题。**\n\n# 更新日志\n\n墨本阅读——开源阅读 legado 的墨水屏增强发行版：同一本书，两种读法。\n\n## 3.26.17-beta（预发布）\n\n本次更新：墨水屏阅读恢复页眉页脚分隔线，适配主题感知正文与图片缓存，修正横屏锁屏方向；修复段评气泡开关、换源缓存、同名书副本状态与阅读排版等问题。\n\n### 新增\n\n* 墨水屏阅读页显示页眉、页脚分隔线，与完整模式排版设置的开关保持一致；此前版本墨水屏模式一律不显示分隔线\n\n### 修复\n\n* 墨水屏阅读适配主题感知章节缓存：阅读配色或系统深浅色变化后自动重新加载当前正文与图片，目录页缓存标记同步刷新\n* 墨水屏横屏（全局方向）锁屏画面不再旋转或拉伸，按面板原生尺寸摆正，章节插图保持正确朝向\n* 段评气泡显示开关回归原模式设置，并与墨水屏阅读菜单共用；升级后如需保持关闭，请重新设置\n* 换源默认不再删除已下载章节，之前显式保存的设置不受影响\n* 修复阅读排版在部分字体与标点下行尾裁字、列表和引用首行缩进重复、字距偏差，以及整宽 SVG 卡片首次分页占位比例错误的问题\n* 修复同名书籍不同副本之间的阅读状态与进度可能相互串写的问题\n* 修复书源登录、购买本章与段评网页弹窗顶部被系统栏遮挡或留白的问题\n* 修复段评气泡图片地址参与章节缓存判定、解析导致异常的问题\n* 修复近期版本在国内网络下载更新慢、容易失败的问题：优先使用镜像加速，下载失败自动换地址重试\n* 开启正文斜体时，部分被规则修饰的文字不再被错误显示为正体",
+        "publishedAt": "2026-12-17T03:05:10Z",
+        "createdAt": "2026-12-17T02:49:40Z",
+        "body": "**此版本为测试版，会存在不稳定问题。**\n\n# 更新日志\n\n墨本阅读——开源阅读 legado 的墨水屏增强发行版：同一本书，两种读法。\n\n## 3.26.17-beta（预发布）\n\n本次更新：更新后首次启动自动展示本版更新日志；书签角标改为可点击的折角样式；页眉页脚电量等视觉与完整模式对齐；外接键盘标准翻页键对齐完整模式键位。\n\n### 新增\n\n* 更新后首次启动自动弹出本版更新日志，仅提示一次\n* 书签角标改为折角样式，点击右上角折角即可添加或删除书签，屏保画面同步显示\n* 阅读支持标准翻页键：PageUp、方向上、方向左为上一页，PageDown、方向下、方向右、空格为下一页；自定义按键设置优先，不受音量键开关控制\n\n### 修复\n\n* 阅读页眉页脚视觉对齐完整模式：电量显示为经典电池框内电量，字号与设置一致\n* 页角书签角标贴屏幕顶部并避让状态栏，屏保画面同步修正",
         "assets": [
           {
             "name": "mapping-core.txt",
-            "size": 392284036,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.47/mapping-core.txt"
+            "size": 392497455,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.48/mapping-core.txt"
           },
           {
-            "name": "moben-3.26.17-beta.47-core-arm64-v8a.apk",
-            "size": 24273863,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.47/moben-3.26.17-beta.47-core-arm64-v8a.apk"
+            "name": "moben-3.26.17-beta.48-core-arm64-v8a.apk",
+            "size": 24274347,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.48/moben-3.26.17-beta.48-core-arm64-v8a.apk"
           },
           {
-            "name": "moben-3.26.17-beta.47-core-armeabi-v7a.apk",
-            "size": 23813684,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.47/moben-3.26.17-beta.47-core-armeabi-v7a.apk"
+            "name": "moben-3.26.17-beta.48-core-armeabi-v7a.apk",
+            "size": 23814176,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.48/moben-3.26.17-beta.48-core-armeabi-v7a.apk"
           },
           {
-            "name": "moben-3.26.17-beta.47-core-universal.apk",
-            "size": 30846398,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.47/moben-3.26.17-beta.47-core-universal.apk"
+            "name": "moben-3.26.17-beta.48-core-universal.apk",
+            "size": 30846890,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.48/moben-3.26.17-beta.48-core-universal.apk"
           }
         ]
       },
@@ -946,7 +946,7 @@
       "tag": "m",
       "repo": "syq17496152/legado",
       "term": "legado-branch-m",
-      "stars": 30,
+      "stars": 31,
       "sourceUpdatedAt": "2026-12-08T14:58:18Z",
       "githubArchived": false,
       "release": {
