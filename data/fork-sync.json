@@ -1488,9 +1488,9 @@
     "yedu": {
       "name": "夜讀",
       "repo": "bennytsai1234/Night-Reader",
-      "status": "normal",
-      "message": "正常同步",
-      "since": "2026-12-11T03:48:14.255Z",
+      "status": "error",
+      "message": "比较历史 HTTP 404: Not Found",
+      "since": "2026-12-18T23:02:28.852Z",
       "backupRepo": "legado-backup/legado-yedu",
       "activeBranch": "backup/v2-2334a9869949008425524664eadd1d084859ca35",
       "events": [
@@ -1533,6 +1533,11 @@
           "at": "2026-12-11T03:48:14.255Z",
           "type": "restored",
           "message": "恢复同步；bennytsai1234/Night-Reader:beta → legado-backup/legado-yedu:backup/v2-2334a9869949008425524664eadd1d084859ca35 已同步"
+        },
+        {
+          "at": "2026-12-18T23:02:28.852Z",
+          "type": "error",
+          "message": "比较历史 HTTP 404: Not Found"
         }
       ]
     },
@@ -1553,5 +1558,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-18T19:14:11.460Z"
+  "checkedAt": "2026-12-18T23:02:29.762Z"
 }
