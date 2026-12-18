@@ -288,13 +288,19 @@
       "upstreamRepo": "Mupceet/EssentialReader",
       "upstreamBranch": "eink/port/md3/modules",
       "backupRepo": "legado-backup/legado-moben",
-      "activeBranch": "backup/v2-c137b6b91c7cda3124c24636fa16fd14695890fc",
-      "generation": 2,
+      "activeBranch": "backup/v3-9304572f43d61440ef7963ba7bd0cd0f43a7c3e9",
+      "generation": 3,
       "retired": [
         {
           "branch": "md3/port/eink",
           "head": "cfe0f058166217f14d5e63447702842aed3658fd",
           "retiredAt": "2026-10-08T16:53:57.510Z",
+          "reason": "diverged"
+        },
+        {
+          "branch": "backup/v2-c137b6b91c7cda3124c24636fa16fd14695890fc",
+          "head": "1bbeb5f7808ebf6aa10dbf3b0ca32f8601cd6ada",
+          "retiredAt": "2026-12-18T14:20:36.591Z",
           "reason": "diverged"
         }
       ],
@@ -1065,9 +1071,9 @@
       "repo": "Mupceet/EssentialReader",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-11-21T22:19:27.564Z",
+      "since": "2026-12-18T14:20:38.331Z",
       "backupRepo": "legado-backup/legado-moben",
-      "activeBranch": "backup/v2-c137b6b91c7cda3124c24636fa16fd14695890fc",
+      "activeBranch": "backup/v3-9304572f43d61440ef7963ba7bd0cd0f43a7c3e9",
       "events": [
         {
           "at": "2026-10-05T01:29:54.886Z",
@@ -1098,6 +1104,11 @@
           "at": "2026-11-21T22:19:27.564Z",
           "type": "restored",
           "message": "恢复同步；Mupceet/EssentialReader:eink/port/md3/modules → legado-backup/legado-moben:backup/v2-c137b6b91c7cda3124c24636fa16fd14695890fc 已同步"
+        },
+        {
+          "at": "2026-12-18T14:20:38.331Z",
+          "type": "rotated",
+          "message": "历史 diverged：旧分支已保留，legado-backup/legado-moben/backup/v3-9304572f43d61440ef7963ba7bd0cd0f43a7c3e9 接收新历史"
         }
       ]
     },
@@ -1542,5 +1553,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-18T07:09:07.848Z"
+  "checkedAt": "2026-12-18T14:21:03.542Z"
 }
