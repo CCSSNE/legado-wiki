@@ -51,9 +51,9 @@ GitHub 下载加速条（开关 + 代理源选择，记忆在 localStorage）
 ```
 
 - **排序**：`阅读 C（站长开发，pinned）` 永远第一；其余按 Star 从高到低。Star 同步失败显示“Star 同步失败”并沉底。
-- **Release**：只取各仓库最新的一个 Release（含预发布，会打“测试版”标）。原版和 Tauri 的上游已删库，卡片显示的是站长补档仓（`CCSSNE/legado`、`CCSSNE/Legado-Tauri`）的备份 Release，并注明来源。
+- **Release**：只取各仓库最新的一个 Release（含预发布，会打“测试版”标）。原版、Tauri、MAX、Cmbok 的上游已删库，卡片显示的是补档仓（`CCSSNE/legado`、`CCSSNE/Legado-Tauri`、`legado-backup/legado-max`、`legado-backup/legado-cmbok`）的备份 Release，并注明来源。
 - **下载行**：每个附件一行，显示大小（B/KB/MB/GB）。加速开关打开时，下载链接自动改写为 `代理前缀 + 原地址`，代理源（`gh-proxy.com / ghfast.top`）可切换，选择会记住。
-- **Fork / 相关行**：原版、Tauri 显示 `Fork 补档`；i阅读显示 GitHub 镜像 + CNB 上游地址。`skipAutoForks` 的条目不自动拉 fork 列表。
+- **Fork / 相关行**：原版、Tauri、MAX、Cmbok 显示 `Fork 补档`；i阅读显示 GitHub 镜像 + CNB 上游地址。`skipAutoForks` 的条目不自动拉 fork 列表。
 - **评论**：giscus，每个分支一个独立 `term`（如 `legado-branch-c`），对应 `CCSSNE/legado-wiki` 的 Discussions 下独立讨论串。懒加载，收起/展开不丢已加载内容。
 
 ---
@@ -70,7 +70,7 @@ GitHub 下载加速条（开关 + 代理源选择，记忆在 localStorage）
 | 平台绿标 / 状态标 | ✅ 人工标 `platforms` 与 `halfOpen/closed/paid/incompatible` | `abandoned` 可人工（`manualAbandoned`）可自动（见下） |
 | 备注、tag、置顶、补档地址 | ✅ `note / tag / pinned / backupRelease / forks / upstreamUrl / allowNoRelease` 全手写 | — |
 | Star、源码更新时间、是否归档、fork 关系 | — | ✅ 每小时调 GitHub API 回填（`update-data.mjs`） |
-| Release 标题/时间/说明/附件 | — | ✅ 每小时取各仓最新一个 Release；原版/Tauri 取补档仓指定 tag |
+| Release 标题/时间/说明/附件 | — | ✅ 每小时取各仓最新一个 Release；原版/Tauri/MAX/Cmbok 取补档仓指定 tag |
 | 弃坑标 | ✅ 作者声明停更的手写 `manualAbandoned` 直接判弃坑 | ✅ 无手写时按规则判：无公开 Release（且源码超半年没动，`allowNoRelease` 除外）算弃坑；或 Release 与源码**都**超半年没更新算弃坑（半年 = 183 天） |
 | 卡片顺序 | ✅ 站长（`pinned`）置顶是人工的 | ✅ 其余按实时 Star 自动排 |
 | fork 备份（`legado-backup` 组织） | ✅ 名单来自收录表（`backupRelease / skipAutoForks` 的跳过） | ✅ 每小时 `fork-versions.mjs`：正常历史安全快进；历史变化自动新建分支保留旧历史；按仓库 ID 跟随改名；不可见仍持续探测，恢复自动同步。连接/权限失败报错，状态与事件见 [备份同步状态](backup-status.html) 和 [规则说明](docs/fork-backup-generations.md) |
@@ -142,4 +142,4 @@ data/cnb-sync.json          # 半自动：非 GitHub 镜像映射（CNB/Gitee）
 ## 交流与纠错
 
 - 提交新软件、补充信息或纠错：加 QQ 群 `1004372141`（也是阅读 C 交流群），或到本站开源地址 https://github.com/CCSSNE/legado-wiki 提 Issue / Discussion。
-- 原版和 Tauri 使用独立补档仓库的 Release 下载入口，删库不影响下载。
+- 原版、Tauri、MAX、Cmbok 使用独立补档仓库的 Release 下载入口，删库不影响下载。

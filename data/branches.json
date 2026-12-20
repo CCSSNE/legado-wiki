@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:28:36.576Z",
+  "generatedAt": "2026-12-20T09:35:42.120Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47432,
+      "stars": 47433,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7820,
+      "stars": 7824,
       "sourceUpdatedAt": "2026-12-14T16:00:29Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3324,
+      "stars": 3325,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -204,7 +204,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2281,
+      "stars": 2284,
       "sourceUpdatedAt": "2026-12-14T15:05:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 727,
+      "stars": 728,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -947,7 +947,7 @@
       "repo": "syq17496152/legado",
       "term": "legado-branch-m",
       "stars": 32,
-      "sourceUpdatedAt": "2026-12-08T14:58:18Z",
+      "sourceUpdatedAt": "2026-12-20T09:04:29Z",
       "githubArchived": false,
       "release": {
         "name": "3.26.120822",
@@ -1250,17 +1250,57 @@
       "repo": "youfengknight/Legado_Max",
       "term": "legado-branch-max",
       "note": "原版 MAX 已宣布不再维护，家族各分支独立发版。",
-      "manualAbandoned": "作者已声明不再维护",
+      "skipAutoForks": true,
+      "forks": [
+        {
+          "name": "legado-backup/legado-max",
+          "repo": "legado-backup/legado-max",
+          "url": "https://github.com/legado-backup/legado-max",
+          "stars": 0,
+          "updatedAt": "2026-10-06T15:30:19Z"
+        }
+      ],
+      "backupRelease": {
+        "repo": "legado-backup/legado-max",
+        "tag": "backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6"
+      },
+      "manualAbandoned": "上游仓库已删除，作者已声明不再维护",
       "stars": null,
       "sourceUpdatedAt": null,
       "githubArchived": false,
-      "release": null,
+      "release": {
+        "name": "legado_app_3.26.061723（备份）",
+        "tagName": "backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6",
+        "prerelease": true,
+        "publishedAt": "2026-10-05T02:38:45Z",
+        "createdAt": "2026-06-05T14:19:50Z",
+        "body": "### 更新内容\r\n#### 此版本有崩溃bug，该项目不再维护。\r\n* fix：普通朗读模式下按返回可以关闭朗读\r\n* 优化悬浮播放关闭按钮\r\n* 页眉和页脚上下边距最大值从100dp改为200dp\r\n* 封装Compose dialog\r\n* 优化与封装Compose的AppConfirmDialog的dialog\r\n* fix：调试模式改为调试工具\r\n* 文档：补充调试专属日志设计说明\r\n* 文档：修正调试专属日志设计说明中的 putNotSave 描述\r\n* 文档：补充调试专属日志功能实现计划\r\n* 调试日志：新增调试专属日志模式的 PreferKey 常量\r\n* 调试日志：新增 AppConfig.debugLogOnlyCategories 测试\r\n* 调试日志：回滚 AppConfig.debugLogOnlyCategories 测试\r\n* 调试日志：新增 AppConfig 的专属开关和分类配置\r\n* 完善调试专属日志分流与配置入口\r\n* feat：离线缓存界面增加文件大小，字典规则界面增加快速滚动条\r\n* fix：多个界面默认显示快速滚动条\r\n* fix：去除300ms防抖延迟造成文字上下跳动，选择恢复文件界面优化按钮颜色\r\n* fix：选择恢复内容界面优化\r\n\r\n",
+        "assets": [
+          {
+            "name": "legado_beta_3.26.061723_release.apk",
+            "size": 24152888,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-max/releases/download/backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6/legado_beta_3.26.061723_release.apk"
+          },
+          {
+            "name": "legado_compat_3.26.061723_legacy.apk",
+            "size": 24152799,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-max/releases/download/backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6/legado_compat_3.26.061723_legacy.apk"
+          },
+          {
+            "name": "legado_plus_3.26.061723_releaseS.apk",
+            "size": 24152835,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-max/releases/download/backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6/legado_plus_3.26.061723_releaseS.apk"
+          }
+        ],
+        "sourceRepo": "legado-backup/legado-max",
+        "sourceUrl": "https://github.com/legado-backup/legado-max/releases/tag/backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6"
+      },
       "errors": [
         "仓库信息同步失败：GitHub API 404",
         "版本信息同步失败：GitHub API 404"
       ],
       "abandoned": "弃坑",
-      "abandonedReason": "作者已声明不再维护"
+      "abandonedReason": "上游仓库已删除，作者已声明不再维护"
     },
     {
       "id": "cmbok",
@@ -1269,16 +1309,62 @@
       "repo": "hlning/cmbok_app",
       "term": "legado-branch-cmbok",
       "note": "独立多平台应用，发布 Windows / iOS / 安卓安装包，兼容阅读书源。",
+      "skipAutoForks": true,
+      "forks": [
+        {
+          "name": "legado-backup/legado-cmbok",
+          "repo": "legado-backup/legado-cmbok",
+          "url": "https://github.com/legado-backup/legado-cmbok",
+          "stars": 4,
+          "updatedAt": "2026-11-02T18:47:28Z"
+        }
+      ],
+      "backupRelease": {
+        "repo": "legado-backup/legado-cmbok",
+        "tag": "backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71"
+      },
+      "manualAbandoned": "上游仓库已删除，作者停止维护",
       "stars": null,
       "sourceUpdatedAt": null,
       "githubArchived": false,
-      "release": null,
+      "release": {
+        "name": "V2.0.10版本（备份）",
+        "tagName": "backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71",
+        "prerelease": false,
+        "publishedAt": "2026-10-27T21:31:06Z",
+        "createdAt": "2026-10-26T13:35:49Z",
+        "body": "[√] 软件动画大量优化，提升使用体验\r\n[√] 拟真书架，没有一个能打的\r\n[√] 书源聚搜和复搜优化，可以一直搜索，可手动停止继续\r\n[√] 书源进入分类，添加返回分类页面功能\r\n[√] 书源仓库添加批量启用/禁用\r\n[√] 书架批量操作新增修改功能，支持修改封面 书名 作者\r\n[√] 书架批量操作新增手动去角标功能\r\n[√] 漫画详情页，添加换源功能\r\n[√] 图书阅读器左右/上下阅读模式优化\r\n[√] 修复阅读器看书串本的问题\r\n[√] 阅读器双页模式优化\r\n[√] 书架大文件夹支持长按进入详情与多选批量操作（全选/移出文件夹/移动书架/彻底删除等）\r\n[√] 修复部分bug，优化部分问题",
+        "assets": [
+          {
+            "name": "Cmbok-v7a-release.apk",
+            "size": 36295403,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-cmbok/releases/download/backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71/Cmbok-v7a-release.apk"
+          },
+          {
+            "name": "Cmbok.apk",
+            "size": 40092861,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-cmbok/releases/download/backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71/Cmbok.apk"
+          },
+          {
+            "name": "Cmbok_ios.ipa",
+            "size": 31726904,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-cmbok/releases/download/backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71/Cmbok_ios.ipa"
+          },
+          {
+            "name": "Cmbok_setup_2.0.10.exe",
+            "size": 29251409,
+            "browserDownloadUrl": "https://github.com/legado-backup/legado-cmbok/releases/download/backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71/Cmbok_setup_2.0.10.exe"
+          }
+        ],
+        "sourceRepo": "legado-backup/legado-cmbok",
+        "sourceUrl": "https://github.com/legado-backup/legado-cmbok/releases/tag/backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71"
+      },
       "errors": [
         "仓库信息同步失败：GitHub API 404",
         "版本信息同步失败：GitHub API 404"
       ],
       "abandoned": "弃坑",
-      "abandonedReason": "无公开 Release，且源码超过半年未更新"
+      "abandonedReason": "上游仓库已删除，作者停止维护"
     }
   ]
 }

@@ -46,7 +46,10 @@ const branches = [
     repo: 'youfengknight/Legado_Max',
     term: 'legado-branch-max',
     note: '原版 MAX 已宣布不再维护，家族各分支独立发版。',
-    manualAbandoned: '作者已声明不再维护'
+    skipAutoForks: true,
+    forks: [{ name: 'legado-backup/legado-max', repo: 'legado-backup/legado-max', url: 'https://github.com/legado-backup/legado-max' }],
+    backupRelease: { repo: 'legado-backup/legado-max', tag: 'backup-release/340886665-6c81df09dd6b711305230106c1ad92b822ee2a47d0f31b48e65e02ae14f0edf6' },
+    manualAbandoned: '上游仓库已删除，作者已声明不再维护'
   },
   {
     id: 'max-sum',
@@ -149,7 +152,11 @@ const branches = [
     tag: 'cmbok',
     repo: 'hlning/cmbok_app',
     term: 'legado-branch-cmbok',
-    note: '独立多平台应用，发布 Windows / iOS / 安卓安装包，兼容阅读书源。'
+    note: '独立多平台应用，发布 Windows / iOS / 安卓安装包，兼容阅读书源。',
+    skipAutoForks: true,
+    forks: [{ name: 'legado-backup/legado-cmbok', repo: 'legado-backup/legado-cmbok', url: 'https://github.com/legado-backup/legado-cmbok' }],
+    backupRelease: { repo: 'legado-backup/legado-cmbok', tag: 'backup-release/424308142-bdc8bf705b3c5e37162804881a0e87bdc6d272f266e211e4576dcfa792d44c71' },
+    manualAbandoned: '上游仓库已删除，作者停止维护'
   },
   {
     id: 'nexhub',
@@ -333,6 +340,8 @@ async function hydrateBranch(branch) {
       try {
         const release = await githubJson(`/repos/${branch.backupRelease.repo}/releases/tags/${branch.backupRelease.tag}`);
         result.release = normalizeRelease(release);
+        // 过滤掉备份系统内部的来源清单，页面只展示可下载的安装包
+        result.release.assets = (result.release.assets || []).filter(asset => !/^legado-backup-manifest-/.test(asset.name || ''));
         result.release.sourceRepo = branch.backupRelease.repo;
         result.release.sourceUrl = release.html_url;
       } catch (error) {
