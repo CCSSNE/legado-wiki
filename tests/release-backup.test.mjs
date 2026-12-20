@@ -57,6 +57,22 @@ test('fingerprints ignore download counters, but detect content, assets and tag 
   assert.notEqual(initial, releaseFingerprint({ ...release, body: 'changed' }, 'a'));
   assert.notEqual(initial, releaseFingerprint(release, 'b'));
   assert.notEqual(initial, releaseFingerprint({ ...release, assets: [] }, 'a'));
+  assert.equal(initial, releaseFingerprint({ ...release, assets: [
+    ...release.assets, { id: 9, name: 'app.apk_.apk', size: 10, updated_at: '2026-01-02', state: 'starter' }
+  ] }, 'a'));
+});
+test('unfinished starter assets are skipped and do not enter the fingerprint or transfers', async () => {
+  const source = { ...release, assets: [
+    { ...release.assets[0], state: 'uploaded' },
+    { id: 91, name: 'app.apk_.apk', state: 'starter', size: 10, digest: 'sha256:abc', updated_at: '2026-01-02' }
+  ] };
+  const f = fixture();
+  const snapshot = await backupRelease({ ...f.args, release: source });
+  assert.equal(snapshot.complete, true);
+  assert.equal(f.transfers, 1);
+  assert.ok(f.assets.some(a => a.name === 'app.apk'));
+  assert.ok(!f.assets.some(a => a.name === 'app.apk_.apk'));
+  assert.equal(f.target.draft, false);
 });
 test('backs up all attachments, manifest and tag before publishing; repeats do nothing', async () => {
   const f = fixture();

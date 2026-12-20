@@ -1,6 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
-import { backupRelease, listAll, releaseFingerprint } from './release-backup.mjs';
+import { backupRelease, downloadableAssets, listAll, releaseFingerprint } from './release-backup.mjs';
 import { releaseTransport } from './release-assets.mjs';
 
 const token = process.env.GITHUB_TOKEN;
@@ -75,7 +75,7 @@ try {
       // Newest first, at most one new snapshot per source each run; rotate the starting source.
       if (pending.length && completed < maxSnapshots && Date.now() < deadline) {
         const { release, object } = pending[0];
-        release.assets = await listAll(api, `/repos/${p.repo}/releases/${release.id}/assets`);
+        release.assets = downloadableAssets(await listAll(api, `/repos/${p.repo}/releases/${release.id}/assets`));
         attempting = releaseFingerprint(release, object.sha);
         await backupRelease({ sourceRepo: p.repo, backupRepo: p.backupRepo, release, tagObject: object,
           snapshots: p.snapshots, api, ...transport, shouldContinue: () => Date.now() < deadline,

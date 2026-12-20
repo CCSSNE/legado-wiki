@@ -4,7 +4,7 @@ export function releaseFingerprint(release, tagObjectSha) {
   return createHash('sha256').update(JSON.stringify({
     id: release.id, tag: release.tag_name, tagObjectSha, name: release.name, body: release.body,
     prerelease: release.prerelease, publishedAt: release.published_at, updatedAt: release.updated_at,
-    assets: release.assets.map(a => ({ id: a.id, name: a.name, label: a.label, size: a.size,
+    assets: downloadableAssets(release.assets).map(a => ({ id: a.id, name: a.name, label: a.label, size: a.size,
       updatedAt: a.updated_at, digest: a.digest })).sort((a, b) => a.id - b.id)
   })).digest('hex');
 }
@@ -39,9 +39,16 @@ export function assetMatches(source, backup) {
     (!source.digest || backup.digest === source.digest);
 }
 
+// GitHub can leave unfinished "starter" assets on a release after a failed upload.
+// They are not downloadable and must not be backed up or treated as part of the fingerprint.
+export function downloadableAssets(assets) {
+  return (assets || []).filter(a => a.state !== 'starter');
+}
+
 // An immutable snapshot has its own tag and release. No published backup is overwritten.
 export async function backupRelease({ sourceRepo, backupRepo, release, tagObject, snapshots, api, transfer, uploadManifest,
   now = () => new Date().toISOString(), shouldContinue = () => true, verifySource = async () => {} }) {
+  release = { ...release, assets: downloadableAssets(release.assets) };
   const fingerprint = releaseFingerprint(release, tagObject.sha);
   const tag = `backup-release/${release.id}-${fingerprint}`;
   const commit = await resolveTagCommit(api, sourceRepo, tagObject);
