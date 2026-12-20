@@ -708,9 +708,9 @@
     "cmbok": {
       "name": "Cmbok",
       "repo": "hlning/cmbok_app",
-      "status": "error",
-      "message": "上游 HTTP 404：可能删除、私有化或令牌失去权限，无法确认删库；保留备份，未同步",
-      "since": "2026-11-04T18:50:40.998Z",
+      "status": "skipped",
+      "message": "人工配置跳过 Fork 备份（补档／镜像仓）",
+      "since": "2026-12-20T13:44:00.486Z",
       "backupRepo": "legado-backup/legado-cmbok",
       "activeBranch": "main",
       "events": [
@@ -723,6 +723,11 @@
           "at": "2026-11-04T18:50:40.998Z",
           "type": "error",
           "message": "上游 HTTP 404：可能删除、私有化或令牌失去权限，无法确认删库；保留备份，未同步"
+        },
+        {
+          "at": "2026-12-20T13:44:00.486Z",
+          "type": "skipped",
+          "message": "人工配置跳过 Fork 备份（补档／镜像仓）"
         }
       ]
     },
@@ -761,9 +766,9 @@
     "max": {
       "name": "阅读 MAX怣疯版",
       "repo": "youfengknight/Legado_Max",
-      "status": "error",
-      "message": "上游 HTTP 404：可能删除、私有化或令牌失去权限，无法确认删库；保留备份，未同步",
-      "since": "2026-11-12T13:11:21.533Z",
+      "status": "skipped",
+      "message": "人工配置跳过 Fork 备份（补档／镜像仓）",
+      "since": "2026-12-20T13:44:00.486Z",
       "backupRepo": "legado-backup/legado-max",
       "activeBranch": "main",
       "events": [
@@ -776,6 +781,11 @@
           "at": "2026-11-12T13:11:21.533Z",
           "type": "error",
           "message": "上游 HTTP 404：可能删除、私有化或令牌失去权限，无法确认删库；保留备份，未同步"
+        },
+        {
+          "at": "2026-12-20T13:44:00.486Z",
+          "type": "skipped",
+          "message": "人工配置跳过 Fork 备份（补档／镜像仓）"
         }
       ]
     },
@@ -1580,5 +1590,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-20T07:02:18.194Z"
+  "checkedAt": "2026-12-20T13:44:13.973Z"
 }
