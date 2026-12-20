@@ -447,7 +447,7 @@
     },
     "kaiyuan": {
       "upstreamId": 1296204068,
-      "upstreamRepo": "miloquinn/origo-x",
+      "upstreamRepo": "miloquinn/origo-reader",
       "upstreamBranch": "main",
       "backupRepo": "legado-backup/legado-kaiyuan",
       "activeBranch": "main",
@@ -470,9 +470,16 @@
       "upstreamRepo": "huangder/Lumi_Books",
       "upstreamBranch": "main",
       "backupRepo": "legado-backup/legado-lumi",
-      "activeBranch": "main",
-      "generation": 1,
-      "retired": [],
+      "activeBranch": "backup/v2-b9f734a9fd0b0497320144f2b961c2a0efa3fe5d",
+      "generation": 2,
+      "retired": [
+        {
+          "branch": "main",
+          "head": "1f6c17159659e049fb79039f51a5165b8285e388",
+          "retiredAt": "2026-12-20T07:02:09.786Z",
+          "reason": "diverged"
+        }
+      ],
       "status": "active"
     },
     "macos": {
@@ -1371,10 +1378,10 @@
     },
     "kaiyuan": {
       "name": "开元阅读",
-      "repo": "miloquinn/origo-x",
+      "repo": "miloquinn/origo-reader",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-10-05T01:30:05.531Z",
+      "since": "2026-12-20T07:02:04.020Z",
       "backupRepo": "legado-backup/legado-kaiyuan",
       "activeBranch": "main",
       "events": [
@@ -1382,6 +1389,11 @@
           "at": "2026-10-05T01:30:05.531Z",
           "type": "synced",
           "message": "miloquinn/origo-x:main → legado-backup/legado-kaiyuan:main 已同步"
+        },
+        {
+          "at": "2026-12-20T07:02:04.020Z",
+          "type": "renamed",
+          "message": "miloquinn/origo-reader:main → legado-backup/legado-kaiyuan:main 已同步"
         }
       ]
     },
@@ -1406,14 +1418,19 @@
       "repo": "huangder/Lumi_Books",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-10-05T01:30:07.116Z",
+      "since": "2026-12-20T07:02:11.030Z",
       "backupRepo": "legado-backup/legado-lumi",
-      "activeBranch": "main",
+      "activeBranch": "backup/v2-b9f734a9fd0b0497320144f2b961c2a0efa3fe5d",
       "events": [
         {
           "at": "2026-10-05T01:30:07.116Z",
           "type": "synced",
           "message": "huangder/Lumi_Books:main → legado-backup/legado-lumi:main 已同步"
+        },
+        {
+          "at": "2026-12-20T07:02:11.030Z",
+          "type": "rotated",
+          "message": "历史 diverged：旧分支已保留，legado-backup/legado-lumi/backup/v2-b9f734a9fd0b0497320144f2b961c2a0efa3fe5d 接收新历史"
         }
       ]
     },
@@ -1563,5 +1580,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-20T01:24:14.161Z"
+  "checkedAt": "2026-12-20T07:02:18.194Z"
 }
