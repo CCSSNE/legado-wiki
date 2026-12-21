@@ -40,6 +40,11 @@ try {
   state = JSON.parse(await readFile(path, 'utf8'));
   if (state.version !== 1 || !state.projects || !Number.isInteger(state.nextIndex)) throw new Error('Release 状态格式无效');
   const forks = JSON.parse(await readFile('data/fork-sync.json', 'utf8'));
+  const main = JSON.parse(await readFile('data/branches.json', 'utf8'));
+  const extra = JSON.parse(await readFile('data/branches-static.json', 'utf8'));
+  const branches = new Map([...main.branches, ...extra.branches].map(b => [b.id, b]));
+  // 人工配置跳过自动备份的分支（补档／镜像仓）不探测上游 Release，避免上游删库后每轮 404 报错。
+  const skipIds = new Set([...branches.values()].filter(b => b.backupRelease || b.skipAutoForks).map(b => b.id));
   const entries = Object.entries(forks.projects).filter(([, p]) => p.upstreamId && p.backupRepo);
   const start = state.nextIndex % entries.length;
   const order = Array.from({ length: entries.length }, (_, i) => (start + i) % entries.length);
@@ -51,6 +56,12 @@ try {
     const index = order[offset];
     const [id, fork] = entries[index];
     if (Date.now() >= deadline) { state.nextIndex = index; break; }
+    if (skipIds.has(id)) {
+      const p = state.projects[id] ||= { repo: fork.upstreamRepo, backupRepo: fork.backupRepo, snapshots: {} };
+      record(p, 'skipped', '人工配置跳过 Release 备份（补档／镜像仓）');
+      state.nextIndex = (index + 1) % entries.length;
+      continue;
+    }
     const p = state.projects[id] ||= { repo: fork.upstreamRepo, backupRepo: fork.backupRepo, snapshots: {} };
     let attempting;
     try {

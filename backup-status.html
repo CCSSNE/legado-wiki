@@ -34,7 +34,7 @@
     function releaseCell(id){
       const p=releases?.projects?.[id];
       if(!p)return releases?'<small>等待首次探测</small>':'<small>Release 状态暂不可用</small>';
-      const label={normal:'正常',pending:'历史补档中',error:'备份异常'}[p.status]||p.status;
+      const label={normal:'正常',pending:'历史补档中',error:'备份异常',skipped:'已跳过'}[p.status]||p.status;
       const events=(p.events||[]).slice().reverse();
       return `<span class="badge ${p.status==='error'?'error':p.status==='normal'?'normal':''}">${esc(label)}</span><small>${esc(p.message)}</small><small><a href="https://github.com/${esc(p.backupRepo)}/releases" target="_blank" rel="noopener">查看发布备份</a></small><time>${esc(date(p.lastCheckedAt))}</time><details><summary>发布记录（${events.length} 条）</summary><ol>${events.map(e=>`<li><time>${esc(date(e.at))}</time>${esc(e.message)}</li>`).join('')}</ol></details>`;
     }
