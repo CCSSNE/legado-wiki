@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:53:34.169Z",
+  "generatedAt": "2026-12-22T22:03:44.347Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47432,
+      "stars": 47429,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7864,
+      "stars": 7868,
       "sourceUpdatedAt": "2026-12-21T15:39:18Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3334,
+      "stars": 3333,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -177,35 +177,35 @@
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
       "stars": 2305,
-      "sourceUpdatedAt": "2026-12-22T16:48:02Z",
+      "sourceUpdatedAt": "2026-12-22T21:51:09Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122223",
-        "tagName": "beta",
-        "prerelease": true,
-        "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-22T15:18:51Z",
-        "body": "<!-- legado-version-code:38526 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/11/01**\n- 修复段落阅读模式在打开阅读页、页面重建或尺寸变化后可能显示默认背景的问题，保持背景透明度及系统栏边距一致\n\n",
+        "name": "legado_app_3.26122300",
+        "tagName": "3.26122300",
+        "prerelease": false,
+        "publishedAt": "2026-12-22T17:07:23Z",
+        "createdAt": "2026-12-22T16:46:01Z",
+        "body": "**2026/12/23**\n- Cronet 152 恢复官方自定义加载入口，继续运行时下载内核并保留加载失败状态保护及订阅图片、视频兼容修复\n- 修复 HTML 标题后朗读高亮消失、选中文字起读位置偏移的问题\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122223_releaseA_vc38526.apk",
-            "size": 21907181,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122223_releaseA_vc38526.apk"
+            "name": "legado_app_3.26122300_release.apk",
+            "size": 21903684,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_release.apk"
           },
           {
-            "name": "legado_app_3.26122223_release_vc38526.apk",
-            "size": 21907176,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122223_release_vc38526.apk"
+            "name": "legado_app_3.26122300_releaseA.apk",
+            "size": 21903683,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_releaseA.apk"
           },
           {
-            "name": "legado_app_3.26122223_universal_releaseA_vc38526.apk",
-            "size": 27857998,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122223_universal_releaseA_vc38526.apk"
+            "name": "legado_app_3.26122300_universal_release.apk",
+            "size": 27854491,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_universal_release.apk"
           },
           {
-            "name": "legado_app_3.26122223_universal_release_vc38526.apk",
-            "size": 27857995,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122223_universal_release_vc38526.apk"
+            "name": "legado_app_3.26122300_universal_releaseA.apk",
+            "size": 27854507,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_universal_releaseA.apk"
           }
         ]
       },
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 730,
+      "stars": 731,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -462,7 +462,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 292,
+      "stars": 294,
       "sourceUpdatedAt": "2026-12-22T12:55:48Z",
       "githubArchived": false,
       "release": {
@@ -544,7 +544,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 243,
+      "stars": 244,
       "sourceUpdatedAt": "2026-12-22T09:03:31Z",
       "githubArchived": false,
       "release": {
