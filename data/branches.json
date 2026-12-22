@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:30:51.838Z",
+  "generatedAt": "2026-12-22T09:01:27.902Z",
   "branches": [
     {
       "id": "c",
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7848,
+      "stars": 7854,
       "sourceUpdatedAt": "2026-12-21T15:39:18Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3330,
+      "stars": 3332,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2293,
+      "stars": 2302,
       "sourceUpdatedAt": "2026-12-21T15:05:54Z",
       "githubArchived": false,
       "release": {
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2285,
+      "stars": 2287,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 728,
+      "stars": 729,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -281,8 +281,8 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 477,
-      "sourceUpdatedAt": "2026-12-21T15:24:39Z",
+      "stars": 478,
+      "sourceUpdatedAt": "2026-12-22T08:58:46Z",
       "githubArchived": false,
       "release": {
         "name": "legado_app_3.26.122123",
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 403,
+      "stars": 404,
       "sourceUpdatedAt": "2026-12-21T07:12:57Z",
       "githubArchived": false,
       "release": {
@@ -462,7 +462,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 289,
+      "stars": 291,
       "sourceUpdatedAt": "2026-12-16T13:22:48Z",
       "githubArchived": false,
       "release": {
@@ -544,41 +544,56 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 241,
-      "sourceUpdatedAt": "2026-12-22T01:29:38Z",
+      "stars": 242,
+      "sourceUpdatedAt": "2026-12-22T08:20:53Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.17.0",
-        "tagName": "app-v2.17.0",
+        "name": "v2.16.2",
+        "tagName": "v2.16.2",
         "prerelease": false,
-        "publishedAt": "2026-12-21T04:42:57Z",
-        "createdAt": "2026-12-21T04:33:37Z",
-        "body": "### 手机上，论文搬到了「藏书」\n\n打开「藏书」，在顶部切换「书籍」和「论文」。原有论文、笔记和进度都保留，无需重新导入。\n\n### 底栏第二项换成了 AI 阅读助手\n\n- 可以问「怎么导入论文」「怎样调整行距」。只想了解轻阅用法时，选「只问用法」即可。\n- 选「本次运行允许查阅」后，助手可以按问题查看藏书、论文、阅读进度与时长、书摘、笔记、书签、书单、书源名称和阅读偏好，还能回到书里查原文。试试问「这周我读得最久的是哪本书？帮我整理对它的批注，再找出对应的原文。」\n- 回答下方可展开「查看查阅记录」，核对引用的资料。助手只能查阅，不能修改内容。私密书籍默认排除，需另行勾选。点「清空并更改权限」可撤回授权。\n- 使用联网 AI 时，问题、近期对话及查到的相关记录和原文片段会发送给所选服务。一次提问可能调用模型多次。详见[隐私政策](https://github.com/yzfly/LightRead/blob/app-v2.17.0/docs/privacy.md)。\n\n### 其他改进\n\n- 常用提示词可以保存，在 AI 对话中点一下就能发出。\n- 阅读统计按已读满的分钟数显示。修复部分 PDF 取字顺序错乱、连续滚动重开时位置偏移，以及 iOS 更新后已下载或导入的字体无法加载的问题。\n\n### 验证与限制\n\n已验证书籍与论文切换、阅读记录统计、PDF 批注保存与清空、AI 跨书查阅、原文引用和私密书籍权限。查原文需要本地可提取文字的文件。纯图片扫描件暂不支持文字识别，长文按片段查阅，结果可能不完整。\n",
+        "publishedAt": "2026-12-22T04:15:52Z",
+        "createdAt": "2026-12-22T03:36:43Z",
+        "body": "- 修正「网盘与批量导入」在添加书籍菜单中的图标大小和文字错位。\n- 导入窗口按文件或 ZIP、文件夹和 WebDAV 分行展示，每一行都有独立的图标和说明，点击整行即可操作。\n",
         "assets": [
           {
-            "name": "LightRead_app-v2.17.0_android_arm64.apk",
-            "size": 20926610,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/app-v2.17.0/LightRead_app-v2.17.0_android_arm64.apk"
+            "name": "LightRead-2.16.2-1.x86_64.rpm",
+            "size": 21070760,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead-2.16.2-1.x86_64.rpm"
           },
           {
-            "name": "LightRead_app-v2.17.0_android_arm64.apk.build.json",
-            "size": 163,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/app-v2.17.0/LightRead_app-v2.17.0_android_arm64.apk.build.json"
+            "name": "LightRead_2.16.2_aarch64.dmg",
+            "size": 37913950,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead_2.16.2_aarch64.dmg"
           },
           {
-            "name": "LightRead_app-v2.17.0_android_arm64.apk.json",
-            "size": 2483,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/app-v2.17.0/LightRead_app-v2.17.0_android_arm64.apk.json"
+            "name": "LightRead_2.16.2_amd64.AppImage",
+            "size": 98351608,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead_2.16.2_amd64.AppImage"
           },
           {
-            "name": "LightRead_app-v2.17.0_android_arm64.apk.sha256",
-            "size": 106,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/app-v2.17.0/LightRead_app-v2.17.0_android_arm64.apk.sha256"
+            "name": "LightRead_2.16.2_amd64.deb",
+            "size": 21069132,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead_2.16.2_amd64.deb"
+          },
+          {
+            "name": "LightRead_2.16.2_arm64-installer.exe",
+            "size": 28675291,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead_2.16.2_arm64-installer.exe"
+          },
+          {
+            "name": "LightRead_2.16.2_x64-setup.exe",
+            "size": 31954791,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead_2.16.2_x64-setup.exe"
+          },
+          {
+            "name": "LightRead_2.16.2_x64.dmg",
+            "size": 36487549,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/LightRead_2.16.2_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
-            "size": 447,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/app-v2.17.0/SHA256SUMS"
+            "size": 673,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.2/SHA256SUMS"
           }
         ]
       },
@@ -817,7 +832,7 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 104,
+      "stars": 105,
       "sourceUpdatedAt": "2026-12-20T02:32:02Z",
       "githubArchived": false,
       "release": {
@@ -1170,7 +1185,7 @@
           },
           {
             "name": "阅读_E-ink_3.26.121521.apk",
-            "size": 8432458,
+            "size": null,
             "browserDownloadUrl": "https://gitee.com/lyj09x/legado/releases/download/%E9%98%85%E8%AF%BB_E-ink_3.26.121521/%E9%98%85%E8%AF%BB_E-ink_3.26.121521.apk"
           },
           {
