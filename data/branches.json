@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:26:17.118Z",
+  "generatedAt": "2026-12-23T23:05:08.263Z",
   "branches": [
     {
       "id": "c",
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 97,
+          "stars": 96,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47438,
+      "stars": 47437,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7883,
+      "stars": 7889,
       "sourceUpdatedAt": "2026-12-21T15:39:18Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3331,
+      "stars": 3333,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2317,
-      "sourceUpdatedAt": "2026-12-23T17:23:31Z",
+      "stars": 2319,
+      "sourceUpdatedAt": "2026-12-23T19:33:18Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122400",
+        "name": "legado_app_3.26122402",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-23T16:55:37Z",
-        "body": "<!-- legado-version-code:38593 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/24**\n- 蓝奏云测试版上传拆分为独立的串行任务，失败时可单独重试，不重复构建和发布 Beta 包\n- Web 服务默认允许局域网访问，统一登录改为按需开启。可在「其它设置」分别调整，原有访问令牌保护继续生效\n\n",
+        "createdAt": "2026-12-23T18:53:40Z",
+        "body": "<!-- legado-version-code:38600 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/24**\n- 修复本地 EPUB、MOBI 表格中含细空格或零宽连接符的行可能丢失边框的问题\n- 关闭「按页朗读」时，系统朗读可在跨页后的标点处继续翻页，保留跨页词语和整段高亮。支持逐字进度的引擎仍按实际朗读位置翻页\n- 修复返回朗读位置后重复翻页，以及从段尾标点起读时朗读进度落后于实际发声段落的问题\n- 蓝奏云测试版上传拆分为独立的串行任务，失败时可单独重试，不重复构建和发布 Beta 包\n- 书源与订阅源导入预览的「记住上次分组」改为按类型分别记录上次分组和添加方式，不再互相覆盖\n- 恢复备份改为弹窗选择「从 WebDAV 恢复 / 从本地恢复」，不再区分单击与长按；WebDAV 配置未变化时不刷新授权缓存，避免校验失败误删已保存的网盘密码\n- Web 服务默认允许局域网访问，统一登录改为按需开启。可在「其它设置」分别调整，原有访问令牌保护继续生效\n- 朗读菜单新增沉浸听书入口，复用当前朗读服务，支持按段落定位、自动切章和切换书源\n- 修复沉浸听书暂停后返回正文仍显示旧页、换源时暂停状态丢失或写错进度，以及 HTTP 朗读跨页时可能多翻一页的问题\n- 恢复非原生段评弹窗侧滑返回时的缩小预览。松手时优先退出全屏或返回上一网页，禁止下滑隐藏的弹窗也可通过返回手势关闭\n- 修复切书后旧书的 WebDAV 进度延迟返回或稍后确认时可能覆盖当前书籍进度的问题\n- 开启「禁止网页跳转」后，书架下拉刷新、刷新前后回调与后台预下载同样受限，不再弹出书源更新页或登录页；正常后台请求、手动下载与主动打开详情不受影响\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122400_releaseA_vc38593.apk",
-            "size": 22024338,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122400_releaseA_vc38593.apk"
+            "name": "legado_app_3.26122402_releaseA_vc38600.apk",
+            "size": 22042758,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122402_releaseA_vc38600.apk"
           },
           {
-            "name": "legado_app_3.26122400_release_vc38593.apk",
-            "size": 22024324,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122400_release_vc38593.apk"
+            "name": "legado_app_3.26122402_release_vc38600.apk",
+            "size": 22042767,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122402_release_vc38600.apk"
           },
           {
-            "name": "legado_app_3.26122400_universal_releaseA_vc38593.apk",
-            "size": 27975171,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122400_universal_releaseA_vc38593.apk"
+            "name": "legado_app_3.26122402_universal_releaseA_vc38600.apk",
+            "size": 27993607,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122402_universal_releaseA_vc38600.apk"
           },
           {
-            "name": "legado_app_3.26122400_universal_release_vc38593.apk",
-            "size": 27975177,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122400_universal_release_vc38593.apk"
+            "name": "legado_app_3.26122402_universal_release_vc38600.apk",
+            "size": 27993621,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122402_universal_release_vc38600.apk"
           }
         ]
       },
@@ -607,7 +607,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 170,
+      "stars": 171,
       "sourceUpdatedAt": "2026-12-11T05:39:08Z",
       "githubArchived": false,
       "release": {
