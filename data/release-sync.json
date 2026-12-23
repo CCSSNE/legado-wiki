@@ -807,7 +807,7 @@
       ],
       "status": "normal",
       "message": "已保留 41 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:58:35.197Z"
+      "lastCheckedAt": "2026-12-23T16:02:16.659Z"
     },
     "md3": {
       "repo": "HapeLee/legado-with-MD3",
@@ -3070,7 +3070,7 @@
       ],
       "status": "normal",
       "message": "已保留 116 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:58:36.438Z"
+      "lastCheckedAt": "2026-12-23T16:02:18.473Z"
     },
     "sigma": {
       "repo": "Luoyacheng/legado-E",
@@ -3303,7 +3303,7 @@
       ],
       "status": "normal",
       "message": "已保留 11 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:58:37.163Z"
+      "lastCheckedAt": "2026-12-23T16:02:19.148Z"
     },
     "harmony": {
       "repo": "mgz0227/legado-Harmony",
@@ -3878,7 +3878,7 @@
       ],
       "status": "normal",
       "message": "已保留 29 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:58:37.900Z"
+      "lastCheckedAt": "2026-12-23T16:02:19.952Z"
     },
     "main": {
       "repo": "LegadoTeam/legado",
@@ -4723,11 +4723,25 @@
           "completedAt": "2026-12-23T07:59:06.527Z",
           "assetCount": 4,
           "assetBytes": 99975086
+        },
+        "5592843451ae887f667cbd354b46f4cd995a4c689beae2600b86d87a6e6a7e47": {
+          "sourceReleaseId": 368765927,
+          "sourceTag": "beta",
+          "fingerprint": "5592843451ae887f667cbd354b46f4cd995a4c689beae2600b86d87a6e6a7e47",
+          "sourceCommit": "c40c368c0c73880b056f56984e75754ec15de385",
+          "backupReleaseId": 494849862,
+          "backupTag": "backup-release/368765927-5592843451ae887f667cbd354b46f4cd995a4c689beae2600b86d87a6e6a7e47",
+          "url": "https://github.com/legado-backup/legado-main/releases/tag/backup-release/368765927-5592843451ae887f667cbd354b46f4cd995a4c689beae2600b86d87a6e6a7e47",
+          "startedAt": "2026-12-23T16:02:23.658Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:02:36.975Z",
+          "assetCount": 4,
+          "assetBytes": 99983077
         }
       },
       "sourceReleaseCount": 45,
       "pending": 0,
-      "completedCount": 60,
+      "completedCount": 61,
       "events": [
         {
           "at": "2026-10-05T02:34:23.853Z",
@@ -5083,11 +5097,16 @@
           "at": "2026-12-23T07:59:06.527Z",
           "status": "normal",
           "message": "已保留 60 个快照，当前发布待备份 0 个"
+        },
+        {
+          "at": "2026-12-23T16:02:36.975Z",
+          "status": "normal",
+          "message": "已保留 61 个快照，当前发布待备份 0 个"
         }
       ],
       "status": "normal",
-      "message": "已保留 60 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:06.527Z"
+      "message": "已保留 61 个快照，当前发布待备份 0 个",
+      "lastCheckedAt": "2026-12-23T16:02:36.975Z"
     },
     "archive": {
       "repo": "rimvoid/legado",
@@ -6137,7 +6156,7 @@
       ],
       "status": "normal",
       "message": "已保留 54 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:07.319Z"
+      "lastCheckedAt": "2026-12-23T16:02:38.340Z"
     },
     "cmbok": {
       "repo": "hlning/cmbok_app",
@@ -6514,7 +6533,7 @@
       ],
       "status": "skipped",
       "message": "人工配置跳过 Release 备份（补档／镜像仓）",
-      "lastCheckedAt": "2026-12-23T07:59:07.319Z"
+      "lastCheckedAt": "2026-12-23T16:02:38.340Z"
     },
     "max-sum": {
       "repo": "Suml-1/Legado_Max",
@@ -9375,11 +9394,25 @@
           "completedAt": "2026-12-23T07:59:24.561Z",
           "assetCount": 3,
           "assetBytes": 71790609
+        },
+        "d7b11de404fa1f28757c2a68c1b3accf24fe849b4f1b9ccab3e1e34861b2eb55": {
+          "sourceReleaseId": 494474935,
+          "sourceTag": "beta-3.26.122319",
+          "fingerprint": "d7b11de404fa1f28757c2a68c1b3accf24fe849b4f1b9ccab3e1e34861b2eb55",
+          "sourceCommit": "f89243f4b1ebb7b6713d22eb8fb18259054e72db",
+          "backupReleaseId": 494850458,
+          "backupTag": "backup-release/494474935-d7b11de404fa1f28757c2a68c1b3accf24fe849b4f1b9ccab3e1e34861b2eb55",
+          "url": "https://github.com/legado-backup/legado-max-sum/releases/tag/backup-release/494474935-d7b11de404fa1f28757c2a68c1b3accf24fe849b4f1b9ccab3e1e34861b2eb55",
+          "startedAt": "2026-12-23T16:02:45.670Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:03:21.716Z",
+          "assetCount": 10,
+          "assetBytes": 308913024
         }
       },
-      "sourceReleaseCount": 225,
+      "sourceReleaseCount": 226,
       "pending": 22,
-      "completedCount": 204,
+      "completedCount": 205,
       "events": [
         {
           "at": "2026-10-05T02:35:06.984Z",
@@ -10450,11 +10483,16 @@
           "at": "2026-12-23T07:59:24.561Z",
           "status": "pending",
           "message": "已保留 204 个快照，当前发布待备份 22 个"
+        },
+        {
+          "at": "2026-12-23T16:03:21.716Z",
+          "status": "pending",
+          "message": "已保留 205 个快照，当前发布待备份 22 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 204 个快照，当前发布待备份 22 个",
-      "lastCheckedAt": "2026-12-23T07:59:24.561Z"
+      "message": "已保留 205 个快照，当前发布待备份 22 个",
+      "lastCheckedAt": "2026-12-23T16:03:21.716Z"
     },
     "r": {
       "repo": "refgd/legado",
@@ -10734,7 +10772,7 @@
       ],
       "status": "normal",
       "message": "已保留 14 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:25.236Z"
+      "lastCheckedAt": "2026-12-23T16:03:22.615Z"
     },
     "max": {
       "repo": "youfengknight/Legado_Max",
@@ -10796,7 +10834,7 @@
       ],
       "status": "skipped",
       "message": "人工配置跳过 Release 备份（补档／镜像仓）",
-      "lastCheckedAt": "2026-12-23T07:59:25.236Z"
+      "lastCheckedAt": "2026-12-23T16:03:22.615Z"
     },
     "shutiao": {
       "repo": "huajideshutiao/legado",
@@ -11772,7 +11810,7 @@
       ],
       "status": "normal",
       "message": "已保留 48 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:25.952Z"
+      "lastCheckedAt": "2026-12-23T16:03:23.853Z"
     },
     "sanmu": {
       "repo": "huage2580/yuedu_hd",
@@ -12033,7 +12071,7 @@
       ],
       "status": "normal",
       "message": "已保留 13 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:26.545Z"
+      "lastCheckedAt": "2026-12-23T16:03:24.701Z"
     },
     "t": {
       "repo": "skybbk1001/legadoT",
@@ -12324,7 +12362,7 @@
       ],
       "status": "normal",
       "message": "已保留 13 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:28.074Z"
+      "lastCheckedAt": "2026-12-23T16:03:25.572Z"
     },
     "jingshiro": {
       "repo": "Jingshiro/legado",
@@ -13668,7 +13706,7 @@
       ],
       "status": "normal",
       "message": "已保留 70 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:28.999Z"
+      "lastCheckedAt": "2026-12-23T16:03:26.582Z"
     },
     "ng": {
       "repo": "joestar817/legado_NG",
@@ -14243,7 +14281,7 @@
       ],
       "status": "normal",
       "message": "已保留 29 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:29.778Z"
+      "lastCheckedAt": "2026-12-23T16:03:27.447Z"
     },
     "mr": {
       "repo": "DandanLLab/mr",
@@ -17090,11 +17128,25 @@
           "completedAt": "2026-12-23T07:59:46.570Z",
           "assetCount": 3,
           "assetBytes": 73691376
+        },
+        "7a061d174089d433d4bd3c03e66fa2e7552de3c9d25cb065889c9977ec5e324c": {
+          "sourceReleaseId": 356179345,
+          "sourceTag": "v26071845-dev",
+          "fingerprint": "7a061d174089d433d4bd3c03e66fa2e7552de3c9d25cb065889c9977ec5e324c",
+          "sourceCommit": "56838d2ee6a0a31fc5f08529d44d8ec025fca646",
+          "backupReleaseId": 494851552,
+          "backupTag": "backup-release/356179345-7a061d174089d433d4bd3c03e66fa2e7552de3c9d25cb065889c9977ec5e324c",
+          "url": "https://github.com/legado-backup/legado-mr/releases/tag/backup-release/356179345-7a061d174089d433d4bd3c03e66fa2e7552de3c9d25cb065889c9977ec5e324c",
+          "startedAt": "2026-12-23T16:03:36.711Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:03:50.504Z",
+          "assetCount": 3,
+          "assetBytes": 73692221
         }
       },
       "sourceReleaseCount": 431,
-      "pending": 228,
-      "completedCount": 203,
+      "pending": 227,
+      "completedCount": 204,
       "events": [
         {
           "at": "2026-10-05T02:39:44.668Z",
@@ -18125,11 +18177,16 @@
           "at": "2026-12-23T07:59:46.570Z",
           "status": "pending",
           "message": "已保留 203 个快照，当前发布待备份 228 个"
+        },
+        {
+          "at": "2026-12-23T16:03:50.504Z",
+          "status": "pending",
+          "message": "已保留 204 个快照，当前发布待备份 227 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 203 个快照，当前发布待备份 228 个",
-      "lastCheckedAt": "2026-12-23T07:59:46.570Z"
+      "message": "已保留 204 个快照，当前发布待备份 227 个",
+      "lastCheckedAt": "2026-12-23T16:03:50.504Z"
     },
     "moread": {
       "repo": "ovo066/MoRead",
@@ -18757,7 +18814,7 @@
       ],
       "status": "normal",
       "message": "已保留 31 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:47.593Z"
+      "lastCheckedAt": "2026-12-23T16:03:51.441Z"
     },
     "max-cichen": {
       "repo": "GEd520/legados",
@@ -18814,7 +18871,7 @@
       ],
       "status": "normal",
       "message": "已保留 2 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:48.295Z"
+      "lastCheckedAt": "2026-12-23T16:03:52.286Z"
     },
     "manxia": {
       "repo": "DaLongZhuaZi/manxia",
@@ -19085,7 +19142,7 @@
       ],
       "status": "normal",
       "message": "已保留 13 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:48.914Z"
+      "lastCheckedAt": "2026-12-23T16:03:53.985Z"
     },
     "nexhub": {
       "repo": "nexhub-app/NexHub",
@@ -20136,7 +20193,7 @@
       ],
       "status": "normal",
       "message": "已保留 53 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:59:50.101Z"
+      "lastCheckedAt": "2026-12-23T16:03:55.375Z"
     },
     "lightread": {
       "repo": "yzfly/LightRead",
@@ -21583,11 +21640,25 @@
           "completedAt": "2026-12-23T08:00:18.429Z",
           "assetCount": 8,
           "assetBytes": 275588783
+        },
+        "9866a555c9cf1ee3ab8b80d0f18beef842958ee18472ee6146f9801e087c53e2": {
+          "sourceReleaseId": 494656868,
+          "sourceTag": "v2.20.0",
+          "fingerprint": "9866a555c9cf1ee3ab8b80d0f18beef842958ee18472ee6146f9801e087c53e2",
+          "sourceCommit": "c94640932718afa2a6d1b469ee6f5fec41e817f8",
+          "backupReleaseId": 494852056,
+          "backupTag": "backup-release/494656868-9866a555c9cf1ee3ab8b80d0f18beef842958ee18472ee6146f9801e087c53e2",
+          "url": "https://github.com/legado-backup/legado-lightread/releases/tag/backup-release/494656868-9866a555c9cf1ee3ab8b80d0f18beef842958ee18472ee6146f9801e087c53e2",
+          "startedAt": "2026-12-23T16:04:00.574Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:04:33.624Z",
+          "assetCount": 8,
+          "assetBytes": 275534102
         }
       },
-      "sourceReleaseCount": 68,
-      "pending": 3,
-      "completedCount": 103,
+      "sourceReleaseCount": 70,
+      "pending": 4,
+      "completedCount": 104,
       "events": [
         {
           "at": "2026-10-05T02:39:49.371Z",
@@ -22223,11 +22294,16 @@
           "at": "2026-12-23T08:00:18.429Z",
           "status": "pending",
           "message": "已保留 103 个快照，当前发布待备份 3 个"
+        },
+        {
+          "at": "2026-12-23T16:04:33.624Z",
+          "status": "pending",
+          "message": "已保留 104 个快照，当前发布待备份 4 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 103 个快照，当前发布待备份 3 个",
-      "lastCheckedAt": "2026-12-23T08:00:18.429Z"
+      "message": "已保留 104 个快照，当前发布待备份 4 个",
+      "lastCheckedAt": "2026-12-23T16:04:33.624Z"
     },
     "m": {
       "repo": "syq17496152/legado",
@@ -22631,7 +22707,7 @@
       ],
       "status": "normal",
       "message": "已保留 20 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:19.234Z"
+      "lastCheckedAt": "2026-12-23T16:04:34.545Z"
     },
     "pp": {
       "repo": "damifan3/legadoPP",
@@ -22992,7 +23068,7 @@
       ],
       "status": "normal",
       "message": "已保留 18 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:20.164Z"
+      "lastCheckedAt": "2026-12-23T16:04:35.636Z"
     },
     "moben": {
       "repo": "Mupceet/EssentialReader",
@@ -23987,7 +24063,7 @@
       ],
       "status": "normal",
       "message": "已保留 49 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:21.445Z"
+      "lastCheckedAt": "2026-12-23T16:04:36.974Z"
     },
     "sk": {
       "repo": "skxingyu/legado-sk",
@@ -24434,11 +24510,25 @@
           "completedAt": "2026-12-23T08:00:29.292Z",
           "assetCount": 1,
           "assetBytes": 27393550
+        },
+        "5bfcb1e70cfa02db0c13a27cea23d374831ea82dacdc8086811b331bfa572c2c": {
+          "sourceReleaseId": 379526976,
+          "sourceTag": "v3.26.0831-10025",
+          "fingerprint": "5bfcb1e70cfa02db0c13a27cea23d374831ea82dacdc8086811b331bfa572c2c",
+          "sourceCommit": "c089a2e286bdc12364aa45b7f19b53226acd0f38",
+          "backupReleaseId": 494852960,
+          "backupTag": "backup-release/379526976-5bfcb1e70cfa02db0c13a27cea23d374831ea82dacdc8086811b331bfa572c2c",
+          "url": "https://github.com/legado-backup/legado-sk/releases/tag/backup-release/379526976-5bfcb1e70cfa02db0c13a27cea23d374831ea82dacdc8086811b331bfa572c2c",
+          "startedAt": "2026-12-23T16:04:40.271Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:04:45.754Z",
+          "assetCount": 1,
+          "assetBytes": 33761809
         }
       },
       "sourceReleaseCount": 50,
-      "pending": 20,
-      "completedCount": 30,
+      "pending": 19,
+      "completedCount": 31,
       "events": [
         {
           "at": "2026-10-05T02:39:52.357Z",
@@ -24654,11 +24744,16 @@
           "at": "2026-12-23T08:00:29.292Z",
           "status": "pending",
           "message": "已保留 30 个快照，当前发布待备份 20 个"
+        },
+        {
+          "at": "2026-12-23T16:04:45.754Z",
+          "status": "pending",
+          "message": "已保留 31 个快照，当前发布待备份 19 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 30 个快照，当前发布待备份 20 个",
-      "lastCheckedAt": "2026-12-23T08:00:29.292Z"
+      "message": "已保留 31 个快照，当前发布待备份 19 个",
+      "lastCheckedAt": "2026-12-23T16:04:45.754Z"
     },
     "x": {
       "repo": "XziXmn/legado-X",
@@ -24829,7 +24924,7 @@
       ],
       "status": "normal",
       "message": "已保留 8 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:30.063Z"
+      "lastCheckedAt": "2026-12-23T16:04:46.681Z"
     },
     "xuanjuan": {
       "repo": "24257/novel-helper",
@@ -25038,7 +25133,7 @@
       ],
       "status": "normal",
       "message": "已保留 10 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:30.731Z"
+      "lastCheckedAt": "2026-12-23T16:04:47.552Z"
     },
     "fu": {
       "repo": "h166278/legado_FU",
@@ -25817,7 +25912,7 @@
       ],
       "status": "normal",
       "message": "已保留 40 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:31.602Z"
+      "lastCheckedAt": "2026-12-23T16:04:48.500Z"
     },
     "k": {
       "repo": "ReTyne/legado-Klys",
@@ -26571,7 +26666,7 @@
       ],
       "status": "normal",
       "message": "已保留 35 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:32.402Z"
+      "lastCheckedAt": "2026-12-23T16:04:49.326Z"
     },
     "lightnovel": {
       "repo": "dmzz-yyhyy/LightNovelReader",
@@ -27389,7 +27484,7 @@
       ],
       "status": "normal",
       "message": "已保留 41 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:33.271Z"
+      "lastCheckedAt": "2026-12-23T16:04:50.228Z"
     },
     "yisou": {
       "repo": "mabDc/eso",
@@ -28004,7 +28099,7 @@
       ],
       "status": "normal",
       "message": "已保留 30 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:34.065Z"
+      "lastCheckedAt": "2026-12-23T16:04:51.032Z"
     },
     "caidu": {
       "repo": "ssnangua/ColorTxt",
@@ -28522,7 +28617,7 @@
       ],
       "status": "normal",
       "message": "已保留 26 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:34.969Z"
+      "lastCheckedAt": "2026-12-23T16:04:52.067Z"
     },
     "readcat": {
       "repo": "read-cat/read-cat",
@@ -28731,7 +28826,7 @@
       ],
       "status": "normal",
       "message": "已保留 10 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:00:35.831Z"
+      "lastCheckedAt": "2026-12-23T16:04:52.959Z"
     },
     "kototoro": {
       "repo": "Kototoro-app/Kototoro",
@@ -31578,11 +31673,25 @@
           "completedAt": "2026-12-23T08:01:44.255Z",
           "assetCount": 10,
           "assetBytes": 964533701
+        },
+        "057746acf0937362cf60e7c4fc136b054284a81bbaf0b91d632582713c0dc4a2": {
+          "sourceReleaseId": 303999477,
+          "sourceTag": "v0.7.12",
+          "fingerprint": "057746acf0937362cf60e7c4fc136b054284a81bbaf0b91d632582713c0dc4a2",
+          "sourceCommit": "60cd49b3344ba27fd6c82018018117319471a5ef",
+          "backupReleaseId": 494853413,
+          "backupTag": "backup-release/303999477-057746acf0937362cf60e7c4fc136b054284a81bbaf0b91d632582713c0dc4a2",
+          "url": "https://github.com/legado-backup/legado-kototoro/releases/tag/backup-release/303999477-057746acf0937362cf60e7c4fc136b054284a81bbaf0b91d632582713c0dc4a2",
+          "startedAt": "2026-12-23T16:05:01.159Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:08:19.517Z",
+          "assetCount": 10,
+          "assetBytes": 832642739
         }
       },
       "sourceReleaseCount": 264,
-      "pending": 78,
-      "completedCount": 203,
+      "pending": 77,
+      "completedCount": 204,
       "events": [
         {
           "at": "2026-10-05T02:39:59.753Z",
@@ -32658,11 +32767,16 @@
           "at": "2026-12-23T08:01:44.255Z",
           "status": "pending",
           "message": "已保留 203 个快照，当前发布待备份 78 个"
+        },
+        {
+          "at": "2026-12-23T16:08:19.517Z",
+          "status": "pending",
+          "message": "已保留 204 个快照，当前发布待备份 77 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 203 个快照，当前发布待备份 78 个",
-      "lastCheckedAt": "2026-12-23T08:01:44.255Z"
+      "message": "已保留 204 个快照，当前发布待备份 77 个",
+      "lastCheckedAt": "2026-12-23T16:08:19.517Z"
     },
     "kaiyuan": {
       "repo": "miloquinn/origo-reader",
@@ -34585,7 +34699,7 @@
       ],
       "status": "normal",
       "message": "已保留 96 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:01:45.554Z"
+      "lastCheckedAt": "2026-12-23T16:08:21.146Z"
     },
     "mojing": {
       "repo": "keys-cherish/morealm-reader",
@@ -34832,7 +34946,7 @@
       ],
       "status": "normal",
       "message": "已保留 12 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:01:46.300Z"
+      "lastCheckedAt": "2026-12-23T16:08:22.501Z"
     },
     "lumi": {
       "repo": "huangder/Lumi_Books",
@@ -35250,7 +35364,7 @@
       ],
       "status": "normal",
       "message": "已保留 21 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:01:47.051Z"
+      "lastCheckedAt": "2026-12-23T16:08:23.462Z"
     },
     "macos": {
       "repo": "Kequans/legado-for-mac-pub",
@@ -35459,7 +35573,7 @@
       ],
       "status": "normal",
       "message": "已保留 10 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:01:47.689Z"
+      "lastCheckedAt": "2026-12-23T16:08:24.212Z"
     },
     "moshui": {
       "repo": "radiumCN/inkwell",
@@ -38306,11 +38420,25 @@
           "completedAt": "2026-12-23T08:01:59.301Z",
           "assetCount": 2,
           "assetBytes": 16635951
+        },
+        "b4fdbfd6ba6e0336c2c1a211fa37e592207b16f86d290979c6d382998d954f40": {
+          "sourceReleaseId": 494698212,
+          "sourceTag": "v0.6.9-beta.12",
+          "fingerprint": "b4fdbfd6ba6e0336c2c1a211fa37e592207b16f86d290979c6d382998d954f40",
+          "sourceCommit": "e000534e1e095de819b1a3ced607316d3fb15ad6",
+          "backupReleaseId": 494858125,
+          "backupTag": "backup-release/494698212-b4fdbfd6ba6e0336c2c1a211fa37e592207b16f86d290979c6d382998d954f40",
+          "url": "https://github.com/legado-backup/legado-moshui/releases/tag/backup-release/494698212-b4fdbfd6ba6e0336c2c1a211fa37e592207b16f86d290979c6d382998d954f40",
+          "startedAt": "2026-12-23T16:08:31.667Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:08:37.504Z",
+          "assetCount": 2,
+          "assetBytes": 16650831
         }
       },
-      "sourceReleaseCount": 451,
-      "pending": 248,
-      "completedCount": 203,
+      "sourceReleaseCount": 454,
+      "pending": 250,
+      "completedCount": 204,
       "events": [
         {
           "at": "2026-10-05T02:40:05.139Z",
@@ -39376,11 +39504,16 @@
           "at": "2026-12-23T08:01:59.301Z",
           "status": "pending",
           "message": "已保留 203 个快照，当前发布待备份 248 个"
+        },
+        {
+          "at": "2026-12-23T16:08:37.504Z",
+          "status": "pending",
+          "message": "已保留 204 个快照，当前发布待备份 250 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 203 个快照，当前发布待备份 248 个",
-      "lastCheckedAt": "2026-12-23T08:01:59.301Z"
+      "message": "已保留 204 个快照，当前发布待备份 250 个",
+      "lastCheckedAt": "2026-12-23T16:08:37.504Z"
     },
     "books": {
       "repo": "user-A100/books-reader",
@@ -39494,7 +39627,7 @@
       ],
       "status": "normal",
       "message": "已保留 5 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T08:01:59.884Z"
+      "lastCheckedAt": "2026-12-23T16:08:38.256Z"
     },
     "yedu": {
       "repo": "bennytsai1234/Night-Reader",
@@ -42341,11 +42474,25 @@
           "completedAt": "2026-12-23T08:02:14.084Z",
           "assetCount": 2,
           "assetBytes": 51969176
+        },
+        "1cc883b50808a327c79a38d8bb780da76b04861d285fe744e18750b1b374102a": {
+          "sourceReleaseId": 431396925,
+          "sourceTag": "v0.3.8-beta.79",
+          "fingerprint": "1cc883b50808a327c79a38d8bb780da76b04861d285fe744e18750b1b374102a",
+          "sourceCommit": "a1a8293f8586599f4aac804c53545cb25252b3a6",
+          "backupReleaseId": 494858477,
+          "backupTag": "backup-release/431396925-1cc883b50808a327c79a38d8bb780da76b04861d285fe744e18750b1b374102a",
+          "url": "https://github.com/legado-backup/legado-yedu/releases/tag/backup-release/431396925-1cc883b50808a327c79a38d8bb780da76b04861d285fe744e18750b1b374102a",
+          "startedAt": "2026-12-23T16:08:45.013Z",
+          "complete": true,
+          "completedAt": "2026-12-23T16:08:54.816Z",
+          "assetCount": 2,
+          "assetBytes": 51959137
         }
       },
       "sourceReleaseCount": 285,
-      "pending": 107,
-      "completedCount": 203,
+      "pending": 106,
+      "completedCount": 204,
       "events": [
         {
           "at": "2026-10-05T02:40:06.571Z",
@@ -43581,11 +43728,16 @@
           "at": "2026-12-23T08:02:14.084Z",
           "status": "pending",
           "message": "已保留 203 个快照，当前发布待备份 107 个"
+        },
+        {
+          "at": "2026-12-23T16:08:54.816Z",
+          "status": "pending",
+          "message": "已保留 204 个快照，当前发布待备份 106 个"
         }
       ],
       "status": "pending",
-      "message": "已保留 203 个快照，当前发布待备份 107 个",
-      "lastCheckedAt": "2026-12-23T08:02:14.084Z"
+      "message": "已保留 204 个快照，当前发布待备份 106 个",
+      "lastCheckedAt": "2026-12-23T16:08:54.816Z"
     },
     "aikanshu": {
       "repo": "leetomlee123/book",
@@ -43623,9 +43775,9 @@
       ],
       "status": "normal",
       "message": "已保留 1 个快照，当前发布待备份 0 个",
-      "lastCheckedAt": "2026-12-23T07:58:33.986Z"
+      "lastCheckedAt": "2026-12-23T16:02:15.846Z"
     }
   },
   "nextIndex": 41,
-  "checkedAt": "2026-12-23T08:02:14.085Z"
+  "checkedAt": "2026-12-23T16:08:54.816Z"
 }
