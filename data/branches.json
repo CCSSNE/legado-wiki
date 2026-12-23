@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:29:03.709Z",
+  "generatedAt": "2026-12-23T10:14:53.664Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 255,
+      "stars": 256,
       "sourceUpdatedAt": "2026-12-18T04:38:07Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47429,
+      "stars": 47435,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7869,
+      "stars": 7873,
       "sourceUpdatedAt": "2026-12-21T15:39:18Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3332,
+      "stars": 3331,
       "sourceUpdatedAt": "2026-08-01T05:19:41Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2305,
-      "sourceUpdatedAt": "2026-12-22T22:38:30Z",
+      "stars": 2312,
+      "sourceUpdatedAt": "2026-12-23T08:02:20Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122300",
-        "tagName": "3.26122300",
-        "prerelease": false,
-        "publishedAt": "2026-12-22T17:07:23Z",
-        "createdAt": "2026-12-22T16:46:01Z",
-        "body": "**2026/12/23**\n- Cronet 152 恢复官方自定义加载入口，继续运行时下载内核并保留加载失败状态保护及订阅图片、视频兼容修复\n- 修复 HTML 标题后朗读高亮消失、选中文字起读位置偏移的问题\n\n",
+        "name": "legado_app_3.26122314",
+        "tagName": "beta",
+        "prerelease": true,
+        "publishedAt": "2026-08-11T18:18:40Z",
+        "createdAt": "2026-12-23T06:00:58Z",
+        "body": "<!-- legado-version-code:38585 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/23**\n- 书架再次下拉刷新时，已完成的书籍可利用空闲并发名额继续更新，仍在刷新的书籍不会重复请求\n- 增大分组名称输入框的触控区域，方便在书源、订阅源和替换规则中输入或选择分组\n- 修复朗读长段落跨页或跨栏时高亮缺失、返回朗读位置后仍显示旧高亮的问题\n- 修复暂停朗读后手动翻页再定位时返回旧位置的问题。浮窗按钮使用单行短标签，调低背景不透明度时文字和图标仍清晰可见\n- 修复语音引擎启动较慢时暂停后自动开播，以及手动滚动后意外恢复朗读跟随的问题\n- 修复滚动阅读时多指交替滑动导致页面跳动或误弹菜单的问题\n- 修复滚动阅读时点朗读浮窗「从本页听」会从页首重读的问题，按首个可见行起读\n- 修复主题跟随系统时切换深色模式后，阅读页和主页未同步刷新的问题\n- 「我的」未选中任何有效的更多项时隐藏「更多」入口，可通过右上角菜单重新选择\n- 主题设置新增「设置页双栏显示」，开启后在大窗口并排显示设置分类与详情，缩小窗口后保留当前分类\n- 段评详情跟随阅读页亮度和夜间主题，开启阅读栏跟随页面时沿用纯色背景和文字配色\n- 段评数量和图标未变化时，更新段评数据不再重新加载阅读页面\n- 段评可按书源提供的回复目标 ID 排列同一评论下的回复，加载更多后补全对应昵称\n- 本地书籍备份记录原件身份，缺失时保留上一份完整备份；恢复无原件时校验书架元数据，避免误认领其他书籍的恢复副本\n- 修复备份失败或切换保存目录时可能丢失上一次本地备份的问题，替换前先写完新文件\n- Web 服务增加接口目录和搜索接口，支持手动设置访问令牌。恢复、批量删除和覆盖导入需单独开启权限。恢复备份保留本机访问设置，移除试读书籍失败时可重试或保留书籍\n- 备份应用设置时同时保存普通备份选项的勾选状态，恢复时保留本机的 Cookie、源变量和恢复忽略选项\n- 备份时可同时勾选书架与本地书籍，保存应用目录中的在架原文件。恢复时保留书籍进度，遇到同名文件另存副本\n- 备份内容新增「本地阅读字体」，可单独备份导入应用的 TTF 和 OTF，恢复时保留本机同名的不同字体\n- 应用帮助补充 MCP 服务连接步骤、访问令牌说明和书源工具清单\n- 自动任务单次执行设置超时，批次中未启动的任务优先续跑，旧结果不再覆盖已更改的任务\n- 修复多个自动任务同时刷新同一本书时重复提示新章节、覆盖最新阅读进度的问题\n- 开启「记录日志」后可查看自动任务调度、批次统计、重试和续跑情况\n- 音频播放页可直接点击当前倍速调速，切换到无封面的书籍时清除上一张封面和背景\n- 书源初始请求头中的 proxy 选项兼容大小写及首尾空格，配置冲突时给出提示\n- 优化书源弹窗中的 HEIC 和 HEIF 图片加载，避免放大小图后再压缩，同一图片的并发请求共用一次转换\n- Cronet 152 恢复官方自定义加载入口，继续运行时下载内核并保留加载失败状态保护及订阅图片、视频兼容修复\n- 段落阅读新增默认关闭的上下拉切章开关，到达章节首尾后直接触摸列表滑动可进入上一章末段或下一章开头。读屏滚动保持原有行为\n- 阅读设置新增「段落阅读模式设置」入口，集中管理段落模式、控制按钮、进度和上下拉切章开关\n- 阅读设置按显示、排版、翻页、手势和菜单等分组，关闭主开关时保留相关选项的值，并补充段落模式使用说明\n- 修复过长书名、特殊字符导致书籍、书签及插图导出失败的问题，并正确处理 WebDAV 导出文件名\n- 应用默认书籍目录改为应用外部存储的 files/books，可在其它设置中确认迁移旧副本，同名冲突时保留原件\n- 修复预加载相邻章节时点击阅读页偶尔无法打开菜单的问题\n- 统一分享导入、添加本地和其它设置中的书籍保存位置。三处都可选择应用默认路径，多文件分享无可导入内容时显示「没有支持的文件」\n- 本地 EPUB 和 MOBI 的简单表格支持横跨整行的表头和分组行\n- 本地 EPUB 和 MOBI 的简单表格按列显示边框，窄屏或行过高时保留文本分隔，朗读跳过表格分隔符\n- 订阅搜索可在当前页面切换关键词、继续翻页，返回时保留原分类内容，重读和刷新不再混用同链接的分类缓存\n- 修复 JS 书源直接调试目录、正文时缺少书籍和章节信息，以及含双冒号的链接误入发现页的问题\n- 本地朗读遇到超出引擎长度限制的长段落时，优先在逗号、句号等标点处断开，保留跨页词语和朗读位置\n- 获取正文失败时，朗读会在读到该章时停止，刷新章节后可重试\n- 其它设置可分别选择启动应用时自动开启 Web 和 MCP 服务，默认关闭，仅本机生效。手动关闭后本次不再自动开启\n- 修复目录章节总数未变、正文地址被替换时书架缺少更新提示的问题。已读到末章时显示更新圆点\n- 修复 WebDAV 增强同步中主动往前翻阅后进度被旧记录覆盖的问题，单纯打开书籍不再标记为新的阅读进度\n- 修复 HTML 标题后朗读高亮消失、选中文字起读位置偏移的问题\n- 兼容掌阅设备新增原生水波纹和瀑布翻页，支持动效速度、方向校正及按需全刷设置\n- 从文件管理器打开已在书籍保存目录内的同一文件时复用原书，避免重复复制\n- 确认打开未知格式的临时分享文件时保存书籍副本，避免授权失效后无法继续阅读\n- 统一部分测试的源码路径查找，支持从仓库根目录或应用模块目录运行\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122300_release.apk",
-            "size": 21903684,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_release.apk"
+            "name": "legado_app_3.26122314_releaseA_vc38585.apk",
+            "size": 22018380,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122314_releaseA_vc38585.apk"
           },
           {
-            "name": "legado_app_3.26122300_releaseA.apk",
-            "size": 21903683,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_releaseA.apk"
+            "name": "legado_app_3.26122314_release_vc38585.apk",
+            "size": 22018380,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122314_release_vc38585.apk"
           },
           {
-            "name": "legado_app_3.26122300_universal_release.apk",
-            "size": 27854491,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_universal_release.apk"
+            "name": "legado_app_3.26122314_universal_releaseA_vc38585.apk",
+            "size": 27969223,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122314_universal_releaseA_vc38585.apk"
           },
           {
-            "name": "legado_app_3.26122300_universal_releaseA.apk",
-            "size": 27854507,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122300/legado_app_3.26122300_universal_releaseA.apk"
+            "name": "legado_app_3.26122314_universal_release_vc38585.apk",
+            "size": 27969224,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122314_universal_release_vc38585.apk"
           }
         ]
       },
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2288,
+      "stars": 2289,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 731,
+      "stars": 732,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 404,
+      "stars": 406,
       "sourceUpdatedAt": "2026-12-21T07:12:57Z",
       "githubArchived": false,
       "release": {
@@ -462,7 +462,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 294,
+      "stars": 293,
       "sourceUpdatedAt": "2026-12-22T12:55:48Z",
       "githubArchived": false,
       "release": {
@@ -544,56 +544,56 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 245,
-      "sourceUpdatedAt": "2026-12-22T09:03:31Z",
+      "stars": 248,
+      "sourceUpdatedAt": "2026-12-23T03:55:32Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.16.3",
-        "tagName": "v2.16.3",
+        "name": "v2.17.0",
+        "tagName": "v2.17.0",
         "prerelease": false,
-        "publishedAt": "2026-12-22T09:06:58Z",
-        "createdAt": "2026-12-22T08:20:38Z",
-        "body": "- 优化多设备之间的阅读进度、书摘和笔记同步。网络连接不稳定时，轻阅会自动切换线路并重试一次。\n- 继续使用原来的账号和同步记录，无需重新登录或迁移数据。验证码和注销操作不会被重复提交。\n",
+        "publishedAt": "2026-12-23T03:58:28Z",
+        "createdAt": "2026-12-23T03:07:57Z",
+        "body": "- 藏书新增系列文件夹，支持用封面预览、手动调整册序，也能把已有书单设为系列。浅色和深色外观下，每个系列都有稳定的配色。\n- 阅读时可单独为一本书调整排版，新增中文竖排、背景图片、自定义 CSS 和页眉页脚设置。单本排版、背景图片和自定义 CSS 保存在本机。\n- 新增仿真纸张翻页、跟手滑动开关和九宫格点击区域。支持多看 EPUB 脚注弹窗和插图放大。\n- 减少 Windows 连续调整阅读窗口时的重复排版，缩放后保留原文位置。\n\n已验证系列整理、EPUB 横竖排切换和重新打开后的阅读位置。可重排书籍支持上述排版选项，固定版式文档保留原有版面。\n",
         "assets": [
           {
-            "name": "LightRead-2.16.3-1.x86_64.rpm",
-            "size": 21070742,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead-2.16.3-1.x86_64.rpm"
+            "name": "LightRead-2.17.0-1.x86_64.rpm",
+            "size": 21080059,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead-2.17.0-1.x86_64.rpm"
           },
           {
-            "name": "LightRead_2.16.3_aarch64.dmg",
-            "size": 37908364,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead_2.16.3_aarch64.dmg"
+            "name": "LightRead_2.17.0_aarch64.dmg",
+            "size": 37924609,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead_2.17.0_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.16.3_amd64.AppImage",
-            "size": 98351608,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead_2.16.3_amd64.AppImage"
+            "name": "LightRead_2.17.0_amd64.AppImage",
+            "size": 98359800,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead_2.17.0_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.16.3_amd64.deb",
-            "size": 21069320,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead_2.16.3_amd64.deb"
+            "name": "LightRead_2.17.0_amd64.deb",
+            "size": 21077542,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead_2.17.0_amd64.deb"
           },
           {
-            "name": "LightRead_2.16.3_arm64-installer.exe",
-            "size": 28667970,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead_2.16.3_arm64-installer.exe"
+            "name": "LightRead_2.17.0_arm64-installer.exe",
+            "size": 28682980,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead_2.17.0_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.16.3_x64-setup.exe",
-            "size": 31955913,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead_2.16.3_x64-setup.exe"
+            "name": "LightRead_2.17.0_x64-setup.exe",
+            "size": 31966352,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead_2.17.0_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.16.3_x64.dmg",
-            "size": 36488193,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/LightRead_2.16.3_x64.dmg"
+            "name": "LightRead_2.17.0_x64.dmg",
+            "size": 36496768,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/LightRead_2.17.0_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 673,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.16.3/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.17.0/SHA256SUMS"
           }
         ]
       },
@@ -951,7 +951,7 @@
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
       "stars": 45,
-      "sourceUpdatedAt": "2026-12-21T02:30:51Z",
+      "sourceUpdatedAt": "2026-12-23T05:26:07Z",
       "githubArchived": false,
       "release": {
         "name": "Pre-release 3.26.17-beta.49",
@@ -1167,7 +1167,7 @@
       "gitee": "lyj09x/legado",
       "upstreamUrl": "https://gitee.com/lyj09x/legado",
       "note": "墨水屏（E-ink）优化分支，分叉自 Sigma（legado-E）；源码与 APK 发布自 Gitee，GitHub 镜像 `legado-backup/eink` 作备份。",
-      "stars": 10,
+      "stars": 11,
       "sourceUpdatedAt": "2026-12-15T22:23:56+08:00",
       "githubArchived": false,
       "release": {
