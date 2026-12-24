@@ -1348,9 +1348,9 @@
     "kototoro": {
       "name": "Kototoro",
       "repo": "Kototoro-app/Kototoro",
-      "status": "normal",
-      "message": "正常同步",
-      "since": "2026-12-14T08:13:40.752Z",
+      "status": "error",
+      "message": "同步后的分支 SHA 验证失败",
+      "since": "2026-12-24T10:54:55.202Z",
       "backupRepo": "legado-backup/legado-kototoro",
       "activeBranch": "backup/v2-0244b0ef979168b0d1eaf2958f840b442915d517",
       "events": [
@@ -1383,6 +1383,11 @@
           "at": "2026-12-14T08:13:40.752Z",
           "type": "rotated",
           "message": "历史 diverged：旧分支已保留，legado-backup/legado-kototoro/backup/v2-0244b0ef979168b0d1eaf2958f840b442915d517 接收新历史"
+        },
+        {
+          "at": "2026-12-24T10:54:55.202Z",
+          "type": "error",
+          "message": "同步后的分支 SHA 验证失败"
         }
       ]
     },
@@ -1590,5 +1595,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-24T03:40:46.145Z"
+  "checkedAt": "2026-12-24T10:55:05.663Z"
 }
