@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:14:02.931Z",
+  "generatedAt": "2026-12-25T13:58:55.438Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47453,
+      "stars": 47451,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7916,
+      "stars": 7924,
       "sourceUpdatedAt": "2026-12-24T11:06:17Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3343,
+      "stars": 3345,
       "sourceUpdatedAt": "2026-12-24T18:32:53Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2341,
-      "sourceUpdatedAt": "2026-12-24T15:20:20Z",
+      "stars": 2344,
+      "sourceUpdatedAt": "2026-12-25T13:54:09Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122422",
+        "name": "legado_app_3.26122521",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-24T14:26:21Z",
-        "body": "<!-- legado-version-code:38611 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/24**\n- 搜索结果屏蔽词的说明文字改为和输入框一起滚动显示，长说明完整换行，弹出输入法时不再被裁成一行或溢出弹窗\n- 导入书源或订阅源时，长按源名称可直接全屏编辑。保存后更新预览中的对应项，格式错误或缺少源地址时可继续修改\n- 修复没有分页标记的 MOBI（KF6）书籍可能提示目录为空、无法阅读的问题\n- 修复本地 EPUB、MOBI 表格中含细空格或零宽连接符的行可能丢失边框的问题\n- 修复 AZW3（KF8）最后一章缺少下一章目录位置时可能丢失正文和表格的问题\n- 关闭「按页朗读」时，系统朗读可在跨页后的标点处继续翻页，保留跨页词语和整段高亮。支持逐字进度的引擎仍按实际朗读位置翻页\n- 普通系统朗读可在朗读设置中选择按句末标点断句，或按逗号和句末标点断句，默认自动\n- 修复返回朗读位置后重复翻页，以及从段尾标点起读时朗读进度落后于实际发声段落的问题\n- 蓝奏云测试版上传拆分为独立的串行任务，失败时可单独重试，不重复构建和发布 Beta 包\n- 书源与订阅源导入预览的「记住上次分组」改为按类型分别记录上次分组和添加方式，不再互相覆盖\n- 恢复备份改为弹窗选择「从 WebDAV 恢复 / 从本地恢复」，不再区分单击与长按；WebDAV 配置未变化时不刷新授权缓存，避免校验失败误删已保存的网盘密码\n- 备份内容中，关闭「书架与分组」会一并取消「本地书籍」。重新开启书架后，需单独勾选才能备份应用目录中的本地原件\n- 正式版和测试版更新检查统一放到「关于」，「我的」和「更多」中的重复入口已移除\n- 发现页分类改用圆角选中样式，选中项自动滚动到可视区域\n- 订阅关闭已读记录后，普通分类和搜索结果均不再查询历史记录或将标题置灰\n- 阅读设置将「段落阅读模式」归入「其他」分组，主题设置的双栏开关移至启动界面样式之后\n- 阅读设置的「页面布局与文字排版」新增「镜像反转内容」，默认关闭。开启后，点击「反转内容」会逐行反转纯文本，保留行序和缩进。再次点击可恢复原文\n- Web 服务默认允许局域网访问，统一登录改为按需开启。可在「其它设置」分别调整，原有访问令牌保护继续生效\n- 自动任务可在本机单独开启 Cookie 隔离，让同一网站的不同任务分别登录。默认沿用原设置，隔离模式下的网页登录和后台网页需要系统 WebView 支持多配置，自动管理还需支持读取 Cookie 属性\n- 朗读菜单新增沉浸听书入口，复用当前朗读服务，支持按段落定位、自动切章和切换书源\n- 修复沉浸听书暂停后返回正文仍显示旧页、换源时暂停状态丢失或写错进度，以及 HTTP 朗读跨页时可能多翻一页的问题\n- 恢复非原生段评弹窗侧滑返回时的缩小预览。松手时优先退出全屏或返回上一网页，禁止下滑隐藏的弹窗也可通过返回手势关闭\n- 修复多条后台网页规则同时执行时，可能读取到其他页面解析结果的问题\n- 修复切书后旧书的 WebDAV 进度延迟返回或稍后确认时可能覆盖当前书籍进度的问题\n- 增加书源弹窗 HEIC 首图与重开回归，记录三色图片可见帧及加载耗时\n- 开启「禁止网页跳转」后，书架下拉刷新、刷新前后回调与后台预下载同样受限，不再弹出书源更新页或登录页；正常后台请求、手动下载与主动打开详情不受影响\n\n",
+        "createdAt": "2026-12-25T13:43:05Z",
+        "body": "<!-- legado-version-code:38613 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/25**\n- 新增沉浸听书：朗读控件可显示旋转圆形封面，数秒自动收起、点击展开，点封面以共享元素过渡进入沉浸页；沉浸页含大封面、实时字幕、完整字幕列表（可点选跳转、跟随高亮）、暂停/倍速/定时/章节/播放模式，支持按段落定位、自动切章和切换书源\n- 新增封面旋转开关（阅读页、音频听书、沉浸听书共用，随设置备份）；没有封面的书用默认封面合成书名作者并铺满圆形控件；朗读控件宽度按设置直接生效\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122422_releaseA_vc38611.apk",
-            "size": 22080654,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122422_releaseA_vc38611.apk"
+            "name": "legado_app_3.26122521_releaseA_vc38613.apk",
+            "size": 22102318,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122521_releaseA_vc38613.apk"
           },
           {
-            "name": "legado_app_3.26122422_release_vc38611.apk",
-            "size": 22080646,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122422_release_vc38611.apk"
+            "name": "legado_app_3.26122521_release_vc38613.apk",
+            "size": 22102312,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122521_release_vc38613.apk"
           },
           {
-            "name": "legado_app_3.26122422_universal_releaseA_vc38611.apk",
-            "size": 28031491,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122422_universal_releaseA_vc38611.apk"
+            "name": "legado_app_3.26122521_universal_releaseA_vc38613.apk",
+            "size": 28053158,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122521_universal_releaseA_vc38613.apk"
           },
           {
-            "name": "legado_app_3.26122422_universal_release_vc38611.apk",
-            "size": 28031481,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122422_universal_release_vc38611.apk"
+            "name": "legado_app_3.26122521_universal_release_vc38613.apk",
+            "size": 28053157,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122521_universal_release_vc38613.apk"
           }
         ]
       },
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 738,
+      "stars": 739,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -355,69 +355,64 @@
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
       "stars": 410,
-      "sourceUpdatedAt": "2026-12-21T07:12:57Z",
+      "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
-        "name": "3.26.12211456",
+        "name": "3.26.12251710",
         "tagName": "beta",
         "prerelease": true,
-        "publishedAt": "2026-12-21T07:12:57Z",
-        "createdAt": "2026-12-21T04:21:28Z",
-        "body": "## 更新日志\n- build: 升级 Compose 依赖并修复各端编译与 API 兼容问题                    (4c1e41711)",
+        "publishedAt": "2026-12-25T09:26:09Z",
+        "createdAt": "2026-12-25T09:10:34Z",
+        "body": "## 更新日志\n- fix(ohos): 补齐本地 ArkUIViewController 类型声明                         (6a3dec60e)\n- feat(book): 改为外部单本零拷贝试读并统一未入架退出确认                   (136797f62)\n- fix(source): 按设定次数限流并排除排队导致的请求超时                      (01eaf004f)\n- fix(reader): 修正空正文多行标题垂直居中与底部对齐                        (3ea11d52f)\n- feat(book): 改用未入架临时书打开外部文件并统一退出确认                   (5bc927a17)\n- fix(reader): 空正文页标题按内容判空并居中                                (1a3b91ac8)\n- fix(ios): 切换 UIKit 场景生命周期并修复阅读页方向锁定                    (3e7f6caa0)\n- fix(ios): 文件选择改拷贝模式并改用沙盒目录选择器                         (10af1dd77)\n- fix(ui): 按源分类仅展示已有书目的源区块                                  (d67698767)\n- feat(update): 为 iOS 和鸿蒙启用更新检测并提示打开失败                    (5b97ecb44)\n- feat(book): 统一图片解码并按 EPUB 声明提取封面                           (306e1e392)\n- fix(data): 兼容对象形态请求头与规则字段反序列化                          (f6abe78d5)\n- feat(content): 统一正文解析、格式化与阅读排版                            (1d5244b98)\n- build(ios): 统一应用与原生库最低系统版本                                 (2f6abf207)",
         "assets": [
           {
             "name": "all.apk",
-            "size": 11357332,
+            "size": 11373712,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/all.apk"
           },
           {
             "name": "all_releaseA.apk",
-            "size": 11357332,
+            "size": 11373716,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/all_releaseA.apk"
           },
           {
             "name": "arm64.apk",
-            "size": 10552281,
+            "size": 10568661,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/arm64.apk"
           },
           {
             "name": "arm64_releaseA.apk",
-            "size": 10552281,
+            "size": 10568665,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/arm64_releaseA.apk"
           },
           {
             "name": "armv7.apk",
-            "size": 10293549,
+            "size": 10309929,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/armv7.apk"
           },
           {
             "name": "armv7_releaseA.apk",
-            "size": 10293549,
+            "size": 10309933,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/armv7_releaseA.apk"
           },
           {
             "name": "linux_x64.deb",
-            "size": 88834558,
+            "size": 88906900,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/linux_x64.deb"
           },
           {
             "name": "linux_x64.rpm",
-            "size": 88922543,
+            "size": 88995676,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/linux_x64.rpm"
           },
           {
-            "name": "macos_arm64.dmg",
-            "size": 103023674,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/macos_arm64.dmg"
-          },
-          {
             "name": "windows_x64.msi",
-            "size": 101799228,
+            "size": 101885245,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/windows_x64.msi"
           },
           {
             "name": "windows_x64_portable.zip",
-            "size": 100702706,
+            "size": 100782620,
             "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/windows_x64_portable.zip"
           }
         ]
@@ -462,7 +457,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 298,
+      "stars": 299,
       "sourceUpdatedAt": "2026-12-22T12:55:48Z",
       "githubArchived": false,
       "release": {
@@ -544,7 +539,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 255,
+      "stars": 258,
       "sourceUpdatedAt": "2026-12-25T04:50:54Z",
       "githubArchived": false,
       "release": {
