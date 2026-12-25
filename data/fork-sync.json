@@ -245,9 +245,16 @@
       "upstreamRepo": "yzfly/LightRead",
       "upstreamBranch": "main",
       "backupRepo": "legado-backup/legado-lightread",
-      "activeBranch": "main",
-      "generation": 1,
-      "retired": [],
+      "activeBranch": "backup/v2-5e94d6c21a3da9ceb8d0c0232b6f0a6586d8beae",
+      "generation": 2,
+      "retired": [
+        {
+          "branch": "main",
+          "head": "b5cd1094e21c0611611dc4bd0e3ab3667357b255",
+          "retiredAt": "2026-12-25T23:10:09.867Z",
+          "reason": "diverged"
+        }
+      ],
       "status": "active"
     },
     "m": {
@@ -1020,9 +1027,9 @@
       "repo": "yzfly/LightRead",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-12-05T11:07:57.930Z",
+      "since": "2026-12-25T23:10:11.315Z",
       "backupRepo": "legado-backup/legado-lightread",
-      "activeBranch": "main",
+      "activeBranch": "backup/v2-5e94d6c21a3da9ceb8d0c0232b6f0a6586d8beae",
       "events": [
         {
           "at": "2026-10-05T01:29:52.779Z",
@@ -1038,6 +1045,11 @@
           "at": "2026-12-05T11:07:57.930Z",
           "type": "restored",
           "message": "恢复同步；yzfly/LightRead:main → legado-backup/legado-lightread:main 已同步"
+        },
+        {
+          "at": "2026-12-25T23:10:11.315Z",
+          "type": "rotated",
+          "message": "历史 diverged：旧分支已保留，legado-backup/legado-lightread/backup/v2-5e94d6c21a3da9ceb8d0c0232b6f0a6586d8beae 接收新历史"
         }
       ]
     },
@@ -1600,5 +1612,5 @@
       ]
     }
   },
-  "checkedAt": "2026-12-25T17:55:38.997Z"
+  "checkedAt": "2026-12-25T23:10:40.443Z"
 }
