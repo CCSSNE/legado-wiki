@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:17:19.406Z",
+  "generatedAt": "2026-12-26T18:13:09.844Z",
   "branches": [
     {
       "id": "c",
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 97,
+          "stars": 99,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47459,
+      "stars": 47462,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7937,
-      "sourceUpdatedAt": "2026-12-25T16:19:45Z",
+      "stars": 7940,
+      "sourceUpdatedAt": "2026-12-26T17:47:56Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.34",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3353,
+      "stars": 3354,
       "sourceUpdatedAt": "2026-12-24T18:32:53Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2359,
-      "sourceUpdatedAt": "2026-12-26T13:11:02Z",
+      "stars": 2368,
+      "sourceUpdatedAt": "2026-12-26T17:01:28Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122619",
+        "name": "legado_app_3.26122700",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-26T11:27:07Z",
-        "body": "<!-- legado-version-code:38632 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/26**\n- 修复在「关于」中选择默认路径保存日志后，重启应用或执行备份可能丢失日志压缩包的问题\n- 修复部分 EPUB 扉页/占位章节背景图写在样式表 `background-image` 上时提示“加载正文失败”的问题，可从关联样式表恢复背景图并正常阅读\n- 导入本地书籍：支持浏览并打开本地默认路径下的已有书籍\n- 修复用系统文件夹选择器设置音频缓存目录后，批量缓存章节可能全部失败的问题\n- 修复单本 EPUB 从系统文件浏览器分享进来被误判“格式不对”的问题\n- 保存日志：修复重复保存时同名日志包被覆盖的问题，日志压缩包统一按时间戳命名\n- 文件管理器：修复删除非空文件夹无反应的问题，删除时统计文件数并弹确认框，确认后递归删除整个文件夹\n- 修复切换章节后快速返回时，原章节的段评气泡可能消失的问题\n- 书架支持书单导入导出和导入状态管理；朗读引擎支持分享所有或选中引擎；本地 EPUB、MOBI 和 AZW3 识别行内文本表格\n- 书源网页登录使用书源代理，认证转发需通过当前登录会话的本机授权；任务 Cookie 保持原隔离范围，失败时不会直连\n- 重新打开本地 EPUB 时，旧版缓存中被拆成普通文字的简单表格会恢复行列显示，保留手动修改过的章节\n\n",
+        "createdAt": "2026-12-26T16:52:09Z",
+        "body": "<!-- legado-version-code:38641 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/27**\n- 修复同址保存书源时清除换源评分的问题。书源与订阅源共用地址时，移走或删除其中一个会保留另一个的登录信息和变量\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122619_releaseA_vc38632.apk",
-            "size": 22159694,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122619_releaseA_vc38632.apk"
+            "name": "legado_app_3.26122700_releaseA_vc38641.apk",
+            "size": 22162647,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122700_releaseA_vc38641.apk"
           },
           {
-            "name": "legado_app_3.26122619_release_vc38632.apk",
-            "size": 22159687,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122619_release_vc38632.apk"
+            "name": "legado_app_3.26122700_release_vc38641.apk",
+            "size": 22162639,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122700_release_vc38641.apk"
           },
           {
-            "name": "legado_app_3.26122619_universal_releaseA_vc38632.apk",
-            "size": 28110517,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122619_universal_releaseA_vc38632.apk"
+            "name": "legado_app_3.26122700_universal_releaseA_vc38641.apk",
+            "size": 28113480,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122700_universal_releaseA_vc38641.apk"
           },
           {
-            "name": "legado_app_3.26122619_universal_release_vc38632.apk",
-            "size": 28110522,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122619_universal_release_vc38632.apk"
+            "name": "legado_app_3.26122700_universal_release_vc38641.apk",
+            "size": 28113478,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122700_universal_release_vc38641.apk"
           }
         ]
       },
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2291,
+      "stars": 2290,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -281,7 +281,7 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 481,
+      "stars": 483,
       "sourceUpdatedAt": "2026-12-26T12:35:18Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 411,
+      "stars": 413,
       "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
@@ -539,71 +539,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 262,
-      "sourceUpdatedAt": "2026-12-26T12:24:48Z",
+      "stars": 263,
+      "sourceUpdatedAt": "2026-12-26T14:40:08Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.26.0",
-        "tagName": "v2.26.0",
+        "name": "v2.26.1",
+        "tagName": "v2.26.1",
         "prerelease": false,
-        "publishedAt": "2026-12-26T04:45:47Z",
-        "createdAt": "2026-12-26T04:08:35Z",
-        "body": "App 界面\n- 全部一级页面、二级页和阅读面板统一为蓝白配色，层级更清楚，浅色与深色一致\n- 关于、反馈和许愿箱重新归类，不再重复出现\n- AI 设置把常用项放在前面，其余收进「高级设置」\n\n新功能\n- 划线想法支持导入 Markdown 笔记：自动匹配原文，导入前确认，重复的跳过，已有笔记保留（EPUB、PDF）\n- 使用自选 AI 服务时，可以在点睛时关闭深度思考，不影响普通对话\n\n下载\n- 国内下载和应用内更新优先使用 CNB，不可用时自动换到 GitCode，再到 GitHub\n- 安装包继续用 SHA256SUMS 校验\n\n\n验证与已知限制\n- Android 和 Windows 已在真机上检查主要页面、阅读和笔记导入；升级后藏书、进度和设置保留\n- macOS、Linux 和 iOS 本版没有逐项做真机检查，遇到问题请在应用内反馈\n",
+        "publishedAt": "2026-12-26T14:40:06Z",
+        "createdAt": "2026-12-26T14:10:00Z",
+        "body": "外观\n- App 恢复原来简洁的灰白配色，只保留一种蓝色点缀；2.26.0 的其他整理都保留\n\n阅读\n- 书里写死的黑字、白字、灰字和深色底框，在每种阅读配色下都看得清；浅色和夜间来回切换时颜色会正确更新（#52）\n- 夜间会把黑色线条图反色，不再看不见\n\nAI\n- 可以用自己的 AI 服务翻译整本书，并填写自己的翻译要求；发送正文前先询问，翻过的段落不重复发送（#53）\n- 点睛：同一个词只解释一次，长章节完整处理，先判断书的类型再讲解\n- 选了自己的 AI 服务但没填完时，点睛会提示补全设置，不再改用内置 AI\n- 手机上「测试一下」的结果不再被按钮挡住\n\n体积与速度\n- Android 安装包略小，启动更快\n\n验证与已知限制\n- Android 真机已检查：从 2.26.0 升级后藏书和设置保留，书籍配色、自选 AI 服务的对话、点睛和整书翻译正常\n- Windows 真机检查用的是发布前的同功能版本；macOS、Linux 和 iOS 没有做真机检查，遇到问题请在应用内反馈\n\n---\n\n**English**\n\nLook\n- The App is back to its neutral grey look with one restrained blue accent. Everything else that was tidied up in 2.26.0 stays.\n\nReading\n- Books with hard-coded black, white or grey text, or text on dark boxes, stay readable on every reading theme, and update correctly when you switch between light and night (#52).\n- Black line art is inverted at night so it stays visible.\n\nAI\n- Translate whole books with your own AI service, with your own instructions. LightRead asks before any text is sent and never sends the same paragraph twice (#53).\n- Spotlight explains each term once, handles long chapters whole and works out the kind of book first.\n- If your own AI service is selected but not fully set up, Spotlight now asks you to finish the setup instead of using the built-in AI.\n- The result of the AI connection test is no longer partly hidden behind the button on phones.\n\nSize and speed\n- Slightly smaller Android package and faster start.\n\nVerification and known limits\n- Checked on a real Android device: the library and settings are kept when upgrading from 2.26.0; book colours, and chat, Spotlight and book translation with your own AI service work.\n- On Windows a pre-release build with the same features was checked. macOS, Linux and iOS were not checked on devices; please report problems in the app.\n",
         "assets": [
           {
-            "name": "LightRead-2.26.0-1.x86_64.rpm",
-            "size": 23457910,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead-2.26.0-1.x86_64.rpm"
+            "name": "LightRead-2.26.1-1.x86_64.rpm",
+            "size": 23465422,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead-2.26.1-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-2.26.0-aarch64.rpm",
-            "size": 23734058,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead-2.26.0-aarch64.rpm"
+            "name": "LightRead-2.26.1-aarch64.rpm",
+            "size": 23740951,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead-2.26.1-aarch64.rpm"
           },
           {
-            "name": "LightRead_2.26.0_aarch64.appimage",
-            "size": 98888200,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_aarch64.appimage"
+            "name": "LightRead_2.26.1_aarch64.appimage",
+            "size": 98900488,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_aarch64.appimage"
           },
           {
-            "name": "LightRead_2.26.0_aarch64.dmg",
-            "size": 39879888,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_aarch64.dmg"
+            "name": "LightRead_2.26.1_aarch64.dmg",
+            "size": 39895362,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.26.0_amd64.AppImage",
-            "size": 100518392,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_amd64.AppImage"
+            "name": "LightRead_2.26.1_amd64.AppImage",
+            "size": 100506104,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.26.0_amd64.deb",
-            "size": 23460662,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_amd64.deb"
+            "name": "LightRead_2.26.1_amd64.deb",
+            "size": 23464654,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_amd64.deb"
           },
           {
-            "name": "LightRead_2.26.0_arm64-installer.exe",
-            "size": 29941417,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_arm64-installer.exe"
+            "name": "LightRead_2.26.1_arm64-installer.exe",
+            "size": 29942791,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.26.0_arm64.deb",
-            "size": 23734100,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_arm64.deb"
+            "name": "LightRead_2.26.1_arm64.deb",
+            "size": 23743978,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_arm64.deb"
           },
           {
-            "name": "LightRead_2.26.0_x64-setup.exe",
-            "size": 33368059,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_x64-setup.exe"
+            "name": "LightRead_2.26.1_x64-setup.exe",
+            "size": 33372561,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.26.0_x64.dmg",
-            "size": 38772896,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_x64.dmg"
+            "name": "LightRead_2.26.1_x64.dmg",
+            "size": 38789984,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/LightRead_2.26.1_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 961,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.1/SHA256SUMS"
           }
         ]
       },
