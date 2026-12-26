@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:07:47.463Z",
+  "generatedAt": "2026-12-26T06:02:06.436Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47449,
+      "stars": 47452,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7928,
+      "stars": 7929,
       "sourceUpdatedAt": "2026-12-25T16:19:45Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3348,
+      "stars": 3349,
       "sourceUpdatedAt": "2026-12-24T18:32:53Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2351,
+      "stars": 2353,
       "sourceUpdatedAt": "2026-12-25T21:21:15Z",
       "githubArchived": false,
       "release": {
@@ -539,71 +539,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 258,
-      "sourceUpdatedAt": "2026-12-25T22:23:04Z",
+      "stars": 259,
+      "sourceUpdatedAt": "2026-12-26T04:50:58Z",
       "githubArchived": false,
       "release": {
-        "name": "v2.25.0",
-        "tagName": "v2.25.0",
+        "name": "v2.26.0",
+        "tagName": "v2.26.0",
         "prerelease": false,
-        "publishedAt": "2026-12-25T16:41:08Z",
-        "createdAt": "2026-12-25T15:45:58Z",
-        "body": "## 阅读\n- 扫描版 PDF 转电子书现在三端都有：电脑、手机和网页版都可以下载识别包，把扫描页转成可调字号的电子书。识别在本机完成，书页不上传，中途可以暂停再接着转。\n- 新增“段首缩进”。在排版设置里打开后，没有缩进的正文段落会补上两个字的缩进，原本有缩进的不变。\n- 手机可以打开更大的 PDF。128 MB 以上的文件分段读取，内存确实装不下时会给出说明。\n\n## AI 和书库\n- 切换 AI 服务时，各家的地址、模型名和 Key 分开保存，换回来原样填上，也不会带给别家。\n- 点睛能识别更多模型的回答格式。失败时说明原因，“测试一下”会同时测试点睛能不能用。\n- 添加私人书库时，如果填的是普通网页，会直接说明。可以仍然添加，或改用浏览器打开。\n\n## 听书\n- 离线语音默认提前缓存 5 分钟。原来设为 30 分钟的会改成 5 分钟，其他时长不变，可以在听书设置里改回。\n\n## 安装和更新\n- 新增 Linux ARM64 安装包（AppImage、deb、rpm）。官网、关于页和应用内更新会按处理器架构推荐安装包。\n- 修复 iOS 正式版启动时闪退的问题。已在 iOS 模拟器上验证，还没有在 iPhone 真机上验证。iOS 通过 TestFlight 分发，开放时间取决于 Apple 审核。\n\n## 限制\n扫描识别对复杂插图、公式和竖排仍需对照原版。网页版识别比安装版慢，整本扫描书建议用电脑或手机安装版。",
+        "publishedAt": "2026-12-26T04:45:47Z",
+        "createdAt": "2026-12-26T04:08:35Z",
+        "body": "App 界面\n- 全部一级页面、二级页和阅读面板统一为蓝白配色，层级更清楚，浅色与深色一致\n- 关于、反馈和许愿箱重新归类，不再重复出现\n- AI 设置把常用项放在前面，其余收进「高级设置」\n\n新功能\n- 划线想法支持导入 Markdown 笔记：自动匹配原文，导入前确认，重复的跳过，已有笔记保留（EPUB、PDF）\n- 使用自选 AI 服务时，可以在点睛时关闭深度思考，不影响普通对话\n\n下载\n- 国内下载和应用内更新优先使用 CNB，不可用时自动换到 GitCode，再到 GitHub\n- 安装包继续用 SHA256SUMS 校验\n\n\n验证与已知限制\n- Android 和 Windows 已在真机上检查主要页面、阅读和笔记导入；升级后藏书、进度和设置保留\n- macOS、Linux 和 iOS 本版没有逐项做真机检查，遇到问题请在应用内反馈\n",
         "assets": [
           {
-            "name": "LightRead-2.25.0-1.x86_64.rpm",
-            "size": 23460719,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead-2.25.0-1.x86_64.rpm"
+            "name": "LightRead-2.26.0-1.x86_64.rpm",
+            "size": 23457910,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead-2.26.0-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-2.25.0-aarch64.rpm",
-            "size": 23734665,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead-2.25.0-aarch64.rpm"
+            "name": "LightRead-2.26.0-aarch64.rpm",
+            "size": 23734058,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead-2.26.0-aarch64.rpm"
           },
           {
-            "name": "LightRead_2.25.0_aarch64.appimage",
-            "size": 98896392,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_aarch64.appimage"
+            "name": "LightRead_2.26.0_aarch64.appimage",
+            "size": 98888200,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_aarch64.appimage"
           },
           {
-            "name": "LightRead_2.25.0_aarch64.dmg",
-            "size": 39867951,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_aarch64.dmg"
+            "name": "LightRead_2.26.0_aarch64.dmg",
+            "size": 39879888,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.25.0_amd64.AppImage",
-            "size": 100514296,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_amd64.AppImage"
+            "name": "LightRead_2.26.0_amd64.AppImage",
+            "size": 100518392,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.25.0_amd64.deb",
-            "size": 23460586,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_amd64.deb"
+            "name": "LightRead_2.26.0_amd64.deb",
+            "size": 23460662,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_amd64.deb"
           },
           {
-            "name": "LightRead_2.25.0_arm64-installer.exe",
-            "size": 29900107,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_arm64-installer.exe"
+            "name": "LightRead_2.26.0_arm64-installer.exe",
+            "size": 29941417,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.25.0_arm64.deb",
-            "size": 23732910,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_arm64.deb"
+            "name": "LightRead_2.26.0_arm64.deb",
+            "size": 23734100,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_arm64.deb"
           },
           {
-            "name": "LightRead_2.25.0_x64-setup.exe",
-            "size": 33305032,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_x64-setup.exe"
+            "name": "LightRead_2.26.0_x64-setup.exe",
+            "size": 33368059,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.25.0_x64.dmg",
-            "size": 38768591,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/LightRead_2.25.0_x64.dmg"
+            "name": "LightRead_2.26.0_x64.dmg",
+            "size": 38772896,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/LightRead_2.26.0_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 961,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.25.0/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.26.0/SHA256SUMS"
           }
         ]
       },
@@ -842,8 +842,8 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 107,
-      "sourceUpdatedAt": "2026-12-25T04:56:58Z",
+      "stars": 108,
+      "sourceUpdatedAt": "2026-12-26T05:10:40Z",
       "githubArchived": false,
       "release": {
         "name": "NexHub v4.0.0-beta.10",
