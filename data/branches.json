@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:57:18.513Z",
+  "generatedAt": "2026-12-27T01:36:59.340Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47462,
+      "stars": 47461,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7941,
+      "stars": 7943,
       "sourceUpdatedAt": "2026-12-26T17:47:56Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2369,
-      "sourceUpdatedAt": "2026-12-26T21:54:36Z",
+      "stars": 2371,
+      "sourceUpdatedAt": "2026-12-27T01:28:51Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122705",
+        "name": "legado_app_3.26122707",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-26T21:38:23Z",
-        "body": "<!-- legado-version-code:38646 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/27**\n- 构建：升级 Android Gradle 插件至 9.5.3、Gradle 至 9.6.1，改用内置 Kotlin 支持。开发环境需 Android Studio 2026.2.2 或更高版本\n- 修复 Android 6 上书源脚本初始化可能失败、导致搜书出错的问题，补充 Cronet 开启时搜书、目录、正文与更新检查的运行验证\n- 修复切书后旧章节可能写入新书缓存、退出阅读后仍启动预下载的问题。朗读切章时退出阅读页，由朗读服务接续待加载的章节\n- 修复阅读与手动缓存共用章节下载时，重复排版可能中断阅读跳转的问题\n- 修复同址保存书源时清除换源评分的问题。书源与订阅源共用地址时，移走或删除其中一个会保留另一个的登录信息和变量\n- 修复刷新正文和图片时，下载不完整的 HEIF 图片可能覆盖原有缓存的问题\n- 仓库维护：自动代码审查有新结论时追加评论，保留原评论，连续相同的结论不重复发布\n\n",
+        "createdAt": "2026-12-26T23:17:37Z",
+        "body": "<!-- legado-version-code:38648 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/27**\n- 构建：升级 Android Gradle 插件至 9.5.3、Gradle 至 9.6.1，改用内置 Kotlin 支持。开发环境需 Android Studio 2026.2.2 或更高版本\n- 修复阅读窗口高度变化后打开另一本书时，首次点击可能无法唤出阅读菜单的问题\n- 修复 Android 6 上书源脚本初始化可能失败、导致搜书出错的问题，补充 Cronet 开启时搜书、目录、正文与更新检查的运行验证\n- 修复切书后旧章节可能写入新书缓存、退出阅读后仍启动预下载的问题。朗读切章时退出阅读页，由朗读服务接续待加载的章节\n- 修复阅读与手动缓存共用章节下载时，重复排版可能中断阅读跳转的问题\n- 修复同址保存书源时清除换源评分的问题。书源与订阅源共用地址时，移走或删除其中一个会保留另一个的登录信息和变量\n- 修复刷新正文和图片时，下载不完整的 HEIF 图片可能覆盖原有缓存的问题\n- 仓库维护：自动代码审查有新结论时追加评论，保留原评论，连续相同的结论不重复发布\n- 修复订阅搜索页重建时可能跳到列表末尾并自动请求下一页的问题，保留短列表自动补页\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122705_releaseA_vc38646.apk",
-            "size": 21301113,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122705_releaseA_vc38646.apk"
+            "name": "legado_app_3.26122707_releaseA_vc38648.apk",
+            "size": 21301193,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122707_releaseA_vc38648.apk"
           },
           {
-            "name": "legado_app_3.26122705_release_vc38646.apk",
-            "size": 21300923,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122705_release_vc38646.apk"
+            "name": "legado_app_3.26122707_release_vc38648.apk",
+            "size": 21300981,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122707_release_vc38648.apk"
           },
           {
-            "name": "legado_app_3.26122705_universal_releaseA_vc38646.apk",
-            "size": 27251916,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122705_universal_releaseA_vc38646.apk"
+            "name": "legado_app_3.26122707_universal_releaseA_vc38648.apk",
+            "size": 27252008,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122707_universal_releaseA_vc38648.apk"
           },
           {
-            "name": "legado_app_3.26122705_universal_release_vc38646.apk",
-            "size": 27251723,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122705_universal_release_vc38646.apk"
+            "name": "legado_app_3.26122707_universal_release_vc38648.apk",
+            "size": 27251793,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122707_universal_release_vc38648.apk"
           }
         ]
       },
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2289,
+      "stars": 2288,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 413,
+      "stars": 414,
       "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
