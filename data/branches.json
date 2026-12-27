@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:56:23.472Z",
+  "generatedAt": "2026-12-27T16:18:10.566Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 256,
+      "stars": 255,
       "sourceUpdatedAt": "2026-12-18T04:38:07Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47459,
+      "stars": 47466,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7952,
+      "stars": 7956,
       "sourceUpdatedAt": "2026-12-26T17:47:56Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3361,
+      "stars": 3363,
       "sourceUpdatedAt": "2026-12-24T18:32:53Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2377,
-      "sourceUpdatedAt": "2026-12-27T07:21:22Z",
+      "stars": 2381,
+      "sourceUpdatedAt": "2026-12-27T16:11:09Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122715",
-        "tagName": "beta",
-        "prerelease": true,
-        "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-27T07:09:13Z",
-        "body": "<!-- legado-version-code:38651 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/27**\n- 修复书源相似度过滤可能忽略分页提示后的短句、将有正文的分节误判为缺节的问题\n- 新增书源相似度过滤：支持在书源管理、阅读页或书籍详情页以已知正版章节为基准批量校验文本书源（支持导入 TXT、粘贴输入、增量缓存与同站/跨站重复提示），结果页展示匹配书名、作者、章节、字数比例与正文对比，超时/需登录/找不到章/单节整章不可比归入待复核，支持人工选择后批量仅禁用\n- 构建：升级 Android Gradle 插件至 9.5.3、Gradle 至 9.6.1，改用内置 Kotlin 支持。开发环境需 Android Studio 2026.2.2 或更高版本\n- 修复阅读窗口高度变化后打开另一本书时，首次点击可能无法唤出阅读菜单的问题\n- 修复 Android 6 上书源脚本初始化可能失败、导致搜书出错的问题，补充 Cronet 开启时搜书、目录、正文与更新检查的运行验证\n- 修复切书后旧章节可能写入新书缓存、退出阅读后仍启动预下载的问题。朗读切章时退出阅读页，由朗读服务接续待加载的章节\n- 修复阅读与手动缓存共用章节下载时，重复排版可能中断阅读跳转的问题\n- 修复同址保存书源时清除换源评分的问题。书源与订阅源共用地址时，移走或删除其中一个会保留另一个的登录信息和变量\n- 修复刷新正文和图片时，下载不完整的 HEIF 图片可能覆盖原有缓存的问题\n- 仓库维护：自动代码审查有新结论时追加评论，保留原评论，连续相同的结论不重复发布\n- 修复订阅搜索页重建时可能跳到列表末尾并自动请求下一页的问题，保留短列表自动补页\n- 沉浸听书：朗读停止（播完或拖到 100% 收尾）后，上一章/下一章切换无反应、无法重新起播的问题\n\n",
+        "name": "legado_app_3.26122721",
+        "tagName": "3.26122721",
+        "prerelease": false,
+        "publishedAt": "2026-12-27T13:52:12Z",
+        "createdAt": "2026-12-27T12:34:14Z",
+        "body": "**2026/12/27**\n- 修复书源相似度过滤可能忽略分页提示后的短句、将有正文的分节误判为缺节的问题\n- 新增书源相似度过滤：支持在书源管理、阅读页或书籍详情页以已知正版章节为基准批量校验文本书源（支持导入 TXT、粘贴输入、增量缓存与同站/跨站重复提示），结果页展示匹配书名、作者、章节、字数比例与正文对比，超时/需登录/找不到章/单节整章不可比归入待复核，支持人工选择后批量仅禁用\n- 构建：升级 Android Gradle 插件至 9.5.3、Gradle 至 9.6.1，改用内置 Kotlin 支持。开发环境需 Android Studio 2026.2.2 或更高版本\n- 修复阅读窗口高度变化后打开另一本书时，首次点击可能无法唤出阅读菜单的问题\n- 修复 Android 6 上书源脚本初始化可能失败、导致搜书出错的问题，补充 Cronet 开启时搜书、目录、正文与更新检查的运行验证\n- 修复切书后旧章节可能写入新书缓存、退出阅读后仍启动预下载的问题。朗读切章时退出阅读页，由朗读服务接续待加载的章节\n- 修复阅读与手动缓存共用章节下载时，重复排版可能中断阅读跳转的问题\n- 修复同址保存书源时清除换源评分的问题。书源与订阅源共用地址时，移走或删除其中一个会保留另一个的登录信息和变量\n- 修复刷新正文和图片时，下载不完整的 HEIF 图片可能覆盖原有缓存的问题\n- 仓库维护：自动代码审查有新结论时追加评论，保留原评论，连续相同的结论不重复发布\n- 修复订阅搜索页重建时可能跳到列表末尾并自动请求下一页的问题，保留短列表自动补页\n- 沉浸听书：朗读停止（播完或拖到 100% 收尾）后，上一章/下一章切换无反应、无法重新起播的问题\n- 阅读器选中文字新增「应用辞典」，支持 ColorDict / GoldenDict 协议调用外部辞典应用（如词悦、GoldenDict、DictTango、MDict、欧路词典等），按选区位置上报弹窗几何以避开选中词；原「字典」更名为「网络辞典」\n- 在「其它设置」中可开启「直接打开默认应用」并指定「默认外部辞典」，开启后点「应用辞典」直接启动指定辞典\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122715_releaseA_vc38651.apk",
-            "size": 21401707,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122715_releaseA_vc38651.apk"
+            "name": "legado_app_3.26122721_release.apk",
+            "size": 21406156,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_release.apk"
           },
           {
-            "name": "legado_app_3.26122715_release_vc38651.apk",
-            "size": 21401492,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122715_release_vc38651.apk"
+            "name": "legado_app_3.26122721_releaseA.apk",
+            "size": 21406380,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_releaseA.apk"
           },
           {
-            "name": "legado_app_3.26122715_universal_releaseA_vc38651.apk",
-            "size": 27352519,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122715_universal_releaseA_vc38651.apk"
+            "name": "legado_app_3.26122721_universal_release.apk",
+            "size": 27356984,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_universal_release.apk"
           },
           {
-            "name": "legado_app_3.26122715_universal_release_vc38651.apk",
-            "size": 27352305,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122715_universal_release_vc38651.apk"
+            "name": "legado_app_3.26122721_universal_releaseA.apk",
+            "size": 27357195,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_universal_releaseA.apk"
           }
         ]
       },
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2288,
+      "stars": 2289,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 740,
+      "stars": 741,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 415,
+      "stars": 416,
       "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
@@ -457,21 +457,21 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 303,
-      "sourceUpdatedAt": "2026-12-26T08:23:41Z",
+      "stars": 304,
+      "sourceUpdatedAt": "2026-12-27T15:30:25Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_ng_3.26.122220",
-        "tagName": "3.26.122220",
-        "prerelease": false,
-        "publishedAt": "2026-12-22T12:55:49Z",
-        "createdAt": "2026-12-22T12:13:58Z",
-        "body": "### 更新内容\n* 修复行内段评气泡替换并保留书源点击事件\n* 修复书源和订阅编辑器的保存与草稿恢复\n* 修复助理流式报错并支持中断回复上下文\n* 修复 AI 助理停止流式生成后请求未取消\n* 补齐模型编辑使用的 NG 表单组件\n* 完善 AI 提供商与模型管理\n* 完善 AI 助理思考设置和流式回复\n* 接入 DeepSeek 内置联网搜索和读链接\n* 接入外置搜索服务并统一联网设置\n* 完善 AI 助理聊天界面与对话内搜索\n* 接入 ChatGPT 套餐并支持联网与内置 MCP\n* 实现 AI 搜书并支持清除模型选择\n* 为 ChatGPT 提供商添加帮助入口\n* 完善 AI 助理日夜外观与聊天历史\n* 扩展宠物插件的工作动作与停驻接口\n* 保留后台 AI 会话并按任务恢复\n* 接入宠物会话工具栏与自动浮窗\n* 接入 Codex 通道与聊天生图\n* 接入国内版 WorkBuddy 提供商\n* 优化模型与发音人抽屉的打开定位\n* 优化书源调试页背景和日志卡材质\n* 优化全局抽屉背景并默认使用液态玻璃\n* 接入 Agnes AI 内置聊天提供商\n* 支持账号模型用于 AI 听书和净化\n* 修复 WorkBuddy 分镜输出截断\n* 恢复 AI 文本请求和流式回包日志\n* 修复 NG 表单下拉定位并支持面板输入\n* 完善角色立绘、编辑抽屉与选声入口\n* 优化书籍详情布局、角色轮播和其它作品\n* 支持正文角色名标记和立绘跳转\n* 修复 AI 提供商的模型能力与调用链路\n* 修复 AI 工具异常并统计模型请求用量\n* 为阅读浮窗接入独立液态玻璃\n* 在阅读页支持单张和批量生成角色卡\n* 优化章节与段落净化交互\n* 紧凑显示服务管理端口设置\n* 复用规则删除确认弹窗与表单样式\n* 统一净化抽屉头部操作按钮\n* 将角色名高亮和点击限制在章节正文\n* 新增书内检索摘要和角色只读工具权限\n* 接入生图模型、模型标签和立绘画风设置\n* 完善角色卡建卡、立绘相册和听书配音名单\n* 新增正文场景插图并完善阅读工具\n* 将内置 OpenCode 提供商更名为 OpenCode Go\n* 统一 AI 生成错误提示并沿用提供商超时\n* 统一内置 AI 选模、推理档位和模型摘要\n* 扩展角色立绘与场景插图的生图接口\n* 支持 Agnes 国际站双线路并修正提供商配置顶栏\n* 支持从聊天成图菜单手动存入相册\n* 支持 OpenAI 聊天联网与生图\n* 重做段落与章节 AI 净化的原文校验、预览和撤销\n* 统一书名和发音人名称的常规字重\n* 统一 NG 弹窗、选择控件和确认操作的公共组件\n* 区分 TXT 目录规则管理和本书规则选择\n* 统一规则与变量的紧凑编辑弹窗和保存操作\n* 调整本地与远程导入、压缩包文件名和服务器表单\n* 统一书架、阅读页和书籍管理的弹窗与选择交互\n* 统一书源、订阅源和规则管理的导入及批量操作弹窗\n* 统一 AI 配置、聊天和工具确认弹窗\n* 统一首页、曲库、播放器和资源管理弹窗\n* 统一设置、日志与通用工具弹窗并清理旧复选框\n* 统一更多菜单的图标、内容宽度和溢出项\n* 统一更多菜单的玻璃材质并按需采样背景\n* 统一书名、列表、标签和控件的字号字重与行高\n* 优化文字测量、列表拖动和角标刷新\n* 按试听条实际高度布局曲库和音乐导入列表\n* 让批量选择底栏在宽度不足时分行显示\n* 补充 NG 同类界面对照、弹窗、菜单和排版验收规范\n* 统一听书模型的推理关闭能力检查与设置提示\n* 为多角色朗读增加按片段切换的心声音效\n* 让朗读预缓存即时响应并发设置并保持播放顺序\n* 内置 Fish Audio 引擎和 638 个发音人，按需加载本地目录\n* 在引擎管理和选音抽屉中按声龄与性别分组并定位发音人\n* 保存单书配音设置、分阶段角色绑定和章节声龄记录\n* 完善中英文分镜的原文定位、说话人归属与声龄解析\n* 统一分镜列表、详情和确认弹窗的布局与操作\n* 按全局与书内设置选声，接入分镜、分阶段配音和缺声补选\n* 补充朗读设置、选音与分镜的界面对照和验收要点\n* 修复离线缓存重试丢失、取消后旧任务干扰和队列卡住的问题\n* 修复滚动阅读时朗读高亮丢失及返回原文后无法跟随的问题（#140）\n* 修复夜间听书目录和切换书源时搜索内容难以辨认的问题（#127）\n* 统一夜间内容卡片的蓝灰玻璃样式并提亮书源校验状态文字\n* 缩小书源校验顶栏标题并减轻校验状态的字重\n* 修复自定义抽屉文字、夜间书源校验按钮和选中发音人的配色\n* 改善夜间状态标签和阅读浮窗的文字对比度\n* 修复分页末行下划线被裁切并为全文下划线增加波浪线（#142）\n* 修复阅读设置抽屉展开时的抖动并补充长短屏回归测试（#130）\n* 修复阅读页章节名的浏览器打开方式和外部打开失败提示（#128）\n* 修复阅读页眉和页脚时间与电量组合显示时冒号偏低的问题（#126）\n* 修复漫画阅读和预加载图片未保存及目录缓存状态不一致的问题（#121）\n* 修复目录刷新后同地址章节缓存失效和阅读进度错位（#87）\n* 修复编辑书源后发现分类未更新及旧脚本回调干扰问题（#129）\n* 修复连续刷新书架后新增章节未自动预下载的问题（#87）\n* 修复 TXT 和 EPUB 滚动阅读时末行下划线被裁切的问题（#142）\n* 修复书源缺失时手动缓存无提示的问题，批量缓存只提示一次（#143）\n* 修复升级时手动选择的旁白被覆盖\n\n",
+        "name": "legado_ng_3.26.122722",
+        "tagName": "beta",
+        "prerelease": true,
+        "publishedAt": "2026-12-27T15:30:26Z",
+        "createdAt": "2026-12-27T14:29:10Z",
+        "body": "### 更新内容\n* 统一阅读抽屉标题栏及文字操作按钮\n* 移除不可达的旧阅读预设管理页面\n* 修复公共编辑弹窗与动态贴底抽屉滚动时的布局跳动\n* 补齐书架分组菜单的柔雾玻璃材质\n* 统一 AI 听书分镜协议并修复嵌套引号归因\n* 修复 EPUB 章首插图后的重复章名\n* 优化听书切章首播缓冲，避免标题后再次等待\n* 将整章分镜与分页播放位置解耦\n* 修复长段落听书字幕截断并跟随播放进度\n* 修复超大漫画图片及全屏预览的位图内存问题（#147）\n* 修复听书音频缓存保留并支持自定义容量\n* 统一分阶段配音年龄事实与原声锁定\n* 统一角色朗读页顶栏宽度与重新分配图标\n* 优化订阅网页全宽玻璃顶栏与菜单定位\n* 去除日志弹窗多余底板并拓宽卡片\n* 新增定时任务框架与 WorkBuddy 多账号自动领取积分\n* 统一 AI 助理入口问候与书架推荐\n* 恢复传统底栏玻璃材质与图标可读性\n* 新增传统书架顶栏并统一分组菜单交互\n* 修复阅读浮动菜单玻璃与外壳圆角不一致\n* 统一全局下拉刷新和书架更新动效\n* 统一书源登录弹窗玻璃外框与操作区\n* 统一换源分组可见性与刷新图标样式\n* 区分非语言发声、引用与心声并恢复嵌套对白的反向尾引号\n* 恢复多角色朗读 B 版响度保护并丢弃异常 PCM 残帧\n* 按身体形象复核跨章人物阶段并保留原声与历史配音\n* 补齐角色朗读菜单的阶段回归用例并记录隔离设备验收\n* 合入听书分镜语义、人物成长与阶段配音\n* 修复 Android 9 及更早版本新建书架分组时的正则崩溃（#152）\n* 修复 Android 9 及更早版本 AI 净化规则初始化失败\n* 修复 Android 9 及更早版本听书分镜正则初始化失败\n* 压缩多人听书选音请求并阻止失败后重复提交（#151）\n* 换引擎后复用兼容分镜并按需补齐片段试听发音人（#148）\n* 优化听书播放器布局、播放背景与抽屉样式\n* 合入听书选音请求优化和换引擎后分镜试听修复（#151、#148）\n* 修复书籍详情连续浏览其它作品时的逐层返回（#120）\n* 合入书籍详情连续浏览其它作品的逐层返回修复（#120）\n* 换源设置支持默认跟随当前书源分组（#134）\n* 整合听书分页与多人对白，校准字幕高亮并统一抽屉日夜配色\n* 试读退出入架时支持展开多选书架分组（#133）\n* 合入换源默认跟随当前书源分组设置（#134）\n* 合入试读退出入架时的折叠分组多选（#133）\n* 修复阅读页眉与系统状态栏互斥及 EPUB 页眉重绘（#124）\n* 合入阅读页眉与系统状态栏独立显示修复（#124）\n* 为书架网格增加立体封面和滚动动效，优化液态玻璃刷新与惯性衔接\n* 合入书架网格立体封面、滚动动效与液态玻璃性能优化\n* 将宠物 ZIP 导入与 SDK 打包上限提高到 4096 条（#137）\n* 合入宠物 ZIP 4096 条目上限及 SDK 校验（#137）\n* 为书架立体封面绘制半圆书脊，修复滚动时题字和图案变形\n* 修复听书播放器收起分页时页面索引越界崩溃\n\n",
         "assets": [
           {
-            "name": "legado_NG_3.26.12222031_release.apk",
-            "size": 35281651,
-            "browserDownloadUrl": "https://github.com/joestar817/legado_NG/releases/download/3.26.122220/legado_NG_3.26.12222031_release.apk"
+            "name": "legado_NG_3.26.12272256_beta.apk",
+            "size": 35470037,
+            "browserDownloadUrl": "https://github.com/joestar817/legado_NG/releases/download/beta/legado_NG_3.26.12272256_beta.apk"
           }
         ]
       },
@@ -480,67 +480,14 @@
       "forkOf": "Luoyacheng/legado-E"
     },
     {
-      "id": "tauri",
-      "name": "阅读 Tauri",
-      "tag": "tauri",
-      "repo": "LegadoTeam/Legado-Tauri",
-      "term": "legado-branch-tauri",
-      "forksUrl": "https://github.com/LegadoTeam/Legado-Tauri/forks",
-      "skipAutoForks": true,
-      "forks": [
-        {
-          "name": "CCSSNE/Legado-Tauri",
-          "repo": "CCSSNE/Legado-Tauri",
-          "url": "https://github.com/CCSSNE/Legado-Tauri",
-          "stars": 8,
-          "updatedAt": "2026-08-13T16:47:51Z"
-        }
-      ],
-      "backupRelease": {
-        "repo": "CCSSNE/Legado-Tauri",
-        "tag": "v0.9.9-20260528195115-b00000093"
-      },
-      "manualAbandoned": "作者声明删除仓库，停止维护",
-      "stars": 266,
-      "sourceUpdatedAt": "2026-05-28T13:26:20Z",
-      "githubArchived": false,
-      "release": {
-        "name": "Legado Tauri v0.9.9 APK 安装包备份",
-        "tagName": "v0.9.9-20260528195115-b00000093",
-        "prerelease": false,
-        "publishedAt": "2026-08-11T02:12:48Z",
-        "createdAt": "2026-05-28T11:43:26Z",
-        "body": "复刻自官方下载仓库 LegadoTeam/Legado-Tauri-Release 的发布资产。\n\n- 对应备份源码提交：376d65df06ada21ccfecb52322a6241f3ff275e3\n- 原始 Release：v0.9.9-20260528195115-b00000093\n- 构建时间：2026-05-28 19:51:15 CST\n- 发布产物：Windows + Android\n\n这是独立备份仓库的 Release，不是 GitHub fork。\n\nJenkins 自动构建测试版。\n\nTauri 版本：v0.9.9\n构建版本：v0.9.9+20260528195115.00000093\n共享构建 ID：00000093\n构建目标：win-android\n发布产物：windows+android\n",
-        "assets": [
-          {
-            "name": "app-universal-release-0.9.9-20260528195115-b00000093-android.apk",
-            "size": 49038157,
-            "browserDownloadUrl": "https://github.com/CCSSNE/Legado-Tauri/releases/download/v0.9.9-20260528195115-b00000093/app-universal-release-0.9.9-20260528195115-b00000093-android.apk"
-          },
-          {
-            "name": "legado_tauri-0.9.9-20260528195115-b00000093-windows.exe",
-            "size": 52059648,
-            "browserDownloadUrl": "https://github.com/CCSSNE/Legado-Tauri/releases/download/v0.9.9-20260528195115-b00000093/legado_tauri-0.9.9-20260528195115-b00000093-windows.exe"
-          }
-        ],
-        "sourceRepo": "CCSSNE/Legado-Tauri",
-        "sourceUrl": "https://github.com/CCSSNE/Legado-Tauri/releases/tag/v0.9.9-20260528195115-b00000093"
-      },
-      "errors": [],
-      "fork": false,
-      "forkOf": null,
-      "abandoned": "弃坑",
-      "abandonedReason": "作者声明删除仓库，停止维护"
-    },
-    {
       "id": "lightread",
       "name": "LightRead 轻阅",
       "tag": "lightread",
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 266,
-      "sourceUpdatedAt": "2026-12-27T07:04:45Z",
+      "stars": 268,
+      "sourceUpdatedAt": "2026-12-27T09:53:41Z",
       "githubArchived": false,
       "release": {
         "name": "2.27.0",
@@ -610,6 +557,59 @@
       "errors": [],
       "fork": false,
       "forkOf": null
+    },
+    {
+      "id": "tauri",
+      "name": "阅读 Tauri",
+      "tag": "tauri",
+      "repo": "LegadoTeam/Legado-Tauri",
+      "term": "legado-branch-tauri",
+      "forksUrl": "https://github.com/LegadoTeam/Legado-Tauri/forks",
+      "skipAutoForks": true,
+      "forks": [
+        {
+          "name": "CCSSNE/Legado-Tauri",
+          "repo": "CCSSNE/Legado-Tauri",
+          "url": "https://github.com/CCSSNE/Legado-Tauri",
+          "stars": 8,
+          "updatedAt": "2026-08-13T16:47:51Z"
+        }
+      ],
+      "backupRelease": {
+        "repo": "CCSSNE/Legado-Tauri",
+        "tag": "v0.9.9-20260528195115-b00000093"
+      },
+      "manualAbandoned": "作者声明删除仓库，停止维护",
+      "stars": 266,
+      "sourceUpdatedAt": "2026-05-28T13:26:20Z",
+      "githubArchived": false,
+      "release": {
+        "name": "Legado Tauri v0.9.9 APK 安装包备份",
+        "tagName": "v0.9.9-20260528195115-b00000093",
+        "prerelease": false,
+        "publishedAt": "2026-08-11T02:12:48Z",
+        "createdAt": "2026-05-28T11:43:26Z",
+        "body": "复刻自官方下载仓库 LegadoTeam/Legado-Tauri-Release 的发布资产。\n\n- 对应备份源码提交：376d65df06ada21ccfecb52322a6241f3ff275e3\n- 原始 Release：v0.9.9-20260528195115-b00000093\n- 构建时间：2026-05-28 19:51:15 CST\n- 发布产物：Windows + Android\n\n这是独立备份仓库的 Release，不是 GitHub fork。\n\nJenkins 自动构建测试版。\n\nTauri 版本：v0.9.9\n构建版本：v0.9.9+20260528195115.00000093\n共享构建 ID：00000093\n构建目标：win-android\n发布产物：windows+android\n",
+        "assets": [
+          {
+            "name": "app-universal-release-0.9.9-20260528195115-b00000093-android.apk",
+            "size": 49038157,
+            "browserDownloadUrl": "https://github.com/CCSSNE/Legado-Tauri/releases/download/v0.9.9-20260528195115-b00000093/app-universal-release-0.9.9-20260528195115-b00000093-android.apk"
+          },
+          {
+            "name": "legado_tauri-0.9.9-20260528195115-b00000093-windows.exe",
+            "size": 52059648,
+            "browserDownloadUrl": "https://github.com/CCSSNE/Legado-Tauri/releases/download/v0.9.9-20260528195115-b00000093/legado_tauri-0.9.9-20260528195115-b00000093-windows.exe"
+          }
+        ],
+        "sourceRepo": "CCSSNE/Legado-Tauri",
+        "sourceUrl": "https://github.com/CCSSNE/Legado-Tauri/releases/tag/v0.9.9-20260528195115-b00000093"
+      },
+      "errors": [],
+      "fork": false,
+      "forkOf": null,
+      "abandoned": "弃坑",
+      "abandonedReason": "作者声明删除仓库，停止维护"
     },
     {
       "id": "t",
