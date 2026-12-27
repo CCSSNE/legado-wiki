@@ -125,6 +125,34 @@ test('a moving upstream is retried next time, without creating a generation', as
   assert.equal(f.mutations.length, 0);
 });
 
+test('a transient stale ref read after sync is retried before failing', async () => {
+  const f = fixture();
+  let intercepted = false;
+  const api = async (path, init = {}) => {
+    if (!init.method && f.mutations.length && path === '/repos/legado-backup/legado-example/git/ref/heads/main' && !intercepted) {
+      intercepted = true;
+      return { status: 200, body: { object: { sha: 'stale' } } };
+    }
+    return f.api(path, init);
+  };
+  const result = await syncBackup({ branch, state: f.state, org: 'legado-backup', api, now: () => '2026-10-05T01:00:00Z' });
+  assert.equal(result.status, 'synced');
+  assert.ok(intercepted);
+});
+
+test('a persistent SHA mismatch after sync still fails', async () => {
+  const f = fixture();
+  const api = async (path, init = {}) => {
+    if (!init.method && f.mutations.length && path === '/repos/legado-backup/legado-example/git/ref/heads/main') {
+      return { status: 200, body: { object: { sha: 'stale' } } };
+    }
+    return f.api(path, init);
+  };
+  await assert.rejects(
+    syncBackup({ branch, state: f.state, org: 'legado-backup', api, now: () => '2026-10-05T01:00:00Z' }),
+    /SHA 验证失败/);
+});
+
 test('410 is still probed on every run and automatically recovers', async () => {
   let gone = true;
   const f = fixture({ hook: path => path === '/repositories/42' && gone ? { status: 410 } : null });

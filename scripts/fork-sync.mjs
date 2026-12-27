@@ -101,7 +101,14 @@ export async function syncBackup({ branch, state, org, api, now = () => new Date
       entry.generation = generation;
       rotated = true;
     }
-    if ((await get(refPath(entry.activeBranch))).object.sha !== sourceSha) throw new Error('同步后的分支 SHA 验证失败');
+    // 引用读取可能短暂落后于刚完成的写入；重试几次再判定失败，
+    // 避免最终一致性导致的偶发 SHA 验证失败触发告警邮件。
+    let synced = false;
+    for (let attempt = 0; attempt < 3 && !synced; attempt++) {
+      synced = (await get(refPath(entry.activeBranch))).object.sha === sourceSha;
+      if (!synced && attempt < 2) await new Promise(resolve => setTimeout(resolve, 500 * (attempt + 1)));
+    }
+    if (!synced) throw new Error('同步后的分支 SHA 验证失败');
   }
   entry.upstreamRepo = upstream.full_name;
   entry.upstreamBranch = upstream.default_branch;

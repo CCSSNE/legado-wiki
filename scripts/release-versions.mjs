@@ -93,9 +93,11 @@ try {
           verifySource: async fingerprint => {
             const current = await api(`/repos/${p.repo}/releases/${release.id}`);
             const tag = await api(`/repos/${p.repo}/git/ref/tags/${encodeURIComponent(release.tag_name)}`);
-            if (current.status !== 200 || tag.status !== 200) throw new Error('上传期间上游发布或标签不可访问，下轮重新探测');
+            // 这些竞争由设计自愈：草稿保留，下一轮按新版本重探。标记 RETRY，
+            // 不计入错误，避免发布频繁的上游每轮触发 workflow 失败告警邮件。
+            if (current.status !== 200 || tag.status !== 200) throw Object.assign(new Error('上传期间上游发布或标签不可访问，下轮重新探测'), { code: 'RETRY' });
             current.body.assets = await listAll(api, `/repos/${p.repo}/releases/${release.id}/assets`);
-            if (releaseFingerprint(current.body, tag.body.object.sha) !== fingerprint) throw new Error('上传期间上游发布已改变，保留草稿，下轮备份新版本');
+            if (releaseFingerprint(current.body, tag.body.object.sha) !== fingerprint) throw Object.assign(new Error('上传期间上游发布已改变，保留草稿，下轮备份新版本'), { code: 'RETRY' });
           } });
         completed++;
         if (completed === maxSnapshots) nextStart = (index + 1) % entries.length;
@@ -111,10 +113,11 @@ try {
         ? `已保留 ${p.completedCount} 个快照，当前发布待备份 ${p.pending} 个`
         : '上游暂无公开 Release，继续探测');
     } catch (e) {
-      if (attempting && e.code !== 'BUDGET') p.failedFingerprint = attempting;
+      const retryable = e.code === 'BUDGET' || e.code === 'RETRY';
+      if (attempting && !retryable) p.failedFingerprint = attempting;
       p.completedCount = Object.values(p.snapshots).filter(s => s.complete).length;
-      record(p, e.code === 'BUDGET' ? 'pending' : 'error', e.message);
-      if (e.code !== 'BUDGET') errors.push(`${p.repo}: ${e.message}`);
+      record(p, retryable ? 'pending' : 'error', e.message);
+      if (!retryable) errors.push(`${p.repo}: ${e.message}`);
     }
     // Move past sources that received a turn, even when their upstream is unavailable.
     state.nextIndex = (index + 1) % entries.length;
