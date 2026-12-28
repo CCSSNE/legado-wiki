@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:48:45.923Z",
+  "generatedAt": "2026-12-28T01:15:54.720Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47467,
+      "stars": 47466,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -148,8 +148,8 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3364,
-      "sourceUpdatedAt": "2026-12-24T18:32:53Z",
+      "stars": 3365,
+      "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
         "name": "legado_app_3.26.122502",
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2384,
+      "stars": 2386,
       "sourceUpdatedAt": "2026-12-27T17:38:35Z",
       "githubArchived": false,
       "release": {
@@ -457,21 +457,21 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 304,
-      "sourceUpdatedAt": "2026-12-27T15:30:25Z",
+      "stars": 305,
+      "sourceUpdatedAt": "2026-12-27T23:56:00Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_ng_3.26.122722",
-        "tagName": "beta",
+        "name": "legado_ng_3.26.12280719_beta",
+        "tagName": "beta-3.26.12280719",
         "prerelease": true,
-        "publishedAt": "2026-12-27T15:30:26Z",
-        "createdAt": "2026-12-27T14:29:10Z",
-        "body": "### 更新内容\n* 统一阅读抽屉标题栏及文字操作按钮\n* 移除不可达的旧阅读预设管理页面\n* 修复公共编辑弹窗与动态贴底抽屉滚动时的布局跳动\n* 补齐书架分组菜单的柔雾玻璃材质\n* 统一 AI 听书分镜协议并修复嵌套引号归因\n* 修复 EPUB 章首插图后的重复章名\n* 优化听书切章首播缓冲，避免标题后再次等待\n* 将整章分镜与分页播放位置解耦\n* 修复长段落听书字幕截断并跟随播放进度\n* 修复超大漫画图片及全屏预览的位图内存问题（#147）\n* 修复听书音频缓存保留并支持自定义容量\n* 统一分阶段配音年龄事实与原声锁定\n* 统一角色朗读页顶栏宽度与重新分配图标\n* 优化订阅网页全宽玻璃顶栏与菜单定位\n* 去除日志弹窗多余底板并拓宽卡片\n* 新增定时任务框架与 WorkBuddy 多账号自动领取积分\n* 统一 AI 助理入口问候与书架推荐\n* 恢复传统底栏玻璃材质与图标可读性\n* 新增传统书架顶栏并统一分组菜单交互\n* 修复阅读浮动菜单玻璃与外壳圆角不一致\n* 统一全局下拉刷新和书架更新动效\n* 统一书源登录弹窗玻璃外框与操作区\n* 统一换源分组可见性与刷新图标样式\n* 区分非语言发声、引用与心声并恢复嵌套对白的反向尾引号\n* 恢复多角色朗读 B 版响度保护并丢弃异常 PCM 残帧\n* 按身体形象复核跨章人物阶段并保留原声与历史配音\n* 补齐角色朗读菜单的阶段回归用例并记录隔离设备验收\n* 合入听书分镜语义、人物成长与阶段配音\n* 修复 Android 9 及更早版本新建书架分组时的正则崩溃（#152）\n* 修复 Android 9 及更早版本 AI 净化规则初始化失败\n* 修复 Android 9 及更早版本听书分镜正则初始化失败\n* 压缩多人听书选音请求并阻止失败后重复提交（#151）\n* 换引擎后复用兼容分镜并按需补齐片段试听发音人（#148）\n* 优化听书播放器布局、播放背景与抽屉样式\n* 合入听书选音请求优化和换引擎后分镜试听修复（#151、#148）\n* 修复书籍详情连续浏览其它作品时的逐层返回（#120）\n* 合入书籍详情连续浏览其它作品的逐层返回修复（#120）\n* 换源设置支持默认跟随当前书源分组（#134）\n* 整合听书分页与多人对白，校准字幕高亮并统一抽屉日夜配色\n* 试读退出入架时支持展开多选书架分组（#133）\n* 合入换源默认跟随当前书源分组设置（#134）\n* 合入试读退出入架时的折叠分组多选（#133）\n* 修复阅读页眉与系统状态栏互斥及 EPUB 页眉重绘（#124）\n* 合入阅读页眉与系统状态栏独立显示修复（#124）\n* 为书架网格增加立体封面和滚动动效，优化液态玻璃刷新与惯性衔接\n* 合入书架网格立体封面、滚动动效与液态玻璃性能优化\n* 将宠物 ZIP 导入与 SDK 打包上限提高到 4096 条（#137）\n* 合入宠物 ZIP 4096 条目上限及 SDK 校验（#137）\n* 为书架立体封面绘制半圆书脊，修复滚动时题字和图案变形\n* 修复听书播放器收起分页时页面索引越界崩溃\n\n",
+        "publishedAt": "2026-12-27T23:56:24Z",
+        "createdAt": "2026-12-27T20:11:46Z",
+        "body": "### Bug 修复\n- #154 修复自定义字体目录漏扫，支持二级/三级子目录和按名称搜索。\n- #156 修复阅读页切换时背景位图提前回收导致的崩溃。\n- #157 降低多图章节正文处理和 AI 净化时的内存峰值。\n\n基于 `c3d1d879d`，Beta 测试版。旧 Beta 与正式版保持不变；请手动下载本页 APK 测试。",
         "assets": [
           {
-            "name": "legado_NG_3.26.12272256_beta.apk",
-            "size": 35470037,
-            "browserDownloadUrl": "https://github.com/joestar817/legado_NG/releases/download/beta/legado_NG_3.26.12272256_beta.apk"
+            "name": "legado_NG_3.26.12280719_beta.apk",
+            "size": 35482636,
+            "browserDownloadUrl": "https://github.com/joestar817/legado_NG/releases/download/beta-3.26.12280719/legado_NG_3.26.12280719_beta.apk"
           }
         ]
       },
