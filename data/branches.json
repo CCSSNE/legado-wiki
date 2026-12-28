@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:15:54.720Z",
+  "generatedAt": "2026-12-28T08:20:17.160Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 256,
+      "stars": 257,
       "sourceUpdatedAt": "2026-12-18T04:38:07Z",
       "githubArchived": false,
       "release": {
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 99,
+          "stars": 101,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47466,
+      "stars": 47467,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7958,
-      "sourceUpdatedAt": "2026-12-26T17:47:56Z",
+      "stars": 7969,
+      "sourceUpdatedAt": "2026-12-28T07:36:16Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.34",
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2386,
-      "sourceUpdatedAt": "2026-12-27T17:38:35Z",
+      "stars": 2395,
+      "sourceUpdatedAt": "2026-12-28T06:11:21Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122721",
-        "tagName": "3.26122721",
-        "prerelease": false,
-        "publishedAt": "2026-12-27T13:52:12Z",
-        "createdAt": "2026-12-27T12:34:14Z",
-        "body": "**2026/12/27**\n- 修复书源相似度过滤可能忽略分页提示后的短句、将有正文的分节误判为缺节的问题\n- 新增书源相似度过滤：支持在书源管理、阅读页或书籍详情页以已知正版章节为基准批量校验文本书源（支持导入 TXT、粘贴输入、增量缓存与同站/跨站重复提示），结果页展示匹配书名、作者、章节、字数比例与正文对比，超时/需登录/找不到章/单节整章不可比归入待复核，支持人工选择后批量仅禁用\n- 构建：升级 Android Gradle 插件至 9.5.3、Gradle 至 9.6.1，改用内置 Kotlin 支持。开发环境需 Android Studio 2026.2.2 或更高版本\n- 修复阅读窗口高度变化后打开另一本书时，首次点击可能无法唤出阅读菜单的问题\n- 修复 Android 6 上书源脚本初始化可能失败、导致搜书出错的问题，补充 Cronet 开启时搜书、目录、正文与更新检查的运行验证\n- 修复切书后旧章节可能写入新书缓存、退出阅读后仍启动预下载的问题。朗读切章时退出阅读页，由朗读服务接续待加载的章节\n- 修复阅读与手动缓存共用章节下载时，重复排版可能中断阅读跳转的问题\n- 修复同址保存书源时清除换源评分的问题。书源与订阅源共用地址时，移走或删除其中一个会保留另一个的登录信息和变量\n- 修复刷新正文和图片时，下载不完整的 HEIF 图片可能覆盖原有缓存的问题\n- 仓库维护：自动代码审查有新结论时追加评论，保留原评论，连续相同的结论不重复发布\n- 修复订阅搜索页重建时可能跳到列表末尾并自动请求下一页的问题，保留短列表自动补页\n- 沉浸听书：朗读停止（播完或拖到 100% 收尾）后，上一章/下一章切换无反应、无法重新起播的问题\n- 阅读器选中文字新增「应用辞典」，支持 ColorDict / GoldenDict 协议调用外部辞典应用（如词悦、GoldenDict、DictTango、MDict、欧路词典等），按选区位置上报弹窗几何以避开选中词；原「字典」更名为「网络辞典」\n- 在「其它设置」中可开启「直接打开默认应用」并指定「默认外部辞典」，开启后点「应用辞典」直接启动指定辞典\n\n",
+        "name": "legado_app_3.26122814",
+        "tagName": "beta",
+        "prerelease": true,
+        "publishedAt": "2026-08-11T18:18:40Z",
+        "createdAt": "2026-12-28T06:01:42Z",
+        "body": "<!-- legado-version-code:38661 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/28**\n- 阅读样式中的翻页选项按文字宽度排列，窄屏下可横向滑动查看完整名称\n- 新增「墨水屏」翻页动画：整页瞬间切换、无扫描线；自动翻页时在页脚上方显示秒级倒计时进度条，计满瞬翻归零\n- 修复快速翻页跨章时自动翻页被误停的问题：章节交界处等待加载完成并重试，只有真正到书末才停止\n- 瞬翻类翻页模式（墨水屏/无动画/ireader 原生）的按键翻页防抖缩短至 150ms，音量键等物理键连按翻页更跟手\n- 修复开启 Cronet 时订阅视频连续快进后可能卡住、部分 HLS 视频跳转后找不到分片或缺少请求头的问题\n- 修复开启 Cronet 时，请求跳转后在等待响应头期间取消或超时，仍可能占用连接的问题\n- 系统朗读断句新增“按自然段”，跨页时保留引号和括号内的完整对话，方便多声音引擎匹配。超长段落仍按引擎输入上限拆分，默认设置不变\n- 阅读页选词内置菜单沿用「字典」两字命名；「其它设置」外接辞典保持「直接打开默认辞典」「默认应用辞典」两个独立选项，分别配置直连开关与默认应用\n- 修正分享导入的界面测试在阅读页就绪状态短暂变化时提前失败的问题，应用的导入行为不变\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122721_release.apk",
-            "size": 21406156,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_release.apk"
+            "name": "legado_app_3.26122814_releaseA_vc38661.apk",
+            "size": 21408484,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122814_releaseA_vc38661.apk"
           },
           {
-            "name": "legado_app_3.26122721_releaseA.apk",
-            "size": 21406380,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_releaseA.apk"
+            "name": "legado_app_3.26122814_release_vc38661.apk",
+            "size": 21408265,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122814_release_vc38661.apk"
           },
           {
-            "name": "legado_app_3.26122721_universal_release.apk",
-            "size": 27356984,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_universal_release.apk"
+            "name": "legado_app_3.26122814_universal_releaseA_vc38661.apk",
+            "size": 27359305,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122814_universal_releaseA_vc38661.apk"
           },
           {
-            "name": "legado_app_3.26122721_universal_releaseA.apk",
-            "size": 27357195,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26122721/legado_app_3.26122721_universal_releaseA.apk"
+            "name": "legado_app_3.26122814_universal_release_vc38661.apk",
+            "size": 27359076,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122814_universal_release_vc38661.apk"
           }
         ]
       },
@@ -457,7 +457,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 305,
+      "stars": 306,
       "sourceUpdatedAt": "2026-12-27T23:56:00Z",
       "githubArchived": false,
       "release": {
@@ -486,71 +486,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 269,
-      "sourceUpdatedAt": "2026-12-27T09:53:41Z",
+      "stars": 272,
+      "sourceUpdatedAt": "2026-12-28T05:48:43Z",
       "githubArchived": false,
       "release": {
-        "name": "2.27.0",
-        "tagName": "v2.27.0",
+        "name": "3.0.1",
+        "tagName": "v3.0.1",
         "prerelease": false,
-        "publishedAt": "2026-12-27T07:42:40Z",
-        "createdAt": "2026-12-27T07:04:44Z",
-        "body": "听书\n- API 语音新增 OpenAI：使用最新的实时语音模型，能读中文、英文等多种语言，填自己的 API Key 即可。OpenAI 的旧语音模型将在 2027 年 1 月 6 日停用；以前在「自定义」里填 OpenAI 的，升级后自动换过来，Key 和音色保留\n- 改变 OpenAI 语音的语速时，已经合成过的段落不会再次收费\n\nAI\n- 新增语音对话：在阅读页的 AI 助手里点声波按钮，直接和 AI 聊正在读的这一页，随时可以打断，说过的话会留在文字对话里。需要自己的 OpenAI API Key 和麦克风权限，每分钟约 0.05 美元\n- 「AI 服务」可以直接选 OpenAI，支持 GPT-6 系列\n\n桌面版界面\n- 重新设计了 Windows 顶栏、侧栏和设置页，布局更紧凑，名称更短也更统一\n- 侧栏和设置分类的宽度可以拖动调整，双击恢复\n\n语言\n- 新增繁体中文界面\n- 英文界面补上了漏译的文字，修正了被截断的名称\n\n验证与已知限制\n- Android 真机已检查：OpenAI 听书、语音对话、麦克风权限、繁体中文，以及从 2.26.3 升级后藏书和设置保留\n- Windows 10 真机已检查：新界面、OpenAI 听书和语音对话，以及从 2.26.3 升级后藏书和设置保留\n- 语音对话用录好的问题测试过，还没有做长时间的真人对话\n- macOS、Linux 和 iOS 没有做真机检查，遇到问题请在应用内反馈\n- 语音对话在 Linux 桌面版和 Mac App Store 版中不提供\n- 使用手册目前只有中文\n\n---\n\n**English**\n\nListening\n- OpenAI is now one of the API voices. It uses OpenAI's latest realtime models, reads many languages and works with your own API key. OpenAI switches off its older speech models on January 6, 2027; if you had entered OpenAI under \"Custom\", you are moved over automatically with the same key and voice.\n- Changing the speed of an OpenAI voice does not charge you again for passages already generated.\n\nAI\n- New voice chat: tap the sound wave button in the reader's AI assistant to talk about the page you are reading. You can interrupt at any time, and what was said stays in the written chat. It needs your own OpenAI API key and microphone access, and costs about $0.05 per minute.\n- OpenAI can be chosen directly as the AI service, including the GPT-6 models.\n\nDesktop interface\n- Redesigned Windows title bar, sidebar and settings, with a more compact layout and shorter, more consistent names.\n- Drag the edge of the sidebar or the settings categories to change their width; double-click to reset.\n\nLanguages\n- Traditional Chinese interface.\n- The English interface has its missing translations, and names that were cut off now fit.\n\nVerification and known limits\n- Checked on a real Android device: listening with OpenAI, voice chat, microphone permission, Traditional Chinese, and that the library and settings are kept when upgrading from 2.26.3.\n- Checked on a real Windows 10 PC: the new interface, listening with OpenAI, voice chat, and that the library and settings are kept when upgrading from 2.26.3.\n- Voice chat was tested with recorded questions, not yet with a long live conversation.\n- macOS, Linux and iOS were not checked on devices; please report problems in the app.\n- Voice chat is not available in the Linux desktop version or the Mac App Store version.\n- The user manual is in Chinese only for now.\n",
+        "publishedAt": "2026-12-28T06:18:34Z",
+        "createdAt": "2026-12-28T05:48:42Z",
+        "body": "修复\n- Android：在 AI 回答里选中一段文字后点「复制所选」，有时提示复制失败，现在可以正常复制\n- Mac：窗口顶栏不再透出桌面背景，颜色跟随浅色和深色\n- Mac：退出摸鱼模式后，窗口恢复原来的大小，不再变高\n\n验证与已知限制\n- Android 真机已检查：复制 AI 回答的一部分，从 3.0.0 升级后藏书和设置保留\n- Windows 真机已检查：从 3.0.0 升级后藏书和设置保留，退出摸鱼模式后窗口大小不变\n- Mac 已检查：顶栏在浅色、深色和摸鱼模式下的显示，退出摸鱼模式后的窗口大小\n- Linux 没有做真机检查，遇到问题请在应用内反馈\n- iPhone 和 iPad 版这次没有更新，仍是 3.0.0\n\n---\n\n**English**\n\nFixes\n- Android: copying a selected part of an AI answer could fail. It now works.\n- Mac: the title bar no longer shows the desktop behind it, and follows light and dark.\n- Mac: the window returns to its old size after stealth mode instead of becoming taller.\n\nVerification and known limits\n- Checked on a real Android device: copying part of an AI answer, and that the library and settings are kept when upgrading from 3.0.0.\n- Checked on a real Windows PC: the library and settings are kept when upgrading from 3.0.0, and the window size is unchanged after stealth mode.\n- Checked on a Mac: the title bar in light, dark and stealth mode, and the window size after stealth mode.\n- Linux was not checked on a device; please report problems in the app.\n- The iPhone and iPad version was not updated this time and stays at 3.0.0.\n",
         "assets": [
           {
-            "name": "LightRead-2.27.0-1.x86_64.rpm",
-            "size": 23619080,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead-2.27.0-1.x86_64.rpm"
+            "name": "LightRead-3.0.1-1.x86_64.rpm",
+            "size": 23720497,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead-3.0.1-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-2.27.0-aarch64.rpm",
-            "size": 23892222,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead-2.27.0-aarch64.rpm"
+            "name": "LightRead-3.0.1-aarch64.rpm",
+            "size": 23991766,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead-3.0.1-aarch64.rpm"
           },
           {
-            "name": "LightRead_2.27.0_aarch64.appimage",
-            "size": 99035656,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_aarch64.appimage"
+            "name": "LightRead_3.0.1_aarch64.appimage",
+            "size": 99142152,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_aarch64.appimage"
           },
           {
-            "name": "LightRead_2.27.0_aarch64.dmg",
-            "size": 40020028,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_aarch64.dmg"
+            "name": "LightRead_3.0.1_aarch64.dmg",
+            "size": 40216464,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_aarch64.dmg"
           },
           {
-            "name": "LightRead_2.27.0_amd64.AppImage",
-            "size": 100665848,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_amd64.AppImage"
+            "name": "LightRead_3.0.1_amd64.AppImage",
+            "size": 100755960,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_amd64.AppImage"
           },
           {
-            "name": "LightRead_2.27.0_amd64.deb",
-            "size": 23619146,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_amd64.deb"
+            "name": "LightRead_3.0.1_amd64.deb",
+            "size": 23719196,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_amd64.deb"
           },
           {
-            "name": "LightRead_2.27.0_arm64-installer.exe",
-            "size": 30052972,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_arm64-installer.exe"
+            "name": "LightRead_3.0.1_arm64-installer.exe",
+            "size": 30146353,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_arm64-installer.exe"
           },
           {
-            "name": "LightRead_2.27.0_arm64.deb",
-            "size": 23889038,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_arm64.deb"
+            "name": "LightRead_3.0.1_arm64.deb",
+            "size": 23989492,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_arm64.deb"
           },
           {
-            "name": "LightRead_2.27.0_x64-setup.exe",
-            "size": 33415056,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_x64-setup.exe"
+            "name": "LightRead_3.0.1_x64-setup.exe",
+            "size": 33509909,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_x64-setup.exe"
           },
           {
-            "name": "LightRead_2.27.0_x64.dmg",
-            "size": 38933297,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/LightRead_2.27.0_x64.dmg"
+            "name": "LightRead_3.0.1_x64.dmg",
+            "size": 39117379,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/LightRead_3.0.1_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
-            "size": 961,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v2.27.0/SHA256SUMS"
+            "size": 951,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.0.1/SHA256SUMS"
           }
         ]
       },
@@ -1144,7 +1144,7 @@
       "repo": "h166278/legado_FU",
       "term": "legado-branch-fu",
       "note": "原名阅读 FU，集成各版本优点，基于阅读 NG（同源非 fork）。",
-      "stars": 15,
+      "stars": 16,
       "sourceUpdatedAt": "2026-10-27T09:54:26Z",
       "githubArchived": false,
       "release": {
