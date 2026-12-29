@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:06:34.586Z",
+  "generatedAt": "2026-12-29T03:01:17.512Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 259,
+      "stars": 260,
       "sourceUpdatedAt": "2026-12-18T04:38:07Z",
       "githubArchived": false,
       "release": {
@@ -44,7 +44,7 @@
           "name": "CCSSNE/legado",
           "repo": "CCSSNE/legado",
           "url": "https://github.com/CCSSNE/legado",
-          "stars": 101,
+          "stars": 102,
           "updatedAt": "2026-08-11T01:49:32Z"
         }
       ],
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47472,
+      "stars": 47470,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3369,
+      "stars": 3367,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2400,
-      "sourceUpdatedAt": "2026-12-28T18:56:36Z",
+      "stars": 2399,
+      "sourceUpdatedAt": "2026-12-29T02:35:24Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122902",
+        "name": "legado_app_3.26122910",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-28T18:47:45Z",
-        "body": "<!-- legado-version-code:38667 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/29**\n- 修复打开订阅文章后立即返回，列表有时仍显示未读的问题\n- 测试版发布时保留上一版下载，待普通版、共存版及各自的通用包全部上传并校验通过后再清理旧包\n\n",
+        "createdAt": "2026-12-29T02:22:19Z",
+        "body": "<!-- legado-version-code:38669 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/29**\n- 优化开启 Cronet 后订阅视频连续快进的等待时间，提前释放播放器未使用的旧 MP4 连接\n- 新增默认关闭的「听书时拖动播放定位条」及「滑动听书时开启左右翻页」开关，支持多指接力、双页定位与跨章预览\n- 主题设置新增默认关闭的「平板/折叠屏优化」分栏模式（阅读正文保持全屏），并支持分别自定义白天与夜间的跟随朗读高亮颜色\n- 修复打开订阅文章后立即返回，列表有时仍显示未读的问题\n- 测试版发布时保留上一版下载，待普通版、共存版及各自的通用包全部上传并校验通过后再清理旧包\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122902_releaseA_vc38667.apk",
-            "size": 21478150,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122902_releaseA_vc38667.apk"
+            "name": "legado_app_3.26122910_releaseA_vc38669.apk",
+            "size": 21514699,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122910_releaseA_vc38669.apk"
           },
           {
-            "name": "legado_app_3.26122902_release_vc38667.apk",
-            "size": 21477943,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122902_release_vc38667.apk"
+            "name": "legado_app_3.26122910_release_vc38669.apk",
+            "size": 21514495,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122910_release_vc38669.apk"
           },
           {
-            "name": "legado_app_3.26122902_universal_releaseA_vc38667.apk",
-            "size": 27428974,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122902_universal_releaseA_vc38667.apk"
+            "name": "legado_app_3.26122910_universal_releaseA_vc38669.apk",
+            "size": 27465507,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122910_universal_releaseA_vc38669.apk"
           },
           {
-            "name": "legado_app_3.26122902_universal_release_vc38667.apk",
-            "size": 27428772,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122902_universal_release_vc38667.apk"
+            "name": "legado_app_3.26122910_universal_release_vc38669.apk",
+            "size": 27465300,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122910_universal_release_vc38669.apk"
           }
         ]
       },
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 741,
+      "stars": 742,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 418,
+      "stars": 419,
       "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
@@ -486,71 +486,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 275,
-      "sourceUpdatedAt": "2026-12-28T17:39:35Z",
+      "stars": 276,
+      "sourceUpdatedAt": "2026-12-29T01:26:58Z",
       "githubArchived": false,
       "release": {
-        "name": "3.2.0",
-        "tagName": "v3.2.0",
+        "name": "3.2.1",
+        "tagName": "v3.2.1",
         "prerelease": false,
-        "publishedAt": "2026-12-28T18:39:19Z",
-        "createdAt": "2026-12-28T17:26:17Z",
-        "body": "### 扫描版 PDF 可以选页识别\n\n- 选择「按页数」，点 10 页、20 页或输入想读的页数。也可以选择「指定页码」，输入单页、范围或组合，例如 `1, 5, 10-25`。默认仍识别整本。\n- 选中的页面识别完就能读。点阅读底栏的「继续识别」追加页面，也可以补齐余下全部。重复页只识别一次，书页留在本机。\n- 设置中的「界面语言」只显示当前语言，窄屏下更容易看清。\n\n已在 Windows 和 Android 真机以及网页端验证选页、追加、缓存重开和切回原版。macOS、Linux 和 iOS 未做本次真机验证。OCR 结果可能有误，可随时对照原版。\n\n---\n\n### Choose which pages to recognize in scanned PDFs\n\n- Pick 10 or 20 pages, enter any valid count, or specify individual pages and ranges such as `1, 5, 10-25`. The default remains the whole book.\n- Start reading as soon as those pages are ready. Use **Continue OCR** in the bottom toolbar to add more pages or finish the book. Overlapping pages are recognized once. Pages stay on your device.\n- The language setting now uses a single label in the selected language, making it easier to read on small screens.\n\nPage selection, adding pages, reopening cached results and returning to the original were checked on Windows and Android devices and on the web. This release was not tested on physical macOS, Linux or iOS devices. Recognition can make mistakes. Check the original PDF when needed.\n",
+        "publishedAt": "2026-12-29T02:08:56Z",
+        "createdAt": "2026-12-29T01:11:17Z",
+        "body": "### 正文段首默认顶格\n\n打开电子书，进入「排版 → 文字」，用「段首缩进两字」开关调整正文。以前选「书籍原样」时，TXT 和部分 EPUB 仍会缩进。现在关闭开关就能顶格阅读。\n\n- 新安装默认关闭。此前主动选过「缩进两字」的读者会保留原来的选择。\n- 开启后给没有缩进的正文段落补两字，已有缩进不会叠加。标题、诗词和列表保留原排版。\n- 只想调整一本书，可以先打开「仅为本书设置排版」。\n\n已在 Windows 和 Android 真机上检查开关与重开后的效果，并在网页端检查 TXT、EPUB 和旧设置迁移。本次未在 macOS、Linux 或 iOS 真机上验证。\n\n---\n\n### Body paragraphs now start flush by default\n\nIn an e-book, open **Layout → Text** and use **Indent first line by two characters**. Turning it off removes the first-line indent that could remain in TXT and EPUB books under the previous “As in book” setting.\n\n- The switch starts off for new readers. If you explicitly chose two-character indentation, it stays on.\n- Turning it on adds an indent only where one is missing. Headings, verse and lists keep their layout.\n- You can apply the setting to just the current book.\n\nVerified the switch and reopening on Windows and Android devices, and tested TXT, EPUB and preference migration on the web. This change has not been tested on physical macOS, Linux or iOS devices.\n",
         "assets": [
           {
-            "name": "LightRead-3.2.0-1.x86_64.rpm",
-            "size": 23783856,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead-3.2.0-1.x86_64.rpm"
+            "name": "LightRead-3.2.1-1.x86_64.rpm",
+            "size": 23785057,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead-3.2.1-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.2.0-aarch64.rpm",
-            "size": 24042060,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead-3.2.0-aarch64.rpm"
+            "name": "LightRead-3.2.1-aarch64.rpm",
+            "size": 24043056,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead-3.2.1-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.2.0_aarch64.appimage",
-            "size": 99183112,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_aarch64.appimage"
+            "name": "LightRead_3.2.1_aarch64.appimage",
+            "size": 99179016,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.2.0_aarch64.dmg",
-            "size": 40237996,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_aarch64.dmg"
+            "name": "LightRead_3.2.1_aarch64.dmg",
+            "size": 40236815,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.2.0_amd64.AppImage",
+            "name": "LightRead_3.2.1_amd64.AppImage",
             "size": 100813304,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_amd64.AppImage"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.2.0_amd64.deb",
-            "size": 23784408,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_amd64.deb"
+            "name": "LightRead_3.2.1_amd64.deb",
+            "size": 23785064,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_amd64.deb"
           },
           {
-            "name": "LightRead_3.2.0_arm64-installer.exe",
-            "size": 30193454,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_arm64-installer.exe"
+            "name": "LightRead_3.2.1_arm64-installer.exe",
+            "size": 30187019,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.2.0_arm64.deb",
-            "size": 24042150,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_arm64.deb"
+            "name": "LightRead_3.2.1_arm64.deb",
+            "size": 24042292,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_arm64.deb"
           },
           {
-            "name": "LightRead_3.2.0_x64-setup.exe",
-            "size": 33572734,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_x64-setup.exe"
+            "name": "LightRead_3.2.1_x64-setup.exe",
+            "size": 33561153,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.2.0_x64.dmg",
-            "size": 39165036,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/LightRead_3.2.0_x64.dmg"
+            "name": "LightRead_3.2.1_x64.dmg",
+            "size": 39165470,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/LightRead_3.2.1_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 951,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.0/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.1/SHA256SUMS"
           }
         ]
       },
