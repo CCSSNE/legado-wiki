@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:11:25.746Z",
+  "generatedAt": "2026-12-29T18:55:03.025Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 263,
+      "stars": 266,
       "sourceUpdatedAt": "2026-12-18T04:38:07Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47476,
+      "stars": 47478,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7989,
-      "sourceUpdatedAt": "2026-12-28T14:07:32Z",
+      "stars": 7994,
+      "sourceUpdatedAt": "2026-12-29T16:20:50Z",
       "githubArchived": false,
       "release": {
         "name": "Release 3.26.34",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3371,
+      "stars": 3374,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2411,
-      "sourceUpdatedAt": "2026-12-29T11:00:32Z",
+      "stars": 2418,
+      "sourceUpdatedAt": "2026-12-29T15:21:23Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122918",
+        "name": "legado_app_3.26122923",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-29T10:00:03Z",
-        "body": "<!-- legado-version-code:38670 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/29**\n- 修复开启 Cronet 时，订阅 HLS 视频连续快进可能卡住，刷新或切换视频后仍无法播放的问题\n- 优化开启 Cronet 后订阅视频连续快进的等待时间，提前释放播放器未使用的旧 MP4 连接\n- 新增默认关闭的「听书时拖动播放定位条」及「滑动听书时开启左右翻页」开关，支持多指接力、双页定位与跨章预览\n- 主题设置新增默认关闭的「平板/折叠屏优化」分栏模式（阅读正文保持全屏），并支持分别自定义白天与夜间的跟随朗读高亮颜色\n- 修复打开订阅文章后立即返回，列表有时仍显示未读的问题\n- 测试版发布时保留上一版下载，待普通版、共存版及各自的通用包全部上传并校验通过后再清理旧包\n\n",
+        "createdAt": "2026-12-29T15:10:32Z",
+        "body": "<!-- legado-version-code:38673 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/29**\n- 修复 Android 6 上阅读页和 Web 服务收不到网络断开、恢复通知的问题\n- 修正朗读菜单界面测试偶尔遗留服务、导致下一项等待超时的问题，应用朗读行为不变\n- 修复切换 Cronet 后，部分使用 gzip 压缩或 GBK 编码的订阅列表和正文显示乱码或空白的问题\n- 修复开启 Cronet 时，订阅 HLS 视频连续快进可能卡住，刷新或切换视频后仍无法播放的问题\n- 优化开启 Cronet 后订阅视频连续快进的等待时间，提前释放播放器未使用的旧 MP4 连接\n- 新增默认关闭的「听书时拖动播放定位条」及「滑动听书时开启左右翻页」开关，支持多指接力、双页定位与跨章预览\n- 主题设置新增默认关闭的「平板/折叠屏优化」分栏模式（阅读正文保持全屏），并支持分别自定义白天与夜间的跟随朗读高亮颜色\n- 修复打开订阅文章后立即返回，列表有时仍显示未读的问题\n- 测试版发布时保留上一版下载，待普通版、共存版及各自的通用包全部上传并校验通过后再清理旧包\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122918_releaseA_vc38670.apk",
-            "size": 21514726,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122918_releaseA_vc38670.apk"
+            "name": "legado_app_3.26122923_releaseA_vc38673.apk",
+            "size": 21514833,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_releaseA_vc38673.apk"
           },
           {
-            "name": "legado_app_3.26122918_release_vc38670.apk",
-            "size": 21514508,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122918_release_vc38670.apk"
+            "name": "legado_app_3.26122923_release_vc38673.apk",
+            "size": 21514611,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_release_vc38673.apk"
           },
           {
-            "name": "legado_app_3.26122918_universal_releaseA_vc38670.apk",
-            "size": 27465533,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122918_universal_releaseA_vc38670.apk"
+            "name": "legado_app_3.26122923_universal_releaseA_vc38673.apk",
+            "size": 27465634,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_universal_releaseA_vc38673.apk"
           },
           {
-            "name": "legado_app_3.26122918_universal_release_vc38670.apk",
-            "size": 27465318,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122918_universal_release_vc38670.apk"
+            "name": "legado_app_3.26122923_universal_release_vc38673.apk",
+            "size": 27465422,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_universal_release_vc38673.apk"
           }
         ]
       },
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2288,
+      "stars": 2289,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 742,
+      "stars": 743,
       "sourceUpdatedAt": "2026-09-24T15:32:04Z",
       "githubArchived": false,
       "release": {
@@ -354,7 +354,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 421,
+      "stars": 422,
       "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
@@ -458,7 +458,7 @@
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
       "stars": 308,
-      "sourceUpdatedAt": "2026-12-28T17:55:41Z",
+      "sourceUpdatedAt": "2026-12-29T13:34:20Z",
       "githubArchived": false,
       "release": {
         "name": "legado_ng_3.26.12280719_beta",
@@ -486,71 +486,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 277,
-      "sourceUpdatedAt": "2026-12-29T08:55:30Z",
+      "stars": 281,
+      "sourceUpdatedAt": "2026-12-29T17:33:31Z",
       "githubArchived": false,
       "release": {
-        "name": "3.2.4",
-        "tagName": "v3.2.4",
+        "name": "v3.2.7",
+        "tagName": "v3.2.7",
         "prerelease": false,
-        "publishedAt": "2026-12-29T09:44:35Z",
-        "createdAt": "2026-12-29T08:55:28Z",
-        "body": "### 把公开文章存进书库\n\n打开书库的「从链接添加」，粘贴公开文章的网址，选择「下载到藏书」。即使网址没有文件扩展名，也能保存标题、段落、小标题和强调文字，之后可以离线阅读。原有的书籍下载链接和 GitHub 文件链接仍可使用。\n\n仅提取可直接读取的正文，不保存网页图片或运行网页脚本。需要登录、验证或动态加载的页面可能无法导入。网页版还受来源网站的跨域限制。\n\n已在 Windows 和 Android 真机验证升级、保留书库与阅读进度、文章导入及离线阅读，并通过网页测试。未在 macOS、Linux 或 iOS 真机验证。\n\n### Save public articles for offline reading\n\nChoose **Add from link** in the library, paste the article URL and select **Download to library**. Links without a file extension now work. LightRead keeps the title, headings, paragraphs and emphasis. Book downloads and GitHub file links still work.\n\nLightRead skips images and scripts. Pages that require sign-in, verification or dynamic loading may be unavailable. The web app also depends on the source site's cross-origin settings.\n\nVerified upgrades, library and progress retention, article import and offline reading on Windows and Android. Web tests passed. Physical macOS, Linux and iOS devices were not tested.\n",
+        "publishedAt": "2026-12-29T18:28:11Z",
+        "createdAt": "2026-12-29T17:33:30Z",
+        "body": "Double-click or right-click a comic page, or press and hold an image on a touch screen, to magnify the spot you chose. Drag to explore, use the zoom controls and tap the percentage to fit the image. Single taps still turn pages in comics and open illustrations in text books.\n\nVerified upgrades, image zoom, page turns and saved reading positions on Windows and Android. The web app passed its smoke tests. TestFlight availability depends on beta review.\n\n",
         "assets": [
           {
-            "name": "LightRead-3.2.4-1.x86_64.rpm",
-            "size": 23829775,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead-3.2.4-1.x86_64.rpm"
+            "name": "LightRead-3.2.7-1.x86_64.rpm",
+            "size": 23832571,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead-3.2.7-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.2.4-aarch64.rpm",
-            "size": 24088504,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead-3.2.4-aarch64.rpm"
+            "name": "LightRead-3.2.7-aarch64.rpm",
+            "size": 24092026,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead-3.2.7-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.2.4_aarch64.appimage",
-            "size": 99207688,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_aarch64.appimage"
+            "name": "LightRead_3.2.7_aarch64.appimage",
+            "size": 99219976,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.2.4_aarch64.dmg",
-            "size": 40288493,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_aarch64.dmg"
+            "name": "LightRead_3.2.7_aarch64.dmg",
+            "size": 40289934,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.2.4_amd64.AppImage",
-            "size": 100850168,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_amd64.AppImage"
+            "name": "LightRead_3.2.7_amd64.AppImage",
+            "size": 100846072,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.2.4_amd64.deb",
-            "size": 23827198,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_amd64.deb"
+            "name": "LightRead_3.2.7_amd64.deb",
+            "size": 23832482,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_amd64.deb"
           },
           {
-            "name": "LightRead_3.2.4_arm64-installer.exe",
-            "size": 30232492,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_arm64-installer.exe"
+            "name": "LightRead_3.2.7_arm64-installer.exe",
+            "size": 30234192,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.2.4_arm64.deb",
-            "size": 24088978,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_arm64.deb"
+            "name": "LightRead_3.2.7_arm64.deb",
+            "size": 24091706,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_arm64.deb"
           },
           {
-            "name": "LightRead_3.2.4_x64-setup.exe",
-            "size": 33615924,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_x64-setup.exe"
+            "name": "LightRead_3.2.7_x64-setup.exe",
+            "size": 33608167,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.2.4_x64.dmg",
-            "size": 39212357,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/LightRead_3.2.4_x64.dmg"
+            "name": "LightRead_3.2.7_x64.dmg",
+            "size": 39215935,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/LightRead_3.2.7_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 951,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.4/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.7/SHA256SUMS"
           }
         ]
       },
@@ -617,7 +617,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 173,
+      "stars": 174,
       "sourceUpdatedAt": "2026-12-11T05:39:08Z",
       "githubArchived": false,
       "release": {
@@ -803,7 +803,7 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 112,
+      "stars": 114,
       "sourceUpdatedAt": "2026-12-27T06:54:14Z",
       "githubArchived": false,
       "release": {
@@ -931,7 +931,7 @@
       "repo": "DaLongZhuaZi/manxia",
       "term": "legado-branch-manxia",
       "note": "阅读原版重构，鸿蒙 Next 版。",
-      "stars": 64,
+      "stars": 65,
       "sourceUpdatedAt": "2026-11-25T14:27:27Z",
       "githubArchived": false,
       "release": {
@@ -1072,35 +1072,35 @@
       "term": "legado-branch-pp",
       "note": "阅读 Sigma 分支。",
       "stars": 22,
-      "sourceUpdatedAt": "2026-12-20T04:51:30Z",
+      "sourceUpdatedAt": "2026-12-29T12:49:23Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_beta_3.26.122012",
+        "name": "legado_app_beta_3.26.122920",
         "tagName": "beta",
         "prerelease": true,
-        "publishedAt": "2026-12-20T04:51:31Z",
-        "createdAt": "2026-12-20T04:51:29Z",
-        "body": "### 更新内容\n* [功能 优化]：定时任务智能缓存新增“按时间自动解锁”开关（unlockByAge）\n\n【问题背景】\n此前开启 smartFilter 后强制绑定了“满 minAgeHours 小时后视为解锁”的时间规则：\n1. 对于不会随时间自动解锁（可能长期锁定几个月，仅靠购买或共享解锁）的书源，无法关闭按时间放行（minAgeHours <= 0 原语义为立即放行，且协议层/弹窗做了 >= 1 与最大 4 位数限制）。\n\n【修改内容】\n1. 解耦智能缓存规划器判定逻辑（AutoTaskCachePlanner.kt）：\n   - plan(...) 与 isChapterCacheable(...) 新增 unlockByAge: Boolean = true 参数（默认 true 保持向后兼容）。\n   - 调整 isChapterCacheable 判定顺序为：先放行免费/已共享（!isVip）或已购（isPay）章节；再判断若 !unlockByAge 则直接返回 false（不解析 tag 时间戳，且不受 minAgeHours <= 0 影响），章节继续留在 pendingUrls 等待后续变为已购或免费/共享后自动补缓存；仅在 unlockByAge = true 时保留原有等待小时数与无时间戳 return true 兜底放行逻辑（兼容老旧无时间书源）。\n\n2. 接入定时任务协议解析（AutoTaskProtocol.kt）：\n   - 在 handleRefreshToc 中解析 cache.unlockByAge（缺省为 true，完全兼容未包含该字段的旧任务脚本），并透传给 AutoTaskCachePlanner.plan(...)。\n\n3. 完善书籍详情页弹窗与资源文档：\n   - dialog_book_auto_task.xml 与 BookInfoActivity.kt 新增“按时间自动解锁”开关（switch_cache_unlock_by_age）及 cacheUnlockByAge 配置读写（新建任务与旧脚本缺省均为 true）。\n   - 实现三级显隐联动：缓存新章节 -> 智能过滤 -> 按时间自动解锁 -> 延迟缓存小时数。\n   - 更新中英文字符串资源（values-zh/strings.xml、values/strings.xml）与定时任务帮助文档（autoTaskHelp.md）。\n\n",
+        "publishedAt": "2026-12-29T12:49:24Z",
+        "createdAt": "2026-12-29T12:49:22Z",
+        "body": "### 更新内容\n* [优化]：引入单书作用域图片寻址去重（CAS）与索引管理\n\n【问题描述】：\n你是否遇到过原版阅读的这个问题？段评明明都是一样气泡，但是每出现一次就会缓存一个图片，久而久之缓存了一大坨重复图片，浪费空间，效率较低。\n\n【解决方法】：\n按最终字节内容（经 AnalyzeUrl JS 与 imageDecode 处理后的字节内容）去重落盘，\n避免大量重复内联 SVG/段评图标等生成冗余小文件，并确保所有 JS/imageDecode 规则正常执行。\n为了防止加载图片和判断是否存在时低效，维护一个 段评内容->svg 的映射表文件，读入内存后可以 O(1) 复杂度查询。\n\n【主要改动】：\n- 新增 ImageBlobIndex：在每本书 images/ 目录下维护 .image_index.tsv（srcHash -> blob_<contentHash>.<suffix>），\n  双层 ConcurrentHashMap 支持懒加载后 O(1) 无锁查表；写入采用单书锁 + 唯一临时文件原子落盘，\n  索引支持追加写入、墓碑删除与阈值原子压缩，兼容 Android minSdk 21\n- 更新 BookHelp：writeImage() 按魔数探测真实后缀并先写 blob 再写索引；getImage() 优先查表并无缝回退旧缓存路径；\n  新增 removeImage()/removeCorruptBlob() 保护共享 blob 引用并同步清理悬空映射；\n  clearCache/updateCacheFolder/clearInvalidCache 同步驱逐内存索引；clearComicCache() 保留活跃 blob 与索引并裁剪过期条目\n- 更新 ImageProvider：cacheImage() 在 saveImage() 完成后重新查询最新 blob 路径，相同内容自动共享 bitmapLruCache\n- 更新 ReadBookViewModel：refreshImage() 改为调用 BookHelp.removeImage()，防止误删其他段评共用的 blob\n- 更新 ExportBookService：TXT 导出改为使用真实文件扩展名；EPUB 导出（含分卷）通过 ConcurrentHashMap.newKeySet()\n  实现整本/整卷级去重并避免缺失文件产生死链\n- 工具类扩展：MD5Utils 新增 ByteArray 重载；UrlUtil 新增 stripImageUrlOptions、getDataUrlImageSuffix、\n  detectImageSuffix 与 isSvgBytes 魔数探测方法\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.12201243_release.apk",
-            "size": 20509104,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12201243_release.apk"
+            "name": "legado_beta_3.26.12292039_release.apk",
+            "size": 20513498,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_3.26.12292039_release.apk"
           },
           {
-            "name": "legado_beta_a_3.26.12201243_releaseA.apk",
-            "size": 20509121,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12201243_releaseA.apk"
+            "name": "legado_beta_a_3.26.12292039_releaseA.apk",
+            "size": 20513478,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_a_3.26.12292039_releaseA.apk"
           },
           {
-            "name": "legado_beta_plus_3.26.12201243_releaseS.apk",
-            "size": 20509111,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12201243_releaseS.apk"
+            "name": "legado_beta_plus_3.26.12292039_releaseS.apk",
+            "size": 20513468,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_plus_3.26.12292039_releaseS.apk"
           },
           {
-            "name": "legado_beta_pp_3.26.12201243_releasePP.apk",
-            "size": 20509119,
-            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12201243_releasePP.apk"
+            "name": "legado_beta_pp_3.26.12292039_releasePP.apk",
+            "size": 20513510,
+            "browserDownloadUrl": "https://github.com/damifan3/legadoPP/releases/download/beta/legado_beta_pp_3.26.12292039_releasePP.apk"
           }
         ]
       },
