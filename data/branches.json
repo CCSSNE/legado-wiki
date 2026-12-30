@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:55:03.025Z",
+  "generatedAt": "2026-12-30T00:45:41.836Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47478,
+      "stars": 47481,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 7994,
+      "stars": 7995,
       "sourceUpdatedAt": "2026-12-29T16:20:50Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3374,
+      "stars": 3375,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2418,
-      "sourceUpdatedAt": "2026-12-29T15:21:23Z",
+      "stars": 2419,
+      "sourceUpdatedAt": "2026-12-30T00:40:17Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26122923",
+        "name": "legado_app_3.26123005",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-29T15:10:32Z",
-        "body": "<!-- legado-version-code:38673 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/29**\n- 修复 Android 6 上阅读页和 Web 服务收不到网络断开、恢复通知的问题\n- 修正朗读菜单界面测试偶尔遗留服务、导致下一项等待超时的问题，应用朗读行为不变\n- 修复切换 Cronet 后，部分使用 gzip 压缩或 GBK 编码的订阅列表和正文显示乱码或空白的问题\n- 修复开启 Cronet 时，订阅 HLS 视频连续快进可能卡住，刷新或切换视频后仍无法播放的问题\n- 优化开启 Cronet 后订阅视频连续快进的等待时间，提前释放播放器未使用的旧 MP4 连接\n- 新增默认关闭的「听书时拖动播放定位条」及「滑动听书时开启左右翻页」开关，支持多指接力、双页定位与跨章预览\n- 主题设置新增默认关闭的「平板/折叠屏优化」分栏模式（阅读正文保持全屏），并支持分别自定义白天与夜间的跟随朗读高亮颜色\n- 修复打开订阅文章后立即返回，列表有时仍显示未读的问题\n- 测试版发布时保留上一版下载，待普通版、共存版及各自的通用包全部上传并校验通过后再清理旧包\n\n",
+        "createdAt": "2026-12-29T21:43:21Z",
+        "body": "<!-- legado-version-code:38674 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/30**\n- 修复系统拒绝 MCP 前台服务权限时，开启 MCP 服务会闪退的问题\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26122923_releaseA_vc38673.apk",
-            "size": 21514833,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_releaseA_vc38673.apk"
+            "name": "legado_app_3.26123005_releaseA_vc38674.apk",
+            "size": 21515278,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123005_releaseA_vc38674.apk"
           },
           {
-            "name": "legado_app_3.26122923_release_vc38673.apk",
-            "size": 21514611,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_release_vc38673.apk"
+            "name": "legado_app_3.26123005_release_vc38674.apk",
+            "size": 21515053,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123005_release_vc38674.apk"
           },
           {
-            "name": "legado_app_3.26122923_universal_releaseA_vc38673.apk",
-            "size": 27465634,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_universal_releaseA_vc38673.apk"
+            "name": "legado_app_3.26123005_universal_releaseA_vc38674.apk",
+            "size": 27466088,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123005_universal_releaseA_vc38674.apk"
           },
           {
-            "name": "legado_app_3.26122923_universal_release_vc38673.apk",
-            "size": 27465422,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26122923_universal_release_vc38673.apk"
+            "name": "legado_app_3.26123005_universal_release_vc38674.apk",
+            "size": 27465861,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123005_universal_release_vc38674.apk"
           }
         ]
       },
@@ -487,7 +487,7 @@
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
       "stars": 281,
-      "sourceUpdatedAt": "2026-12-29T17:33:31Z",
+      "sourceUpdatedAt": "2026-12-29T22:47:10Z",
       "githubArchived": false,
       "release": {
         "name": "v3.2.7",
@@ -753,57 +753,13 @@
       "abandonedReason": "Release 与源码均超过半年未更新"
     },
     {
-      "id": "mr",
-      "name": "阅读 MR",
-      "tag": "mr",
-      "repo": "DandanLLab/mr",
-      "term": "legado-branch-mr",
-      "note": "Flutter 跨平台重写，兼容 Legado 书源规则，发布 Android/iOS/鸿蒙 安装包。",
-      "stars": 114,
-      "sourceUpdatedAt": "2026-09-12T06:24:42Z",
-      "githubArchived": false,
-      "release": {
-        "name": "MR 2609127 (测试版)",
-        "tagName": "v2609127-dev",
-        "prerelease": true,
-        "publishedAt": "2026-09-12T06:24:42Z",
-        "createdAt": "2026-09-12T06:15:22Z",
-        "body": "## MR 2609127\n\n**打包类型**: 测试版 (dev)\n\n**构建日期**: 2026-09-12\n\n**版本号**: 26.0912.7（pubspec.yaml 格式）\n\n**构建号**: 1789193740\n\n---\n\n### Android\n- `.apk` 文件直接安装\n- `.zip` 文件为压缩包，解压后安装\n- 安装方法：下载 APK → 允许未知来源 → 安装\n\n### iOS\n- `.ipa` 文件需通过侧载工具安装（AltStore/Sideloadly/TrollStore）\n- 未签名版本，需自签或使用侧载工具\n- 安装方法：下载 IPA → 使用侧载工具安装\n\n### HarmonyOS（鸿蒙）\n- `.hap` 文件为鸿蒙安装包\n- 安装方法：通过 hdc 工具安装 `hdc install xxx.hap`，或推送到设备后用文件管理器安装\n- 需在鸿蒙系统设置中允许未知来源应用安装\n\n\n",
-        "assets": [
-          {
-            "name": "mr_v2609127_dev_2026-09-12_arm64.apk",
-            "size": 22624828,
-            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_arm64.apk"
-          },
-          {
-            "name": "mr_v2609127_dev_2026-09-12_ios.ipa",
-            "size": 20996360,
-            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_ios.ipa"
-          },
-          {
-            "name": "mr_v2609127_dev_2026-09-12_ohos.hap",
-            "size": 35845068,
-            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_ohos.hap"
-          },
-          {
-            "name": "mr_v2609127_dev_2026-09-12_x86_64.apk",
-            "size": 22803598,
-            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_x86_64.apk"
-          }
-        ]
-      },
-      "errors": [],
-      "fork": false,
-      "forkOf": null
-    },
-    {
       "id": "nexhub",
       "name": "NexHub",
       "tag": "nexhub",
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 114,
+      "stars": 115,
       "sourceUpdatedAt": "2026-12-27T06:54:14Z",
       "githubArchived": false,
       "release": {
@@ -878,6 +834,50 @@
             "name": "NexHub-windows-x64.zip",
             "size": 68096670,
             "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-windows-x64.zip"
+          }
+        ]
+      },
+      "errors": [],
+      "fork": false,
+      "forkOf": null
+    },
+    {
+      "id": "mr",
+      "name": "阅读 MR",
+      "tag": "mr",
+      "repo": "DandanLLab/mr",
+      "term": "legado-branch-mr",
+      "note": "Flutter 跨平台重写，兼容 Legado 书源规则，发布 Android/iOS/鸿蒙 安装包。",
+      "stars": 114,
+      "sourceUpdatedAt": "2026-09-12T06:24:42Z",
+      "githubArchived": false,
+      "release": {
+        "name": "MR 2609127 (测试版)",
+        "tagName": "v2609127-dev",
+        "prerelease": true,
+        "publishedAt": "2026-09-12T06:24:42Z",
+        "createdAt": "2026-09-12T06:15:22Z",
+        "body": "## MR 2609127\n\n**打包类型**: 测试版 (dev)\n\n**构建日期**: 2026-09-12\n\n**版本号**: 26.0912.7（pubspec.yaml 格式）\n\n**构建号**: 1789193740\n\n---\n\n### Android\n- `.apk` 文件直接安装\n- `.zip` 文件为压缩包，解压后安装\n- 安装方法：下载 APK → 允许未知来源 → 安装\n\n### iOS\n- `.ipa` 文件需通过侧载工具安装（AltStore/Sideloadly/TrollStore）\n- 未签名版本，需自签或使用侧载工具\n- 安装方法：下载 IPA → 使用侧载工具安装\n\n### HarmonyOS（鸿蒙）\n- `.hap` 文件为鸿蒙安装包\n- 安装方法：通过 hdc 工具安装 `hdc install xxx.hap`，或推送到设备后用文件管理器安装\n- 需在鸿蒙系统设置中允许未知来源应用安装\n\n\n",
+        "assets": [
+          {
+            "name": "mr_v2609127_dev_2026-09-12_arm64.apk",
+            "size": 22624828,
+            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_arm64.apk"
+          },
+          {
+            "name": "mr_v2609127_dev_2026-09-12_ios.ipa",
+            "size": 20996360,
+            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_ios.ipa"
+          },
+          {
+            "name": "mr_v2609127_dev_2026-09-12_ohos.hap",
+            "size": 35845068,
+            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_ohos.hap"
+          },
+          {
+            "name": "mr_v2609127_dev_2026-09-12_x86_64.apk",
+            "size": 22803598,
+            "browserDownloadUrl": "https://github.com/DandanLLab/mr/releases/download/v2609127-dev/mr_v2609127_dev_2026-09-12_x86_64.apk"
           }
         ]
       },
