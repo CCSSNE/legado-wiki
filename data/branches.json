@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:49:01.547Z",
+  "generatedAt": "2026-12-31T11:07:51.755Z",
   "branches": [
     {
       "id": "c",
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 8016,
+      "stars": 8023,
       "sourceUpdatedAt": "2026-12-29T16:20:50Z",
       "githubArchived": false,
       "release": {
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3385,
+      "stars": 3387,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2435,
-      "sourceUpdatedAt": "2026-12-31T02:42:48Z",
+      "stars": 2438,
+      "sourceUpdatedAt": "2026-12-31T06:12:23Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26123109",
+        "name": "legado_app_3.26123113",
         "tagName": "beta",
         "prerelease": true,
         "publishedAt": "2026-08-11T18:18:40Z",
-        "createdAt": "2026-12-31T01:49:55Z",
-        "body": "<!-- legado-version-code:38681 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/31**\n- 修复不同书源或订阅共用 JS 库时可能互相影响，以及刷新后仍使用旧版远程库的问题\n- 听书 / 沉浸听书页重大焕新：复刻开源阅读 MD3 风格，搭配模糊材质背景，整体视觉更高级\n- 朗读胶囊控件同步焕新，收拢为圆形封面、展开为长条控件\n- 新增「质感视效」开关（默认开启，随备份恢复）：开启使用上述 MD3 质感界面，关闭可随时回到原界面与原功能，新老两种界面无缝切换\n\n",
+        "createdAt": "2026-12-31T05:59:36Z",
+        "body": "<!-- legado-version-code:38683 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/31**\n- 修复不同书源或订阅共用 JS 库时可能互相影响，以及刷新后仍使用旧版远程库的问题\n- 检查更新时区分访问被拒和请求限流，服务器提供等待时间时显示多久后可以重试\n- 听书 / 沉浸听书页重大焕新：复刻开源阅读 MD3 风格，搭配模糊材质背景，整体视觉更高级\n- 朗读胶囊控件同步焕新，收拢为圆形封面、展开为长条控件\n- 新增「质感视效」开关（默认开启，随备份恢复）：开启使用上述 MD3 质感界面，关闭可随时回到原界面与原功能，新老两种界面无缝切换\n- 修复朗读控件在长条、封面胶囊与圆形暂停之间切换时的过渡动画，并将进度条触摸范围对齐老界面以避免误触拖动\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26123109_releaseA_vc38681.apk",
-            "size": 21604125,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123109_releaseA_vc38681.apk"
+            "name": "legado_app_3.26123113_releaseA_vc38683.apk",
+            "size": 21605157,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_releaseA_vc38683.apk"
           },
           {
-            "name": "legado_app_3.26123109_release_vc38681.apk",
-            "size": 21603885,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123109_release_vc38681.apk"
+            "name": "legado_app_3.26123113_release_vc38683.apk",
+            "size": 21604928,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_release_vc38683.apk"
           },
           {
-            "name": "legado_app_3.26123109_universal_releaseA_vc38681.apk",
-            "size": 27554940,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123109_universal_releaseA_vc38681.apk"
+            "name": "legado_app_3.26123113_universal_releaseA_vc38683.apk",
+            "size": 27555986,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_universal_releaseA_vc38683.apk"
           },
           {
-            "name": "legado_app_3.26123109_universal_release_vc38681.apk",
-            "size": 27554708,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123109_universal_release_vc38681.apk"
+            "name": "legado_app_3.26123113_universal_release_vc38683.apk",
+            "size": 27555754,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_universal_release_vc38683.apk"
           }
         ]
       },
@@ -282,65 +282,65 @@
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
       "stars": 483,
-      "sourceUpdatedAt": "2026-12-30T17:40:53Z",
+      "sourceUpdatedAt": "2026-12-31T07:47:35Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.123101",
-        "tagName": "beta-3.26.123101",
+        "name": "legado_app_3.26.123115",
+        "tagName": "beta-3.26.123115",
         "prerelease": true,
-        "publishedAt": "2026-12-30T17:40:54Z",
-        "createdAt": "2026-12-30T17:23:44Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* docs(智能体): 新增 6 个开发 Agent 角色定义与权限矩阵\n* refactor(详情页): Compose 重构书籍详情页主体（外观交互保持一致）\n* fix(详情页): 修复简介模式切换不显示与横屏背景缺失等评审问题\n* feat(详情页): 详情页模板数据模型与 Compose 渲染接入\n* feat(详情页): 新增详情页管理入口与模板管理页\n* fix(详情页): 自定义模板把书名/分类挪进信息行组时行内容不丢失\n* fix(详情页): 注册详情页管理 Activity 并修复默认模板图标字号回归\n* feat(详情页): HTML 模板渲染引擎（WebView 整页渲染、变量注入与 JS 桥）\n* feat(详情页): 模板模型新增 HTML 渲染类型（旧模板向后兼容）\n* feat(详情页): 内置动漫/报纸/杂志/霓虹风格模板与 HTML 模板编辑器\n* fix(详情页): 修复 HTML 模板评审问题（脚本注入、取消误判回退、增量更新与缓存）\n* feat(详情页): 模板预览按钮、简介 usehtml/useweb 兼容与作者其他作品/阅读记录展示\n* fix(详情页): 恢复符合现状的副标题，优化报纸风配色排版与霓虹风 useweb 简介可读性\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**13** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.122713...afd9bf9`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.122713...afd9bf9f0a6e6816a97e2a14c95bb4acae445d97)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### @Suml-1 — 13 个提交\n\n**提交记录**\n\n- [`7b5ed77`](https://github.com/Suml-1/Legado_Max/commit/7b5ed7701000c6e80fa633aca2d16a166e58af9b) docs(智能体): 新增 6 个开发 Agent 角色定义与权限矩阵\n- [`c15483f`](https://github.com/Suml-1/Legado_Max/commit/c15483f1f88bde043786a7f885db817f4d0a101f) refactor(详情页): Compose 重构书籍详情页主体（外观交互保持一致）\n- [`6c16e6c`](https://github.com/Suml-1/Legado_Max/commit/6c16e6c61cd03a16378ce958cadaeeed4c152fc7) fix(详情页): 修复简介模式切换不显示与横屏背景缺失等评审问题\n- [`3edb024`](https://github.com/Suml-1/Legado_Max/commit/3edb0247542b4c2d8a81ef21036e198be7be8e9b) feat(详情页): 详情页模板数据模型与 Compose 渲染接入\n- [`6bc6ab8`](https://github.com/Suml-1/Legado_Max/commit/6bc6ab8514f9c5d6b260456219b8d30843d011bd) feat(详情页): 新增详情页管理入口与模板管理页\n- [`3cf8619`](https://github.com/Suml-1/Legado_Max/commit/3cf861908032f5a496250475c322c77bc33af150) fix(详情页): 自定义模板把书名/分类挪进信息行组时行内容不丢失\n- [`f6eee58`](https://github.com/Suml-1/Legado_Max/commit/f6eee58d166496cad451dc7bc2d80234a9e6b70d) fix(详情页): 注册详情页管理 Activity 并修复默认模板图标字号回归\n- [`c5428c9`](https://github.com/Suml-1/Legado_Max/commit/c5428c90259732516400d971880475f78daac3f1) feat(详情页): HTML 模板渲染引擎（WebView 整页渲染、变量注入与 JS 桥）\n- [`11da0e2`](https://github.com/Suml-1/Legado_Max/commit/11da0e2ce5138da1896dd8fe608c882663459742) feat(详情页): 模板模型新增 HTML 渲染类型（旧模板向后兼容）\n- [`a50bfbd`](https://github.com/Suml-1/Legado_Max/commit/a50bfbd112d5142be79004857622755e6b8c3024) feat(详情页): 内置动漫/报纸/杂志/霓虹风格模板与 HTML 模板编辑器\n- [`a78f8f5`](https://github.com/Suml-1/Legado_Max/commit/a78f8f52379e45964a77cdc5592f30ca80d3b7f0) fix(详情页): 修复 HTML 模板评审问题（脚本注入、取消误判回退、增量更新与缓存）\n- [`538348a`](https://github.com/Suml-1/Legado_Max/commit/538348a1f710ca779bd3e4bbec27bc0ddf577864) feat(详情页): 模板预览按钮、简介 usehtml/useweb 兼容与作者其他作品/阅读记录展示\n- [`afd9bf9`](https://github.com/Suml-1/Legado_Max/commit/afd9bf9f0a6e6816a97e2a14c95bb4acae445d97) fix(详情页): 恢复符合现状的副标题，优化报纸风配色排版与霓虹风 useweb 简介可读性\n\n",
+        "publishedAt": "2026-12-31T07:47:36Z",
+        "createdAt": "2026-12-31T07:26:18Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* feat(详情页): 详情页模板管理新增导入、导出与分享功能\n* fix(详情页): HTML 模板简介中书源 @onclick 按钮无法正常显示与点击\n* feat(详情页): HTML 模板作者其他作品支持长按弹出详细信息\n* fix(详情页): 模板导入兼容缺省字段的 JSON 并修代码风格问题\n* style(详情页): 修正 spotless 格式违规\n* feat(详情页): HTML 模板点击来源跳转书源编辑页\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**6** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.123101...10e53db`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.123101...10e53db22ba439d89efd17302a2d238260e68e7b)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### @Suml-1 — 6 个提交\n\n**提交记录**\n\n- [`e34b266`](https://github.com/Suml-1/Legado_Max/commit/e34b26617689b6ebf2ff059eda61ea2c9d084ef7) feat(详情页): 详情页模板管理新增导入、导出与分享功能\n- [`7eeef60`](https://github.com/Suml-1/Legado_Max/commit/7eeef60e3af86b5b9294ad8d9b1c05acbd4389d3) fix(详情页): HTML 模板简介中书源 @onclick 按钮无法正常显示与点击\n- [`a279e7c`](https://github.com/Suml-1/Legado_Max/commit/a279e7c1af13101724482fe11eb17d6cec119906) feat(详情页): HTML 模板作者其他作品支持长按弹出详细信息\n- [`33070f4`](https://github.com/Suml-1/Legado_Max/commit/33070f43ee1a531d3ba1ab69073b19e40859df7a) fix(详情页): 模板导入兼容缺省字段的 JSON 并修代码风格问题\n- [`b340348`](https://github.com/Suml-1/Legado_Max/commit/b340348b07fec2dcbf5f76018677a59012a35c4d) style(详情页): 修正 spotless 格式违规\n- [`10e53db`](https://github.com/Suml-1/Legado_Max/commit/10e53db22ba439d89efd17302a2d238260e68e7b) feat(详情页): HTML 模板点击来源跳转书源编辑页\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.123101_release_arm64-v8a.apk",
-            "size": 24036203,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_beta_3.26.123101_release_arm64-v8a.apk"
+            "name": "legado_beta_3.26.123115_release_arm64-v8a.apk",
+            "size": 24039261,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_beta_3.26.123115_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.123101_release_armeabi-v7a.apk",
-            "size": 23395850,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_beta_3.26.123101_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.26.123115_release_armeabi-v7a.apk",
+            "size": 23398906,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_beta_3.26.123115_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.123101_release_universal.apk",
-            "size": 32051058,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_beta_3.26.123101_release_universal.apk"
+            "name": "legado_beta_3.26.123115_release_universal.apk",
+            "size": 32054102,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_beta_3.26.123115_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.123101_legacy_arm64-v8a.apk",
-            "size": 24036192,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_compat_3.26.123101_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.26.123115_legacy_arm64-v8a.apk",
+            "size": 24039242,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_compat_3.26.123115_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.123101_legacy_armeabi-v7a.apk",
-            "size": 23395834,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_compat_3.26.123101_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.26.123115_legacy_armeabi-v7a.apk",
+            "size": 23398895,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_compat_3.26.123115_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.123101_legacy_universal.apk",
-            "size": 32051036,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_compat_3.26.123101_legacy_universal.apk"
+            "name": "legado_compat_3.26.123115_legacy_universal.apk",
+            "size": 32054092,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_compat_3.26.123115_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.123101_releaseS_arm64-v8a.apk",
-            "size": 24036216,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_plus_3.26.123101_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.26.123115_releaseS_arm64-v8a.apk",
+            "size": 24039270,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_plus_3.26.123115_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.123101_releaseS_armeabi-v7a.apk",
-            "size": 23395858,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_plus_3.26.123101_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.26.123115_releaseS_armeabi-v7a.apk",
+            "size": 23398923,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_plus_3.26.123115_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.123101_releaseS_universal.apk",
-            "size": 32051052,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_plus_3.26.123101_releaseS_universal.apk"
+            "name": "legado_plus_3.26.123115_releaseS_universal.apk",
+            "size": 32054118,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_plus_3.26.123115_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.123101_universal.apk",
-            "size": 71763442,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123101/legado_z_debug_3.26.123101_universal.apk"
+            "name": "legado_z_debug_3.26.123115_universal.apk",
+            "size": 71783269,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_z_debug_3.26.123115_universal.apk"
           }
         ]
       },
@@ -457,7 +457,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 313,
+      "stars": 315,
       "sourceUpdatedAt": "2026-12-30T02:28:07Z",
       "githubArchived": false,
       "release": {
@@ -486,71 +486,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 287,
-      "sourceUpdatedAt": "2026-12-30T14:40:53Z",
+      "stars": 291,
+      "sourceUpdatedAt": "2026-12-31T10:12:00Z",
       "githubArchived": false,
       "release": {
-        "name": "3.2.11",
-        "tagName": "v3.2.11",
+        "name": "3.2.13",
+        "tagName": "v3.2.13",
         "prerelease": false,
-        "publishedAt": "2026-12-30T15:04:46Z",
-        "createdAt": "2026-12-30T14:40:11Z",
-        "body": "### TXT 乱码修复\n\n- 修复带 UTF-8 编码标记的 TXT 在个别字节损坏时整本显示乱码的问题。轻阅会按 UTF-8 继续读取，只有损坏处可能显示替换符号。\n- 已导入的书重新打开即可。桌面版会自动重建旧的文本缓存。若原先记住的位置已失效，轻阅会尝试按阅读百分比恢复，分页变化可能使落点略有偏移。\n- 未标记的文本仍沿用原来的编码判断，保留 GBK、GB18030、Big5 和带标记的 UTF-16 支持。\n\n### More reliable TXT decoding\n\nLightRead now honors a UTF-8 byte order mark even when a file contains damaged bytes. Only damaged sequences may appear as replacement characters. Reopen an existing book to refresh the desktop cache. If the saved text offset is invalid, LightRead tries to resume near the saved reading percentage. Encoding detection for unmarked files is unchanged.\n\nVerified on Windows hardware, Android 12 in ReDroid and the web. This fix has not been tested on physical Android, macOS, Linux or iOS devices.\n",
+        "publishedAt": "2026-12-31T10:43:07Z",
+        "createdAt": "2026-12-31T10:11:58Z",
+        "body": "### AI、划线与翻译修复\n\n- Android 上选字划线时，页面不再自己跳动。触屏拖动选区把手到页边时也不再自动翻页，跨页的段落可用「选中本段」。\n- 自定义提示词里的 `{text}` 会换成选中的文字；没有选中时换成当前章节或对话的内容。\n- App 书库里的 AI 助手遇到服务没给出步骤时会继续回答或重试一次，不再直接报错。\n- 一章翻译完成后，可以接着翻译其他章节或整本；正在看的页面优先翻译，完成提示也会写明是「本章」。\n- 关闭翻译时，翻页不再做多余的段落分析。\n- 「从链接添加」可以识别更多网页文章。\n\n### AI, highlighting and translation fixes\n\n- On Android, the page no longer jumps while you select text to highlight. Dragging a selection handle to the page edge no longer turns the page; use Select paragraph for text that spans pages.\n- `{text}` in a custom prompt is replaced by the selected text, or by the current chapter or conversation when nothing is selected.\n- The library AI assistant in the App carries on or retries once when the AI service returns no plan, instead of failing.\n- After one chapter is translated you can go on to another chapter or the whole book. The page you are reading is translated first, and a finished chapter is reported as a chapter.\n- Turning pages does less work when translation is off.\n- Add from link recognises more web articles.\n\n已在 Windows 真机、Android 12 真机和网页版上验证。Android 从旧版升级后，书库、进度和设置都保留。自动检查也覆盖了 39 本不同格式的书。AI 部分用模拟服务验证，没有逐家测试 AI 服务商。Mac 安装包已签名公证，Linux 与 iPhone 版没有在实体设备上测试。\n\nVerified on Windows hardware, a physical Android 12 phone and the web. Upgrading on Android keeps the library, progress and settings. AI features were checked against a simulated service, not every provider. The Mac packages are signed and notarised; Linux and iPhone builds were not tested on physical devices.\n",
         "assets": [
           {
-            "name": "LightRead-3.2.11-1.x86_64.rpm",
-            "size": 23827265,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead-3.2.11-1.x86_64.rpm"
+            "name": "LightRead-3.2.13-1.x86_64.rpm",
+            "size": 23830133,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead-3.2.13-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.2.11-aarch64.rpm",
-            "size": 24093149,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead-3.2.11-aarch64.rpm"
+            "name": "LightRead-3.2.13-aarch64.rpm",
+            "size": 24093247,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead-3.2.13-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.2.11_aarch64.appimage",
-            "size": 99215880,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_aarch64.appimage"
+            "name": "LightRead_3.2.13_aarch64.appimage",
+            "size": 99228168,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.2.11_aarch64.dmg",
-            "size": 40294906,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_aarch64.dmg"
+            "name": "LightRead_3.2.13_aarch64.dmg",
+            "size": 40294679,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.2.11_amd64.AppImage",
-            "size": 100837880,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_amd64.AppImage"
+            "name": "LightRead_3.2.13_amd64.AppImage",
+            "size": 100833784,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.2.11_amd64.deb",
-            "size": 23826252,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_amd64.deb"
+            "name": "LightRead_3.2.13_amd64.deb",
+            "size": 23831224,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_amd64.deb"
           },
           {
-            "name": "LightRead_3.2.11_arm64-installer.exe",
-            "size": 30229764,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_arm64-installer.exe"
+            "name": "LightRead_3.2.13_arm64-installer.exe",
+            "size": 30235322,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.2.11_arm64.deb",
-            "size": 24091398,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_arm64.deb"
+            "name": "LightRead_3.2.13_arm64.deb",
+            "size": 24090648,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_arm64.deb"
           },
           {
-            "name": "LightRead_3.2.11_x64-setup.exe",
-            "size": 33668885,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_x64-setup.exe"
+            "name": "LightRead_3.2.13_x64-setup.exe",
+            "size": 33665824,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.2.11_x64.dmg",
-            "size": 39213101,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/LightRead_3.2.11_x64.dmg"
+            "name": "LightRead_3.2.13_x64.dmg",
+            "size": 39212813,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 961,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.11/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/SHA256SUMS"
           }
         ]
       },
@@ -618,30 +618,30 @@
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
       "stars": 174,
-      "sourceUpdatedAt": "2026-12-31T00:59:55Z",
+      "sourceUpdatedAt": "2026-12-31T05:56:57Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.121113",
+        "name": "legado_app_3.26.123113",
         "tagName": "beta",
         "prerelease": true,
-        "publishedAt": "2026-12-11T05:39:11Z",
-        "createdAt": "2026-12-11T04:53:54Z",
-        "body": "## 更新日志\n\n自上一测试版以来的全部更新:\n\n- fix(review): 段评弹窗支持夜间模式、页面跟随配色与阅读亮度同步\n- chore: 移除 legado-source-skill 子模块绑定并改为外链引用\n- docs: 重构应用内帮助、仓库文档与更新日志并整理 JS 书源规范\n- ci: 重构 GitHub Actions 流水线与构建配置\n- fix(export): 导出文件名与子目录按类别清洗非法符号与控制字符\n- fix(read): 移除长按段落时的临时空白段评图标\n- fix(auto-task): 完善后台恢复与有界执行续跑\n- feat(login): 支持独立进程代理网页登录及代理认证\n- fix(auto-task): 加固自动任务唤醒恢复与漏唤醒兜底\n- fix(auto-task): 补齐自动任务持久诊断日志\n- chore: 规范化提交信息流程\n- fix(login): 保留登录 v2 开关状态\n- 支持订阅源单对象导入\n- Make scheduled task concurrency configurable #58\n- Align RSS source search url label with book sources\n",
+        "publishedAt": "2026-12-31T05:57:13Z",
+        "createdAt": "2026-12-31T05:28:05Z",
+        "body": "## 更新日志\n\n自上一测试版以来的全部更新:\n\n- fix(mcp): 支持大书源保存、覆盖和完整读回\n- fix(js): 刷新远程库时清除磁盘及关联编译缓存\n- build(js): 升级 HtmlUnit 至 5.3.0-legado.5 并固定配套源码版本\n- fix(js): 按业务请求隔离书源库并复用编译结果\n",
         "assets": [
           {
-            "name": "legado_app_3.26.12111334_arm64-v8a_release.apk",
-            "size": 17429559,
-            "browserDownloadUrl": "https://github.com/skybbk1001/legadoT/releases/download/beta/legado_app_3.26.12111334_arm64-v8a_release.apk"
+            "name": "legado_app_3.26.12311351_arm64-v8a_release.apk",
+            "size": 17429940,
+            "browserDownloadUrl": "https://github.com/skybbk1001/legadoT/releases/download/beta/legado_app_3.26.12311351_arm64-v8a_release.apk"
           },
           {
-            "name": "legado_app_3.26.12111334_armeabi-v7a_release.apk",
-            "size": 16707287,
-            "browserDownloadUrl": "https://github.com/skybbk1001/legadoT/releases/download/beta/legado_app_3.26.12111334_armeabi-v7a_release.apk"
+            "name": "legado_app_3.26.12311351_armeabi-v7a_release.apk",
+            "size": 16707668,
+            "browserDownloadUrl": "https://github.com/skybbk1001/legadoT/releases/download/beta/legado_app_3.26.12311351_armeabi-v7a_release.apk"
           },
           {
-            "name": "legado_app_3.26.12111334_x86_64_release.apk",
-            "size": 17675404,
-            "browserDownloadUrl": "https://github.com/skybbk1001/legadoT/releases/download/beta/legado_app_3.26.12111334_x86_64_release.apk"
+            "name": "legado_app_3.26.12311351_x86_64_release.apk",
+            "size": 17675797,
+            "browserDownloadUrl": "https://github.com/skybbk1001/legadoT/releases/download/beta/legado_app_3.26.12311351_x86_64_release.apk"
           },
           {
             "name": "version.json",
@@ -689,7 +689,7 @@
       "tag": "jingshiro",
       "repo": "Jingshiro/legado",
       "term": "legado-branch-jingshiro",
-      "stars": 144,
+      "stars": 145,
       "sourceUpdatedAt": "2026-09-06T09:25:49Z",
       "githubArchived": false,
       "release": {
@@ -848,7 +848,7 @@
       "repo": "DandanLLab/mr",
       "term": "legado-branch-mr",
       "note": "Flutter 跨平台重写，兼容 Legado 书源规则，发布 Android/iOS/鸿蒙 安装包。",
-      "stars": 114,
+      "stars": 115,
       "sourceUpdatedAt": "2026-09-12T06:24:42Z",
       "githubArchived": false,
       "release": {
@@ -960,8 +960,8 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 45,
-      "sourceUpdatedAt": "2026-12-30T12:04:53Z",
+      "stars": 46,
+      "sourceUpdatedAt": "2026-12-31T10:19:55Z",
       "githubArchived": false,
       "release": {
         "name": "Pre-release 3.26.17-beta.51",
