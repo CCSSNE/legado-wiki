@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:07:51.755Z",
+  "generatedAt": "2026-12-31T18:51:42.292Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47475,
+      "stars": 47476,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,56 +85,56 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 8023,
-      "sourceUpdatedAt": "2026-12-29T16:20:50Z",
+      "stars": 8029,
+      "sourceUpdatedAt": "2026-12-31T13:59:52Z",
       "githubArchived": false,
       "release": {
-        "name": "Release 3.26.34",
-        "tagName": "3.26.34",
-        "prerelease": false,
-        "publishedAt": "2026-12-05T18:55:04Z",
-        "createdAt": "2026-12-05T18:33:56Z",
-        "body": "### 下载哪个包\n\n- legado-3.26.34-core-*.apk：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。\n- legado-3.26.34-comic-*.apk：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。\n- 原 full 版用户：产品标记已从 full 改为 comic，应用内更新不会跨包升级，请手动下载一次 comic 包，之后恢复正常更新。\n\n### 更新内容\n\n* chore: 哇噢\n* fix(webview): 修正底部网页弹窗的顶部安全区留白 (#2711)\n* refactor(eink): 统一电纸书判定并收敛漫画系统栏来源\n* fix(manga,eink): 修复漫画弹窗关闭后状态栏未自动隐藏及电纸书模式 UI 适配问题 (#2709)\n* feat(reader): 将正文搜索改为底部面板\n* fix(book-source): 恢复导入时的已有分组建议\n* fix(ai): 使对话系统提示词配置生效\n* 修复空播放队列时云端 TTS 启动失败 (#2700)\n* feat(cloud-tts): 新增 Breeze TTS 与 Fish Audio 云引擎及多音色预设支持\n* fix: 统一 Web 阅读页键盘跨章翻页 (#2693)\n* feat(cache): 支持书源正文缓存随阅读配色失效 (#2690)\n* fix(read-aloud): 恢复系统媒体控件的上一句和下一句 (#2699)\n* fix(manga): 复用漫画阅读缓存原图并透传长按保存错误 (#2698)\n\n## What's Changed\n* fix(manga): 复用漫画阅读缓存原图并透传长按保存错误 by @entr0pia in https://github.com/HapeLee/legado-with-MD3/pull/2698\n* fix(read-aloud): 恢复系统媒体控件的上一句和下一句 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2699\n* feat(cache): 支持书源正文缓存随阅读配色失效 by @Smile-Arc in https://github.com/HapeLee/legado-with-MD3/pull/2690\n* fix: 统一 Web 阅读页键盘跨章翻页 by @linvva in https://github.com/HapeLee/legado-with-MD3/pull/2693\n* feat(cloud-tts): 新增 Breeze TTS 与 Fish Audio 云引擎及多音色预设支持 by @6078HITHEDAY in https://github.com/HapeLee/legado-with-MD3/pull/2695\n* 修复空播放队列时云端 TTS 启动失败 by @mam15mon in https://github.com/HapeLee/legado-with-MD3/pull/2700\n* fix(manga,eink): 修复漫画弹窗关闭后状态栏未自动隐藏及电纸书模式 UI 适配问题 by @entr0pia in https://github.com/HapeLee/legado-with-MD3/pull/2709\n* fix(webview): 修正底部网页弹窗的顶部安全区留白 by @Smile-Arc in https://github.com/HapeLee/legado-with-MD3/pull/2711\n\n## New Contributors\n* @Smile-Arc made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2690\n* @6078HITHEDAY made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2695\n* @mam15mon made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2700\n\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.33...3.26.34",
+        "name": "Pre-release 3.26.35-beta.1",
+        "tagName": "3.26.35-beta.1",
+        "prerelease": true,
+        "publishedAt": "2026-12-31T13:59:21Z",
+        "createdAt": "2026-12-29T16:20:42Z",
+        "body": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 下载哪个包\n\n- legado-3.26.35-beta.1-core-*.apk：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。\n- legado-3.26.35-beta.1-comic-*.apk：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。\n- 原 full 版用户：产品标记已从 full 改为 comic，应用内更新不会跨包升级，请手动下载一次 comic 包，之后恢复正常更新。\n\n### 更新内容\n\n* chore(release): 更新版本号为 3.26.35-pre (suffix 1)\n* fix(book-source): 修复书源校验超时与进度异常\n* test(reader): 同步外部辞典分支的 ViewModel 行数基线\n* fix(read): 落实外部辞典评审意见（几何降级与 UDF 下沉）\n* fix(read): 同步设置映射单测预期并修外部辞典弹窗细节\n* test: 复用应用依赖装配并分离搜书与换源注册位置\n* feat: 支持单章换源覆盖与原文缓存恢复\n* fix: 隔离换源会话与取消写入并接通单章搜索复用\n* fix(read): 外部辞典直达失效时回退到应用列表\n* feat(read): 支持 ColorDict 协议调用外部辞典\n* feat: 优化平板双栏和阅读转场并统一覆盖页返回行为\n* fix: 恢复搜索暂停与继续并统一会话筛选和续页状态\n* perf: 优化冷启动任务调度与排版预热\n* fix: 隔离未命名设备的备份清理并校验恢复列表\n* feat: 支持 WebDAV 备份保留数量与完整备份列表\n* feat: 换源搜索后台持续、章节匹配与结果体验增强\n* feat: 搜索结果会话后台持续并优化搜索页交互\n* feat(nav): 底部导航图标支持日间/夜间两套配置\n* fix: address PR review on fast scroller, sheet alive, and class preload\n* fix(theme,system-bars): onStart 校准系统深浅色时同步 latestSystemDarkTheme\n* fix(backup): 强化备份恢复边界保护、WebDAV 异常处理与启动恢复稳定性\n* fix(backup): 修复清空恢复资源边界、进度闭合、配置变更错误分类与死代码清理\n* feat(backup): 完善备份恢复全链路（分文件配置、中文清单、恢复预览与策略、WebDAV 预检反馈）\n* perf: eliminate runtime overhead across startup, scroll, and reader\n* fix(ai): prevent scroll-back flash when dragging chat history\n* fix(ai): preserve streaming handoff and report save failures\n* fix(ai): stabilize chat streaming scroll and thinking card\n* fix(ai): stabilize tool confirmation flow and notices\n* fix(toc): 按命中路径剪枝搜索结果\n* (feat) replying indicator\n* (fix) Harden AI chat run state and conversation selection\n* (fix) First frame appearing blank when returning to the reading page\n* (feat) Parallel cocurrent AiChatRunManager\n* test(reader): 补电纸书沿用日夜配色的读取断言\n* fix(ai): tolerate object context_window in model lists\n* test(reader): 更新电纸书配色单测到新契约\n* fix(reader,system-bars): 收口视频退出与 RSS 全屏系统栏归属\n* fix(reader,system-bars): 退出阅读页或切换覆盖层后恢复状态栏图标色与系统栏状态\n* fix(theme): 回滚 SplicedColumnGroup 到 3.26.31 的绘制方式 (#2770)\n* fix(reader): 精简主题刷新转发，满足阅读器 ViewModel 行数限制\n* fix(reader): 修复息屏或后台朗读后跟随系统切换深浅色不完整\n* fix(webdav): 连接测试重新验证服务和目录，避免断连时误报成功\n* test(reader): 验证滑块拖动中断时仅回调一次取消\n* test(audio): 验证暂停换源后章节进度和媒体状态\n* fix(backup): 取消选择目录时清除待执行的备份模式\n* fix(restore): 校验外观配置并汇总未能恢复的项目\n* fix(backup): 备份先暂存并为不支持重命名的目录保留回滚副本\n* fix(webdav): 同批请求共用已生效的目录和账号配置\n* fix(webdav): 初始化时统一使用 books 目录\n* fix(scripts): 修正 UI fork 构建环境回退与路径校验\n* feat(reader): 电纸书模式沿用日间/夜间阅读配色\n* refactor(reader): 将阅读按钮旧 SP 迁移迁入 DataStore 并补齐备份忽略键\n* fix(ui): 修复弹窗不可关闭无障碍动作、限高滚动语义并补齐行为测试\n* fix(read-aloud): 收紧响度平衡接线，处理跨缓冲区残帧和关闭过渡\n* fix(theme): 明确透明窗口的背景清除行为并补充回归测试\n* fix(read): avoid overwriting newer local progress after debounced upload\n* build(scripts): 支持指定 UI fork 构建的 JDK 与 Gradle 目录\n* fix(main): 让 WebDAV 恢复失败提示使用当前配置的资源\n* build: 将 Feature 目录纳入 UI 层 DAO 直连检查\n* fix(build): 本地打包时按需构建 Web 并隔离内置资源\n* fix(web): 修正搜索规则类型和书源字段清理的类型检查\n* fix(reader): 避免按页预览和提交重复跳页\n* fix(reader): 玻璃滑块中断拖动时恢复实际进度和亮度\n* fix(audio): 换源时在事务中替换书籍目录并重建播放会话\n* fix(restore): 校验备份内容并将恢复失败反馈给调用方\n* fix(backup): 按所选目标备份并只在成功后更新时间\n* fix(backup): 校验临时归档并安全替换本地备份\n* feat(read-aloud): 增加可选的播放端人声响度平衡\n* fix(theme): 修复透明主题下滚动时的画面残影\n* test(reader): cover captured function references in slider callbacks\n* fix(read-config): 兼容原版与旧版排版配置导入、补全边界校验并修复恢复刷新时序 (#2736)\n* fix(mimo): use non-stream MP3, shared MimoEndpoints routing, dynamic timeout/retry, and MiMo thinking control (#2704)\n* fix(reader): recreate liquid slider gestures when geometry changes\n* refactor(reader): 将阅读菜单按钮配置迁入 ReadSettings DataStore\n* fix(reader): refresh liquid slider callbacks after brightness mode changes\n* ci(test): Robolectric 改走 Maven Central 镜像，并修正 mochi 0.4.0 的玻璃兼容测试\n* chore(ui-forks): 跟随 mochi 格式化提交，重发布 6e76e36\n* chore(ui-forks): 同步 COUI 17.0.1-alpha1 与 mochi 上游，适配输入框新 API\n* feat(ui): 为通用弹窗、选项表与按钮复选框补充可选配置\n* test(textfield): 测试类改名为 AppTextFieldMiuixStateTest（同时覆盖双向同步）\n* test(textfield): 覆盖 Miuix 密码遮挡与 String↔TextFieldState 双向同步\n* refactor(textfield): 去掉 Miuix 旧重载，密码遮挡改用输出变换\n* feat(textfield): Miuix 引擎改用 TextFieldState 重载\n* chore(deps): 同步 vendored Miuix 到 v0.9.5-rc05\n\n## What's Changed\n* fix(mimo): 优化 MiMo TTS 为非流式 MP3 与 Token Plan 自动路由，补齐 MiMo 文本模型关闭 thinking by @kermond369-nsis in https://github.com/HapeLee/legado-with-MD3/pull/2704\n* fix(read-config): 兼容原版与旧版排版配置导入、补全边界校验并修复恢复刷新时序 by @entr0pia in https://github.com/HapeLee/legado-with-MD3/pull/2736\n* fix(reader): 修复液态玻璃滑块回调与拖拽状态更新 by @Smile-Arc in https://github.com/HapeLee/legado-with-MD3/pull/2732\n* fix(theme): 修复透明主题下滚动时的画面残影 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2744\n* build(scripts): 支持指定 UI fork 构建的 JDK 与 Gradle 目录 by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2755\n* fix: 保护备份与恢复数据，修复有声书换源、阅读滑块和本地 Web 打包 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2750\n* feat(ui): 为通用弹窗、选项表与按钮复选框补充可选配置 by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2752\n* refactor(reader): 将阅读菜单按钮配置迁入 ReadSettings DataStore by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2753\n* fix(theme): 分组容器不再叠加组外框，修复开启「覆盖卡片边框」时上下行边框粘连 by @jinyushengyan in https://github.com/HapeLee/legado-with-MD3/pull/2770\n* fix(reader): 修复息屏或后台朗读后跟随系统切换深浅色不完整 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2775\n* fix(ai): 兼容 /v1/models 对象型 context_window 等数值扩展字段 by @HapeLee in https://github.com/HapeLee/legado-with-MD3/pull/2791\n* fix: 修复延迟上传阅读进度后可能覆盖本地最新进度的问题 by @LeaWron in https://github.com/HapeLee/legado-with-MD3/pull/2765\n* feat(reader): 电纸书模式沿用日间/夜间阅读配色 by @jinyushengyan in https://github.com/HapeLee/legado-with-MD3/pull/2771\n* feat(read-aloud): 增加可选的播放端响度平衡，减小切换音色时的音量差异 by @llleeeqi in https://github.com/HapeLee/legado-with-MD3/pull/2747\n* (feat) Ai Chat 允许 后台和并行，chat 界面连续性、一致性和性能优化 by @izumisagirii in https://github.com/HapeLee/legado-with-MD3/pull/2769\n* feat(backup): 完善备份恢复全链路（分文件配置、中文清单、恢复预览与策略、WebDAV 预检反馈） by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2716\n* fix(reader,system-bars): 退出阅读页或切换覆盖层后恢复状态栏图标色与系统栏状态 by @KianaMei in https://github.com/HapeLee/legado-with-MD3/pull/2776\n* feat(nav): 底部导航图标支持日间/夜间两套配置 by @jinyushengyan in https://github.com/HapeLee/legado-with-MD3/pull/2796\n* fix(toc): 搜索仅展示命中条目及相关分支 by @izumisagirii in https://github.com/HapeLee/legado-with-MD3/pull/2773\n* perf: 消除冷启动、列表滚动与阅读器高频运行时开销（零动效损失） by @5151561 in https://github.com/HapeLee/legado-with-MD3/pull/2794\n* feat: 支持 WebDAV 备份保留数量与完整备份列表 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2797\n* perf: 优化冷启动任务调度与排版预热 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2798\n* feat: 搜索结果会话后台持续并优化搜索页交互 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2799\n* feat: 换源搜索后台持续、章节匹配与结果体验增强 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2801\n* feat: 支持单章换源覆盖与原文缓存恢复 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2803\n* feat: 平滑平板双栏搜索动画与阅读页共享转场 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2800\n* feat(read): 支持 ColorDict 协议调用外部辞典 by @yx-wh in https://github.com/HapeLee/legado-with-MD3/pull/2804\n\n## New Contributors\n* @kermond369-nsis made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2704\n* @LeaWron made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2765\n* @llleeeqi made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2747\n* @130040167 made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2797\n* @yx-wh made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2804\n\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.34...3.26.35-beta.1",
         "assets": [
           {
-            "name": "legado-3.26.34-comic-arm64-v8a.apk",
-            "size": 74014133,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-comic-arm64-v8a.apk"
+            "name": "legado-3.26.35-beta.1-comic-arm64-v8a.apk",
+            "size": 74888115,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-comic-arm64-v8a.apk"
           },
           {
-            "name": "legado-3.26.34-comic-armeabi-v7a.apk",
-            "size": 60987440,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-comic-armeabi-v7a.apk"
+            "name": "legado-3.26.35-beta.1-comic-armeabi-v7a.apk",
+            "size": 61861402,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-comic-armeabi-v7a.apk"
           },
           {
-            "name": "legado-3.26.34-comic-universal.apk",
-            "size": 200486313,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-comic-universal.apk"
+            "name": "legado-3.26.35-beta.1-comic-universal.apk",
+            "size": 201360221,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-comic-universal.apk"
           },
           {
-            "name": "legado-3.26.34-core-arm64-v8a.apk",
-            "size": 23355737,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-core-arm64-v8a.apk"
+            "name": "legado-3.26.35-beta.1-core-arm64-v8a.apk",
+            "size": 24229591,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-core-arm64-v8a.apk"
           },
           {
-            "name": "legado-3.26.34-core-armeabi-v7a.apk",
-            "size": 22895556,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-core-armeabi-v7a.apk"
+            "name": "legado-3.26.35-beta.1-core-armeabi-v7a.apk",
+            "size": 23769399,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-core-armeabi-v7a.apk"
           },
           {
-            "name": "legado-3.26.34-core-universal.apk",
-            "size": 29928215,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/legado-3.26.34-core-universal.apk"
+            "name": "legado-3.26.35-beta.1-core-universal.apk",
+            "size": 30802145,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-core-universal.apk"
           },
           {
             "name": "mapping-comic.txt",
-            "size": 379300182,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/mapping-comic.txt"
+            "size": 389712223,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/mapping-comic.txt"
           },
           {
             "name": "mapping-core.txt",
-            "size": 373085709,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.34/mapping-core.txt"
+            "size": 383467731,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/mapping-core.txt"
           }
         ]
       },
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3387,
+      "stars": 3389,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,36 +176,36 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2438,
-      "sourceUpdatedAt": "2026-12-31T06:12:23Z",
+      "stars": 2442,
+      "sourceUpdatedAt": "2026-12-31T13:03:25Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26123113",
-        "tagName": "beta",
-        "prerelease": true,
-        "publishedAt": "2026-08-11T18:18:40Z",
+        "name": "legado_app_3.26123120",
+        "tagName": "3.26123120",
+        "prerelease": false,
+        "publishedAt": "2026-12-31T13:03:26Z",
         "createdAt": "2026-12-31T05:59:36Z",
-        "body": "<!-- legado-version-code:38683 -->\n此版本为提交测试版，可能存在不稳定情况，升级前请备份数据。\n\n**2026/12/31**\n- 修复不同书源或订阅共用 JS 库时可能互相影响，以及刷新后仍使用旧版远程库的问题\n- 检查更新时区分访问被拒和请求限流，服务器提供等待时间时显示多久后可以重试\n- 听书 / 沉浸听书页重大焕新：复刻开源阅读 MD3 风格，搭配模糊材质背景，整体视觉更高级\n- 朗读胶囊控件同步焕新，收拢为圆形封面、展开为长条控件\n- 新增「质感视效」开关（默认开启，随备份恢复）：开启使用上述 MD3 质感界面，关闭可随时回到原界面与原功能，新老两种界面无缝切换\n- 修复朗读控件在长条、封面胶囊与圆形暂停之间切换时的过渡动画，并将进度条触摸范围对齐老界面以避免误触拖动\n\n",
+        "body": "**2026/12/31**\n- 修复不同书源或订阅共用 JS 库时可能互相影响，以及刷新后仍使用旧版远程库的问题\n- 检查更新时区分访问被拒和请求限流，服务器提供等待时间时显示多久后可以重试\n- 听书 / 沉浸听书页重大焕新：复刻开源阅读 MD3 风格，搭配模糊材质背景，整体视觉更高级\n- 朗读胶囊控件同步焕新，收拢为圆形封面、展开为长条控件\n- 新增「质感视效」开关（默认开启，随备份恢复）：开启使用上述 MD3 质感界面，关闭可随时回到原界面与原功能，新老两种界面无缝切换\n- 修复朗读控件在长条、封面胶囊与圆形暂停之间切换时的过渡动画，并将进度条触摸范围对齐老界面以避免误触拖动\n\n",
         "assets": [
           {
-            "name": "legado_app_3.26123113_releaseA_vc38683.apk",
-            "size": 21605157,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_releaseA_vc38683.apk"
+            "name": "legado_app_3.26123120_release.apk",
+            "size": 21604914,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26123120/legado_app_3.26123120_release.apk"
           },
           {
-            "name": "legado_app_3.26123113_release_vc38683.apk",
-            "size": 21604928,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_release_vc38683.apk"
+            "name": "legado_app_3.26123120_releaseA.apk",
+            "size": 21605143,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26123120/legado_app_3.26123120_releaseA.apk"
           },
           {
-            "name": "legado_app_3.26123113_universal_releaseA_vc38683.apk",
-            "size": 27555986,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_universal_releaseA_vc38683.apk"
+            "name": "legado_app_3.26123120_universal_release.apk",
+            "size": 27555736,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26123120/legado_app_3.26123120_universal_release.apk"
           },
           {
-            "name": "legado_app_3.26123113_universal_release_vc38683.apk",
-            "size": 27555754,
-            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/beta/legado_app_3.26123113_universal_release_vc38683.apk"
+            "name": "legado_app_3.26123120_universal_releaseA.apk",
+            "size": 27555960,
+            "browserDownloadUrl": "https://github.com/LegadoTeam/legado/releases/download/3.26123120/legado_app_3.26123120_universal_releaseA.apk"
           }
         ]
       },
@@ -248,25 +248,35 @@
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
       "stars": 745,
-      "sourceUpdatedAt": "2026-09-24T15:32:04Z",
+      "sourceUpdatedAt": "2026-12-31T16:03:38Z",
       "githubArchived": false,
       "release": {
-        "name": "阅读 Archive 第十五版",
-        "tagName": "archive-v3-3.26.09242230",
+        "name": "阅读 Archive 第十六版",
+        "tagName": "archive-v3-3.26.12311120",
         "prerelease": false,
-        "publishedAt": "2026-09-24T15:36:04Z",
-        "createdAt": "2026-09-24T15:31:30Z",
-        "body": "# 阅读 Archive 第十五版\n\n版本：`3.26.09242230` · `arm64-v8a`\n\n- 新增 Minecraft、明日香、诡秘之主、哆啦 A 梦四套阅读主题，以及四周固定、正文滚动的模板。\n- 新增可自定义的 EPUB 加载模板，默认「山茶花」，背景覆盖状态栏，适配日夜模式。\n- 优化分页、连续翻页和跨章加载，修复引号、反引号等导致的提前跳页和大片留白。\n- 优化详情页加载、刷新与简介显示，定时任务入口统一放到「更多」菜单。\n\n[完整更新记录](https://github.com/Rimchars/legado/blob/archive-v3-3.26.09242230/docs/releases/2026-09-24-v15.md)\n",
+        "publishedAt": "2026-12-31T16:05:16Z",
+        "createdAt": "2026-12-31T16:03:08Z",
+        "body": "# 阅读 Archive 第十六版\n\n版本：`3.26.12311120` · `arm64-v8a`\n\n- 修复打开含大量图片的书籍简介时，详情页可能因内存不足（OOM）闪退的问题。\n- 优化书架封面和缩略图加载，减少在经典详情页连续滑动长目录时的卡顿。\n- 修复书源、书签或阅读记录较多时，备份和恢复过程中可能出现的内存溢出问题。\n- 修复素材库和高亮规则共用的图片被重复打包，导致备份体积偏大的问题。\n\n[完整更新记录](https://github.com/rimvoid/legado/blob/archive-v3-3.26.12311120/docs/releases/2027-01-01-v16/CHANGELOG.md)",
         "assets": [
           {
-            "name": "legado_app_3.26.09242230_29837670.apk",
-            "size": 43622341,
-            "browserDownloadUrl": "https://github.com/rimvoid/legado/releases/download/archive-v3-3.26.09242230/legado_app_3.26.09242230_29837670.apk"
+            "name": "CHANGELOG.md",
+            "size": 2638,
+            "browserDownloadUrl": "https://github.com/rimvoid/legado/releases/download/archive-v3-3.26.12311120/CHANGELOG.md"
+          },
+          {
+            "name": "legado-arm64-v8a_app_3.26.12311120_29978120.apk",
+            "size": 43809171,
+            "browserDownloadUrl": "https://github.com/rimvoid/legado/releases/download/archive-v3-3.26.12311120/legado-arm64-v8a_app_3.26.12311120_29978120.apk"
+          },
+          {
+            "name": "RELEASE.md",
+            "size": 533,
+            "browserDownloadUrl": "https://github.com/rimvoid/legado/releases/download/archive-v3-3.26.12311120/RELEASE.md"
           },
           {
             "name": "SHA256SUMS.txt",
-            "size": 104,
-            "browserDownloadUrl": "https://github.com/rimvoid/legado/releases/download/archive-v3-3.26.09242230/SHA256SUMS.txt"
+            "size": 114,
+            "browserDownloadUrl": "https://github.com/rimvoid/legado/releases/download/archive-v3-3.26.12311120/SHA256SUMS.txt"
           }
         ]
       },
@@ -281,66 +291,66 @@
       "repo": "Suml-1/Legado_Max",
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
-      "stars": 483,
-      "sourceUpdatedAt": "2026-12-31T07:47:35Z",
+      "stars": 484,
+      "sourceUpdatedAt": "2026-12-31T13:58:35Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.123115",
-        "tagName": "beta-3.26.123115",
+        "name": "legado_app_3.26.123121",
+        "tagName": "beta-3.26.123121",
         "prerelease": true,
-        "publishedAt": "2026-12-31T07:47:36Z",
-        "createdAt": "2026-12-31T07:26:18Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* feat(详情页): 详情页模板管理新增导入、导出与分享功能\n* fix(详情页): HTML 模板简介中书源 @onclick 按钮无法正常显示与点击\n* feat(详情页): HTML 模板作者其他作品支持长按弹出详细信息\n* fix(详情页): 模板导入兼容缺省字段的 JSON 并修代码风格问题\n* style(详情页): 修正 spotless 格式违规\n* feat(详情页): HTML 模板点击来源跳转书源编辑页\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**6** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.123101...10e53db`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.123101...10e53db22ba439d89efd17302a2d238260e68e7b)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### @Suml-1 — 6 个提交\n\n**提交记录**\n\n- [`e34b266`](https://github.com/Suml-1/Legado_Max/commit/e34b26617689b6ebf2ff059eda61ea2c9d084ef7) feat(详情页): 详情页模板管理新增导入、导出与分享功能\n- [`7eeef60`](https://github.com/Suml-1/Legado_Max/commit/7eeef60e3af86b5b9294ad8d9b1c05acbd4389d3) fix(详情页): HTML 模板简介中书源 @onclick 按钮无法正常显示与点击\n- [`a279e7c`](https://github.com/Suml-1/Legado_Max/commit/a279e7c1af13101724482fe11eb17d6cec119906) feat(详情页): HTML 模板作者其他作品支持长按弹出详细信息\n- [`33070f4`](https://github.com/Suml-1/Legado_Max/commit/33070f43ee1a531d3ba1ab69073b19e40859df7a) fix(详情页): 模板导入兼容缺省字段的 JSON 并修代码风格问题\n- [`b340348`](https://github.com/Suml-1/Legado_Max/commit/b340348b07fec2dcbf5f76018677a59012a35c4d) style(详情页): 修正 spotless 格式违规\n- [`10e53db`](https://github.com/Suml-1/Legado_Max/commit/10e53db22ba439d89efd17302a2d238260e68e7b) feat(详情页): HTML 模板点击来源跳转书源编辑页\n\n",
+        "publishedAt": "2026-12-31T13:58:36Z",
+        "createdAt": "2026-12-31T13:28:36Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* fix(详情页): 默认模板纯文本简介行距字距左边距还原重构前观感\n* fix(详情页): 修复网页简介不显示、定时器停摆与装配期数据丢失\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**2** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.123115...fc6bc7a`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.123115...fc6bc7a3b9477ecb237d289133b0c6cc71fd9e84)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### @Suml-1 — 2 个提交\n\n**提交记录**\n\n- [`85e1bb1`](https://github.com/Suml-1/Legado_Max/commit/85e1bb1a20c82ceed96bc460ba9c7ac0ccb1987b) fix(详情页): 默认模板纯文本简介行距字距左边距还原重构前观感\n- [`fc6bc7a`](https://github.com/Suml-1/Legado_Max/commit/fc6bc7a3b9477ecb237d289133b0c6cc71fd9e84) fix(详情页): 修复网页简介不显示、定时器停摆与装配期数据丢失\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.123115_release_arm64-v8a.apk",
-            "size": 24039261,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_beta_3.26.123115_release_arm64-v8a.apk"
+            "name": "legado_beta_3.26.123121_release_arm64-v8a.apk",
+            "size": 24039700,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_beta_3.26.123121_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.123115_release_armeabi-v7a.apk",
-            "size": 23398906,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_beta_3.26.123115_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.26.123121_release_armeabi-v7a.apk",
+            "size": 23399356,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_beta_3.26.123121_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.123115_release_universal.apk",
-            "size": 32054102,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_beta_3.26.123115_release_universal.apk"
+            "name": "legado_beta_3.26.123121_release_universal.apk",
+            "size": 32054556,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_beta_3.26.123121_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.123115_legacy_arm64-v8a.apk",
-            "size": 24039242,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_compat_3.26.123115_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.26.123121_legacy_arm64-v8a.apk",
+            "size": 24039680,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_compat_3.26.123121_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.123115_legacy_armeabi-v7a.apk",
-            "size": 23398895,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_compat_3.26.123115_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.26.123121_legacy_armeabi-v7a.apk",
+            "size": 23399329,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_compat_3.26.123121_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.123115_legacy_universal.apk",
-            "size": 32054092,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_compat_3.26.123115_legacy_universal.apk"
+            "name": "legado_compat_3.26.123121_legacy_universal.apk",
+            "size": 32054527,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_compat_3.26.123121_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.123115_releaseS_arm64-v8a.apk",
-            "size": 24039270,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_plus_3.26.123115_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.26.123121_releaseS_arm64-v8a.apk",
+            "size": 24039710,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_plus_3.26.123121_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.123115_releaseS_armeabi-v7a.apk",
-            "size": 23398923,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_plus_3.26.123115_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.26.123121_releaseS_armeabi-v7a.apk",
+            "size": 23399355,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_plus_3.26.123121_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.123115_releaseS_universal.apk",
-            "size": 32054118,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_plus_3.26.123115_releaseS_universal.apk"
+            "name": "legado_plus_3.26.123121_releaseS_universal.apk",
+            "size": 32054557,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_plus_3.26.123121_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.123115_universal.apk",
-            "size": 71783269,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123115/legado_z_debug_3.26.123115_universal.apk"
+            "name": "legado_z_debug_3.26.123121_universal.apk",
+            "size": 71783741,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_z_debug_3.26.123121_universal.apk"
           }
         ]
       },
@@ -354,7 +364,7 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 424,
+      "stars": 425,
       "sourceUpdatedAt": "2026-12-25T09:26:08Z",
       "githubArchived": false,
       "release": {
@@ -457,7 +467,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 315,
+      "stars": 316,
       "sourceUpdatedAt": "2026-12-30T02:28:07Z",
       "githubArchived": false,
       "release": {
@@ -486,8 +496,8 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 291,
-      "sourceUpdatedAt": "2026-12-31T10:12:00Z",
+      "stars": 293,
+      "sourceUpdatedAt": "2026-12-31T18:25:23Z",
       "githubArchived": false,
       "release": {
         "name": "3.2.13",
@@ -617,7 +627,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 174,
+      "stars": 175,
       "sourceUpdatedAt": "2026-12-31T05:56:57Z",
       "githubArchived": false,
       "release": {
@@ -892,7 +902,7 @@
       "repo": "GEd520/legados",
       "term": "legado-branch-max-cichen",
       "note": "独立仓库，有自己的 APK 发布。",
-      "stars": 110,
+      "stars": 111,
       "sourceUpdatedAt": "2026-11-23T10:47:55Z",
       "githubArchived": false,
       "release": {
@@ -960,8 +970,8 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 46,
-      "sourceUpdatedAt": "2026-12-31T10:19:55Z",
+      "stars": 47,
+      "sourceUpdatedAt": "2026-12-31T17:24:49Z",
       "githubArchived": false,
       "release": {
         "name": "Pre-release 3.26.17-beta.51",
@@ -1372,7 +1382,7 @@
           "name": "legado-backup/legado-cmbok",
           "repo": "legado-backup/legado-cmbok",
           "url": "https://github.com/legado-backup/legado-cmbok",
-          "stars": 5,
+          "stars": 6,
           "updatedAt": "2026-11-02T18:47:28Z"
         }
       ],
