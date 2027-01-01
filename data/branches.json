@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:51:42.292Z",
+  "generatedAt": "2027-01-01T00:46:04.190Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47476,
+      "stars": 47475,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2442,
+      "stars": 2444,
       "sourceUpdatedAt": "2026-12-31T13:03:25Z",
       "githubArchived": false,
       "release": {
@@ -496,71 +496,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 293,
-      "sourceUpdatedAt": "2026-12-31T18:25:23Z",
+      "stars": 294,
+      "sourceUpdatedAt": "2027-01-01T00:05:03Z",
       "githubArchived": false,
       "release": {
-        "name": "3.2.13",
-        "tagName": "v3.2.13",
+        "name": "v3.2.12",
+        "tagName": "v3.2.12",
         "prerelease": false,
-        "publishedAt": "2026-12-31T10:43:07Z",
-        "createdAt": "2026-12-31T10:11:58Z",
-        "body": "### AI、划线与翻译修复\n\n- Android 上选字划线时，页面不再自己跳动。触屏拖动选区把手到页边时也不再自动翻页，跨页的段落可用「选中本段」。\n- 自定义提示词里的 `{text}` 会换成选中的文字；没有选中时换成当前章节或对话的内容。\n- App 书库里的 AI 助手遇到服务没给出步骤时会继续回答或重试一次，不再直接报错。\n- 一章翻译完成后，可以接着翻译其他章节或整本；正在看的页面优先翻译，完成提示也会写明是「本章」。\n- 关闭翻译时，翻页不再做多余的段落分析。\n- 「从链接添加」可以识别更多网页文章。\n\n### AI, highlighting and translation fixes\n\n- On Android, the page no longer jumps while you select text to highlight. Dragging a selection handle to the page edge no longer turns the page; use Select paragraph for text that spans pages.\n- `{text}` in a custom prompt is replaced by the selected text, or by the current chapter or conversation when nothing is selected.\n- The library AI assistant in the App carries on or retries once when the AI service returns no plan, instead of failing.\n- After one chapter is translated you can go on to another chapter or the whole book. The page you are reading is translated first, and a finished chapter is reported as a chapter.\n- Turning pages does less work when translation is off.\n- Add from link recognises more web articles.\n\n已在 Windows 真机、Android 12 真机和网页版上验证。Android 从旧版升级后，书库、进度和设置都保留。自动检查也覆盖了 39 本不同格式的书。AI 部分用模拟服务验证，没有逐家测试 AI 服务商。Mac 安装包已签名公证，Linux 与 iPhone 版没有在实体设备上测试。\n\nVerified on Windows hardware, a physical Android 12 phone and the web. Upgrading on Android keeps the library, progress and settings. AI features were checked against a simulated service, not every provider. The Mac packages are signed and notarised; Linux and iPhone builds were not tested on physical devices.\n",
+        "publishedAt": "2026-12-31T06:59:18Z",
+        "createdAt": "2026-12-31T05:14:15Z",
+        "body": "新增阅读页本章翻译，支持按目录章节边界翻译。章节与整本的缓存、进度和断点状态相互独立。\n\n优化小屏翻译控件的标签换行和长按钮显示。\n\n已完成 Android 候选包回归、章节范围回归、读者反馈回归、格式语料回归和正式包检查。使用本机翻译前需要先下载翻译模型。\n",
         "assets": [
           {
-            "name": "LightRead-3.2.13-1.x86_64.rpm",
-            "size": 23830133,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead-3.2.13-1.x86_64.rpm"
+            "name": "LightRead-3.2.12-1.x86_64.rpm",
+            "size": 23829159,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead-3.2.12-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.2.13-aarch64.rpm",
-            "size": 24093247,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead-3.2.13-aarch64.rpm"
+            "name": "LightRead-3.2.12-aarch64.rpm",
+            "size": 24093001,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead-3.2.12-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.2.13_aarch64.appimage",
-            "size": 99228168,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_aarch64.appimage"
+            "name": "LightRead_3.2.12_aarch64.appimage",
+            "size": 99224072,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.2.13_aarch64.dmg",
-            "size": 40294679,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_aarch64.dmg"
+            "name": "LightRead_3.2.12_aarch64.dmg",
+            "size": 40293012,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.2.13_amd64.AppImage",
+            "name": "LightRead_3.2.12_amd64.AppImage",
             "size": 100833784,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_amd64.AppImage"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.2.13_amd64.deb",
-            "size": 23831224,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_amd64.deb"
+            "name": "LightRead_3.2.12_amd64.deb",
+            "size": 23830278,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_amd64.deb"
           },
           {
-            "name": "LightRead_3.2.13_arm64-installer.exe",
-            "size": 30235322,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_arm64-installer.exe"
+            "name": "LightRead_3.2.12_arm64-installer.exe",
+            "size": 30242643,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.2.13_arm64.deb",
-            "size": 24090648,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_arm64.deb"
+            "name": "LightRead_3.2.12_arm64.deb",
+            "size": 24090938,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_arm64.deb"
           },
           {
-            "name": "LightRead_3.2.13_x64-setup.exe",
-            "size": 33665824,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_x64-setup.exe"
+            "name": "LightRead_3.2.12_x64-setup.exe",
+            "size": 33661407,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.2.13_x64.dmg",
-            "size": 39212813,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/LightRead_3.2.13_x64.dmg"
+            "name": "LightRead_3.2.12_x64.dmg",
+            "size": 39215042,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 961,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.13/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/SHA256SUMS"
           }
         ]
       },
