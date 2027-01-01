@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:46:04.190Z",
+  "generatedAt": "2027-01-01T08:28:44.233Z",
   "branches": [
     {
       "id": "c",
@@ -9,7 +9,7 @@
       "term": "legado-branch-c",
       "pinned": true,
       "note": "站长开发。",
-      "stars": 268,
+      "stars": 269,
       "sourceUpdatedAt": "2026-12-18T04:38:07Z",
       "githubArchived": false,
       "release": {
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47475,
+      "stars": 47480,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,56 +85,56 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 8029,
-      "sourceUpdatedAt": "2026-12-31T13:59:52Z",
+      "stars": 8036,
+      "sourceUpdatedAt": "2027-01-01T05:49:03Z",
       "githubArchived": false,
       "release": {
-        "name": "Pre-release 3.26.35-beta.1",
-        "tagName": "3.26.35-beta.1",
+        "name": "Pre-release 3.26.35-beta.2",
+        "tagName": "3.26.35-beta.2",
         "prerelease": true,
-        "publishedAt": "2026-12-31T13:59:21Z",
-        "createdAt": "2026-12-29T16:20:42Z",
-        "body": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 下载哪个包\n\n- legado-3.26.35-beta.1-core-*.apk：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。\n- legado-3.26.35-beta.1-comic-*.apk：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。\n- 原 full 版用户：产品标记已从 full 改为 comic，应用内更新不会跨包升级，请手动下载一次 comic 包，之后恢复正常更新。\n\n### 更新内容\n\n* chore(release): 更新版本号为 3.26.35-pre (suffix 1)\n* fix(book-source): 修复书源校验超时与进度异常\n* test(reader): 同步外部辞典分支的 ViewModel 行数基线\n* fix(read): 落实外部辞典评审意见（几何降级与 UDF 下沉）\n* fix(read): 同步设置映射单测预期并修外部辞典弹窗细节\n* test: 复用应用依赖装配并分离搜书与换源注册位置\n* feat: 支持单章换源覆盖与原文缓存恢复\n* fix: 隔离换源会话与取消写入并接通单章搜索复用\n* fix(read): 外部辞典直达失效时回退到应用列表\n* feat(read): 支持 ColorDict 协议调用外部辞典\n* feat: 优化平板双栏和阅读转场并统一覆盖页返回行为\n* fix: 恢复搜索暂停与继续并统一会话筛选和续页状态\n* perf: 优化冷启动任务调度与排版预热\n* fix: 隔离未命名设备的备份清理并校验恢复列表\n* feat: 支持 WebDAV 备份保留数量与完整备份列表\n* feat: 换源搜索后台持续、章节匹配与结果体验增强\n* feat: 搜索结果会话后台持续并优化搜索页交互\n* feat(nav): 底部导航图标支持日间/夜间两套配置\n* fix: address PR review on fast scroller, sheet alive, and class preload\n* fix(theme,system-bars): onStart 校准系统深浅色时同步 latestSystemDarkTheme\n* fix(backup): 强化备份恢复边界保护、WebDAV 异常处理与启动恢复稳定性\n* fix(backup): 修复清空恢复资源边界、进度闭合、配置变更错误分类与死代码清理\n* feat(backup): 完善备份恢复全链路（分文件配置、中文清单、恢复预览与策略、WebDAV 预检反馈）\n* perf: eliminate runtime overhead across startup, scroll, and reader\n* fix(ai): prevent scroll-back flash when dragging chat history\n* fix(ai): preserve streaming handoff and report save failures\n* fix(ai): stabilize chat streaming scroll and thinking card\n* fix(ai): stabilize tool confirmation flow and notices\n* fix(toc): 按命中路径剪枝搜索结果\n* (feat) replying indicator\n* (fix) Harden AI chat run state and conversation selection\n* (fix) First frame appearing blank when returning to the reading page\n* (feat) Parallel cocurrent AiChatRunManager\n* test(reader): 补电纸书沿用日夜配色的读取断言\n* fix(ai): tolerate object context_window in model lists\n* test(reader): 更新电纸书配色单测到新契约\n* fix(reader,system-bars): 收口视频退出与 RSS 全屏系统栏归属\n* fix(reader,system-bars): 退出阅读页或切换覆盖层后恢复状态栏图标色与系统栏状态\n* fix(theme): 回滚 SplicedColumnGroup 到 3.26.31 的绘制方式 (#2770)\n* fix(reader): 精简主题刷新转发，满足阅读器 ViewModel 行数限制\n* fix(reader): 修复息屏或后台朗读后跟随系统切换深浅色不完整\n* fix(webdav): 连接测试重新验证服务和目录，避免断连时误报成功\n* test(reader): 验证滑块拖动中断时仅回调一次取消\n* test(audio): 验证暂停换源后章节进度和媒体状态\n* fix(backup): 取消选择目录时清除待执行的备份模式\n* fix(restore): 校验外观配置并汇总未能恢复的项目\n* fix(backup): 备份先暂存并为不支持重命名的目录保留回滚副本\n* fix(webdav): 同批请求共用已生效的目录和账号配置\n* fix(webdav): 初始化时统一使用 books 目录\n* fix(scripts): 修正 UI fork 构建环境回退与路径校验\n* feat(reader): 电纸书模式沿用日间/夜间阅读配色\n* refactor(reader): 将阅读按钮旧 SP 迁移迁入 DataStore 并补齐备份忽略键\n* fix(ui): 修复弹窗不可关闭无障碍动作、限高滚动语义并补齐行为测试\n* fix(read-aloud): 收紧响度平衡接线，处理跨缓冲区残帧和关闭过渡\n* fix(theme): 明确透明窗口的背景清除行为并补充回归测试\n* fix(read): avoid overwriting newer local progress after debounced upload\n* build(scripts): 支持指定 UI fork 构建的 JDK 与 Gradle 目录\n* fix(main): 让 WebDAV 恢复失败提示使用当前配置的资源\n* build: 将 Feature 目录纳入 UI 层 DAO 直连检查\n* fix(build): 本地打包时按需构建 Web 并隔离内置资源\n* fix(web): 修正搜索规则类型和书源字段清理的类型检查\n* fix(reader): 避免按页预览和提交重复跳页\n* fix(reader): 玻璃滑块中断拖动时恢复实际进度和亮度\n* fix(audio): 换源时在事务中替换书籍目录并重建播放会话\n* fix(restore): 校验备份内容并将恢复失败反馈给调用方\n* fix(backup): 按所选目标备份并只在成功后更新时间\n* fix(backup): 校验临时归档并安全替换本地备份\n* feat(read-aloud): 增加可选的播放端人声响度平衡\n* fix(theme): 修复透明主题下滚动时的画面残影\n* test(reader): cover captured function references in slider callbacks\n* fix(read-config): 兼容原版与旧版排版配置导入、补全边界校验并修复恢复刷新时序 (#2736)\n* fix(mimo): use non-stream MP3, shared MimoEndpoints routing, dynamic timeout/retry, and MiMo thinking control (#2704)\n* fix(reader): recreate liquid slider gestures when geometry changes\n* refactor(reader): 将阅读菜单按钮配置迁入 ReadSettings DataStore\n* fix(reader): refresh liquid slider callbacks after brightness mode changes\n* ci(test): Robolectric 改走 Maven Central 镜像，并修正 mochi 0.4.0 的玻璃兼容测试\n* chore(ui-forks): 跟随 mochi 格式化提交，重发布 6e76e36\n* chore(ui-forks): 同步 COUI 17.0.1-alpha1 与 mochi 上游，适配输入框新 API\n* feat(ui): 为通用弹窗、选项表与按钮复选框补充可选配置\n* test(textfield): 测试类改名为 AppTextFieldMiuixStateTest（同时覆盖双向同步）\n* test(textfield): 覆盖 Miuix 密码遮挡与 String↔TextFieldState 双向同步\n* refactor(textfield): 去掉 Miuix 旧重载，密码遮挡改用输出变换\n* feat(textfield): Miuix 引擎改用 TextFieldState 重载\n* chore(deps): 同步 vendored Miuix 到 v0.9.5-rc05\n\n## What's Changed\n* fix(mimo): 优化 MiMo TTS 为非流式 MP3 与 Token Plan 自动路由，补齐 MiMo 文本模型关闭 thinking by @kermond369-nsis in https://github.com/HapeLee/legado-with-MD3/pull/2704\n* fix(read-config): 兼容原版与旧版排版配置导入、补全边界校验并修复恢复刷新时序 by @entr0pia in https://github.com/HapeLee/legado-with-MD3/pull/2736\n* fix(reader): 修复液态玻璃滑块回调与拖拽状态更新 by @Smile-Arc in https://github.com/HapeLee/legado-with-MD3/pull/2732\n* fix(theme): 修复透明主题下滚动时的画面残影 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2744\n* build(scripts): 支持指定 UI fork 构建的 JDK 与 Gradle 目录 by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2755\n* fix: 保护备份与恢复数据，修复有声书换源、阅读滑块和本地 Web 打包 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2750\n* feat(ui): 为通用弹窗、选项表与按钮复选框补充可选配置 by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2752\n* refactor(reader): 将阅读菜单按钮配置迁入 ReadSettings DataStore by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2753\n* fix(theme): 分组容器不再叠加组外框，修复开启「覆盖卡片边框」时上下行边框粘连 by @jinyushengyan in https://github.com/HapeLee/legado-with-MD3/pull/2770\n* fix(reader): 修复息屏或后台朗读后跟随系统切换深浅色不完整 by @lingran7031 in https://github.com/HapeLee/legado-with-MD3/pull/2775\n* fix(ai): 兼容 /v1/models 对象型 context_window 等数值扩展字段 by @HapeLee in https://github.com/HapeLee/legado-with-MD3/pull/2791\n* fix: 修复延迟上传阅读进度后可能覆盖本地最新进度的问题 by @LeaWron in https://github.com/HapeLee/legado-with-MD3/pull/2765\n* feat(reader): 电纸书模式沿用日间/夜间阅读配色 by @jinyushengyan in https://github.com/HapeLee/legado-with-MD3/pull/2771\n* feat(read-aloud): 增加可选的播放端响度平衡，减小切换音色时的音量差异 by @llleeeqi in https://github.com/HapeLee/legado-with-MD3/pull/2747\n* (feat) Ai Chat 允许 后台和并行，chat 界面连续性、一致性和性能优化 by @izumisagirii in https://github.com/HapeLee/legado-with-MD3/pull/2769\n* feat(backup): 完善备份恢复全链路（分文件配置、中文清单、恢复预览与策略、WebDAV 预检反馈） by @coastline-echo in https://github.com/HapeLee/legado-with-MD3/pull/2716\n* fix(reader,system-bars): 退出阅读页或切换覆盖层后恢复状态栏图标色与系统栏状态 by @KianaMei in https://github.com/HapeLee/legado-with-MD3/pull/2776\n* feat(nav): 底部导航图标支持日间/夜间两套配置 by @jinyushengyan in https://github.com/HapeLee/legado-with-MD3/pull/2796\n* fix(toc): 搜索仅展示命中条目及相关分支 by @izumisagirii in https://github.com/HapeLee/legado-with-MD3/pull/2773\n* perf: 消除冷启动、列表滚动与阅读器高频运行时开销（零动效损失） by @5151561 in https://github.com/HapeLee/legado-with-MD3/pull/2794\n* feat: 支持 WebDAV 备份保留数量与完整备份列表 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2797\n* perf: 优化冷启动任务调度与排版预热 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2798\n* feat: 搜索结果会话后台持续并优化搜索页交互 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2799\n* feat: 换源搜索后台持续、章节匹配与结果体验增强 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2801\n* feat: 支持单章换源覆盖与原文缓存恢复 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2803\n* feat: 平滑平板双栏搜索动画与阅读页共享转场 by @130040167 in https://github.com/HapeLee/legado-with-MD3/pull/2800\n* feat(read): 支持 ColorDict 协议调用外部辞典 by @yx-wh in https://github.com/HapeLee/legado-with-MD3/pull/2804\n\n## New Contributors\n* @kermond369-nsis made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2704\n* @LeaWron made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2765\n* @llleeeqi made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2747\n* @130040167 made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2797\n* @yx-wh made their first contribution in https://github.com/HapeLee/legado-with-MD3/pull/2804\n\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.34...3.26.35-beta.1",
+        "publishedAt": "2027-01-01T05:48:31Z",
+        "createdAt": "2027-01-01T05:18:06Z",
+        "body": "**此版本为测试版，会存在不稳定问题。**\n### [发布页](https://t.me/materado)\n### [反馈群组](https://t.me/+Yn1_v5PZqddmMjQ1)\n\n### 下载哪个包\n\n- legado-3.26.35-beta.2-core-*.apk：基础包，不含本地推理运行时；云端 OCR、AI 识图/翻译可用。\n- legado-3.26.35-beta.2-comic-*.apk：漫画增强版，内置本地 OCR、擦字与气泡检测，体积明显更大。\n- 原 full 版用户：产品标记已从 full 改为 comic，应用内更新不会跨包升级，请手动下载一次 comic 包，之后恢复正常更新。\n\n### 更新内容\n\n* fix(navigation): 让封面跟随预测性返回手势并修复书架栏穿透\n* build(deps): 升级低风险依赖并迁移 kotlin.time.Instant\n* build(deps): 升级 Compose 与 Miuix/COUI/Mochi 上游版本\n* fix(navigation): 修复双栏转场重叠导致返回栈重复 key 崩溃\n\n**Full Changelog**: https://github.com/HapeLee/legado-with-MD3/compare/3.26.35-beta.1...3.26.35-beta.2",
         "assets": [
           {
-            "name": "legado-3.26.35-beta.1-comic-arm64-v8a.apk",
-            "size": 74888115,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-comic-arm64-v8a.apk"
+            "name": "legado-3.26.35-beta.2-comic-arm64-v8a.apk",
+            "size": 75081510,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/legado-3.26.35-beta.2-comic-arm64-v8a.apk"
           },
           {
-            "name": "legado-3.26.35-beta.1-comic-armeabi-v7a.apk",
-            "size": 61861402,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-comic-armeabi-v7a.apk"
+            "name": "legado-3.26.35-beta.2-comic-armeabi-v7a.apk",
+            "size": 61956517,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/legado-3.26.35-beta.2-comic-armeabi-v7a.apk"
           },
           {
-            "name": "legado-3.26.35-beta.1-comic-universal.apk",
-            "size": 201360221,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-comic-universal.apk"
+            "name": "legado-3.26.35-beta.2-comic-universal.apk",
+            "size": 202569489,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/legado-3.26.35-beta.2-comic-universal.apk"
           },
           {
-            "name": "legado-3.26.35-beta.1-core-arm64-v8a.apk",
-            "size": 24229591,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-core-arm64-v8a.apk"
+            "name": "legado-3.26.35-beta.2-core-arm64-v8a.apk",
+            "size": 24373976,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/legado-3.26.35-beta.2-core-arm64-v8a.apk"
           },
           {
-            "name": "legado-3.26.35-beta.1-core-armeabi-v7a.apk",
-            "size": 23769399,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-core-armeabi-v7a.apk"
+            "name": "legado-3.26.35-beta.2-core-armeabi-v7a.apk",
+            "size": 23815498,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/legado-3.26.35-beta.2-core-armeabi-v7a.apk"
           },
           {
-            "name": "legado-3.26.35-beta.1-core-universal.apk",
-            "size": 30802145,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/legado-3.26.35-beta.1-core-universal.apk"
+            "name": "legado-3.26.35-beta.2-core-universal.apk",
+            "size": 31962249,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/legado-3.26.35-beta.2-core-universal.apk"
           },
           {
             "name": "mapping-comic.txt",
-            "size": 389712223,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/mapping-comic.txt"
+            "size": 393416871,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/mapping-comic.txt"
           },
           {
             "name": "mapping-core.txt",
-            "size": 383467731,
-            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.1/mapping-core.txt"
+            "size": 386638870,
+            "browserDownloadUrl": "https://github.com/HapeLee/legado-with-MD3/releases/download/3.26.35-beta.2/mapping-core.txt"
           }
         ]
       },
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3389,
+      "stars": 3395,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2444,
+      "stars": 2447,
       "sourceUpdatedAt": "2026-12-31T13:03:25Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 745,
+      "stars": 746,
       "sourceUpdatedAt": "2026-12-31T16:03:38Z",
       "githubArchived": false,
       "release": {
@@ -292,65 +292,65 @@
       "term": "legado-branch-max-sum",
       "note": "独立发版，目前 MAX 家族最活跃的版本。",
       "stars": 484,
-      "sourceUpdatedAt": "2026-12-31T13:58:35Z",
+      "sourceUpdatedAt": "2027-01-01T08:26:58Z",
       "githubArchived": false,
       "release": {
-        "name": "legado_app_3.26.123121",
-        "tagName": "beta-3.26.123121",
+        "name": "legado_app_3.27.010116",
+        "tagName": "beta-3.27.010116",
         "prerelease": true,
-        "publishedAt": "2026-12-31T13:58:36Z",
-        "createdAt": "2026-12-31T13:28:36Z",
-        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* fix(详情页): 默认模板纯文本简介行距字距左边距还原重构前观感\n* fix(详情页): 修复网页简介不显示、定时器停摆与装配期数据丢失\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**2** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.123115...fc6bc7a`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.123115...fc6bc7a3b9477ecb237d289133b0c6cc71fd9e84)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### @Suml-1 — 2 个提交\n\n**提交记录**\n\n- [`85e1bb1`](https://github.com/Suml-1/Legado_Max/commit/85e1bb1a20c82ceed96bc460ba9c7ac0ccb1987b) fix(详情页): 默认模板纯文本简介行距字距左边距还原重构前观感\n- [`fc6bc7a`](https://github.com/Suml-1/Legado_Max/commit/fc6bc7a3b9477ecb237d289133b0c6cc71fd9e84) fix(详情页): 修复网页简介不显示、定时器停摆与装配期数据丢失\n\n",
+        "publishedAt": "2027-01-01T08:26:59Z",
+        "createdAt": "2027-01-01T07:46:11Z",
+        "body": "⚠️ **重要提醒：安装前请务必备份您的数据！**\n\n📦 **APK版本说明：**\n| 版本类型 | 文件名标识 | 说明 |\n|---------|-----------|------|\n| 测试版 | beta | 测试版，包含新功能，专属于max版的安装包 |\n| 兼容版 | compact | 可覆盖原版和lyc版 |\n| 共存版 | plus | 独立安装，与主版本共存 |\n| 调试包 | debug | 独立安装，与其他共存，适用于调试用，无代码混淆，函数名完整，方便抓取崩溃、报错日志定位问题。此版本能正常抓包 |\n\n四个包名都不同，在安卓系统中不同包名视为不同软件，都可以独立存在。\n\n📱 **ABI架构说明：**\n| ABI标识 | 说明 |\n|---------|------|\n| arm64-v8a | 64位ARM设备（推荐，绝大多数现代手机） |\n| armeabi-v7a | 32位ARM设备（老款手机） |\n| universal | 包含所有ABI的通用包（体积较大，兼容所有设备） |\n\n请根据您的设备架构选择对应的APK安装。如果不确定设备架构，请选择 universal 版本。\n\n### 更新内容\n* fix(详情页): 还原默认模板简介区左右边距（纯文本右 8dp、useweb 左右 8dp）\n\n\n### 🤝 本次发布的贡献者\n\n> 本次发布共包含 **0** 个 PR、**2** 个提交、**1** 位贡献者。\n> 对比范围：[`beta-3.26.123121...1cd8eeb`](https://github.com/Suml-1/Legado_Max/compare/beta-3.26.123121...1cd8eeb029381c8fa06a5adb44ae65d0b2f07868)\n\n> 本次发布没有关联到已合并的 PR。\n\n#### 👤 按贡献者查看\n\n##### @Suml-1 — 2 个提交\n\n**提交记录**\n\n- [`6b6229b`](https://github.com/Suml-1/Legado_Max/commit/6b6229b681f7fed2da310106e56649e642f12678) fix(详情页): 修复列表进入详情页网页简介不显示及 HTML 模板增量通知丢失\n- [`1cd8eeb`](https://github.com/Suml-1/Legado_Max/commit/1cd8eeb029381c8fa06a5adb44ae65d0b2f07868) fix(详情页): 还原默认模板简介区左右边距（纯文本右 8dp、useweb 左右 8dp）\n\n",
         "assets": [
           {
-            "name": "legado_beta_3.26.123121_release_arm64-v8a.apk",
-            "size": 24039700,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_beta_3.26.123121_release_arm64-v8a.apk"
+            "name": "legado_beta_3.27.010116_release_arm64-v8a.apk",
+            "size": 24039780,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_beta_3.27.010116_release_arm64-v8a.apk"
           },
           {
-            "name": "legado_beta_3.26.123121_release_armeabi-v7a.apk",
-            "size": 23399356,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_beta_3.26.123121_release_armeabi-v7a.apk"
+            "name": "legado_beta_3.27.010116_release_armeabi-v7a.apk",
+            "size": 23399435,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_beta_3.27.010116_release_armeabi-v7a.apk"
           },
           {
-            "name": "legado_beta_3.26.123121_release_universal.apk",
-            "size": 32054556,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_beta_3.26.123121_release_universal.apk"
+            "name": "legado_beta_3.27.010116_release_universal.apk",
+            "size": 32054629,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_beta_3.27.010116_release_universal.apk"
           },
           {
-            "name": "legado_compat_3.26.123121_legacy_arm64-v8a.apk",
-            "size": 24039680,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_compat_3.26.123121_legacy_arm64-v8a.apk"
+            "name": "legado_compat_3.27.010116_legacy_arm64-v8a.apk",
+            "size": 24039758,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_compat_3.27.010116_legacy_arm64-v8a.apk"
           },
           {
-            "name": "legado_compat_3.26.123121_legacy_armeabi-v7a.apk",
-            "size": 23399329,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_compat_3.26.123121_legacy_armeabi-v7a.apk"
+            "name": "legado_compat_3.27.010116_legacy_armeabi-v7a.apk",
+            "size": 23399407,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_compat_3.27.010116_legacy_armeabi-v7a.apk"
           },
           {
-            "name": "legado_compat_3.26.123121_legacy_universal.apk",
-            "size": 32054527,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_compat_3.26.123121_legacy_universal.apk"
+            "name": "legado_compat_3.27.010116_legacy_universal.apk",
+            "size": 32054613,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_compat_3.27.010116_legacy_universal.apk"
           },
           {
-            "name": "legado_plus_3.26.123121_releaseS_arm64-v8a.apk",
-            "size": 24039710,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_plus_3.26.123121_releaseS_arm64-v8a.apk"
+            "name": "legado_plus_3.27.010116_releaseS_arm64-v8a.apk",
+            "size": 24039779,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_plus_3.27.010116_releaseS_arm64-v8a.apk"
           },
           {
-            "name": "legado_plus_3.26.123121_releaseS_armeabi-v7a.apk",
-            "size": 23399355,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_plus_3.26.123121_releaseS_armeabi-v7a.apk"
+            "name": "legado_plus_3.27.010116_releaseS_armeabi-v7a.apk",
+            "size": 23399437,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_plus_3.27.010116_releaseS_armeabi-v7a.apk"
           },
           {
-            "name": "legado_plus_3.26.123121_releaseS_universal.apk",
-            "size": 32054557,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_plus_3.26.123121_releaseS_universal.apk"
+            "name": "legado_plus_3.27.010116_releaseS_universal.apk",
+            "size": 32054634,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_plus_3.27.010116_releaseS_universal.apk"
           },
           {
-            "name": "legado_z_debug_3.26.123121_universal.apk",
-            "size": 71783741,
-            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.26.123121/legado_z_debug_3.26.123121_universal.apk"
+            "name": "legado_z_debug_3.27.010116_universal.apk",
+            "size": 71783831,
+            "browserDownloadUrl": "https://github.com/Suml-1/Legado_Max/releases/download/beta-3.27.010116/legado_z_debug_3.27.010116_universal.apk"
           }
         ]
       },
@@ -364,66 +364,71 @@
       "tag": "shutiao",
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
-      "stars": 425,
-      "sourceUpdatedAt": "2026-12-25T09:26:08Z",
+      "stars": 426,
+      "sourceUpdatedAt": "2027-01-01T05:06:33Z",
       "githubArchived": false,
       "release": {
-        "name": "3.26.12251710",
-        "tagName": "beta",
-        "prerelease": true,
-        "publishedAt": "2026-12-25T09:26:09Z",
+        "name": "3.27.010112",
+        "tagName": "3.27.010112",
+        "prerelease": false,
+        "publishedAt": "2027-01-01T05:06:33Z",
         "createdAt": "2026-12-25T09:10:34Z",
-        "body": "## 更新日志\n- fix(ohos): 补齐本地 ArkUIViewController 类型声明                         (6a3dec60e)\n- feat(book): 改为外部单本零拷贝试读并统一未入架退出确认                   (136797f62)\n- fix(source): 按设定次数限流并排除排队导致的请求超时                      (01eaf004f)\n- fix(reader): 修正空正文多行标题垂直居中与底部对齐                        (3ea11d52f)\n- feat(book): 改用未入架临时书打开外部文件并统一退出确认                   (5bc927a17)\n- fix(reader): 空正文页标题按内容判空并居中                                (1a3b91ac8)\n- fix(ios): 切换 UIKit 场景生命周期并修复阅读页方向锁定                    (3e7f6caa0)\n- fix(ios): 文件选择改拷贝模式并改用沙盒目录选择器                         (10af1dd77)\n- fix(ui): 按源分类仅展示已有书目的源区块                                  (d67698767)\n- feat(update): 为 iOS 和鸿蒙启用更新检测并提示打开失败                    (5b97ecb44)\n- feat(book): 统一图片解码并按 EPUB 声明提取封面                           (306e1e392)\n- fix(data): 兼容对象形态请求头与规则字段反序列化                          (f6abe78d5)\n- feat(content): 统一正文解析、格式化与阅读排版                            (1d5244b98)\n- build(ios): 统一应用与原生库最低系统版本                                 (2f6abf207)",
+        "body": "## 更新日志\n\n- fix(ohos): 补齐本地 ArkUIViewController 类型声明                         (6a3dec60e)\n- feat(book): 改为外部单本零拷贝试读并统一未入架退出确认                   (136797f62)\n- fix(source): 按设定次数限流并排除排队导致的请求超时                      (01eaf004f)\n- fix(reader): 修正空正文多行标题垂直居中与底部对齐                        (3ea11d52f)\n- feat(book): 改用未入架临时书打开外部文件并统一退出确认                   (5bc927a17)\n- fix(reader): 空正文页标题按内容判空并居中                                (1a3b91ac8)\n- fix(ios): 切换 UIKit 场景生命周期并修复阅读页方向锁定                    (3e7f6caa0)\n- fix(ios): 文件选择改拷贝模式并改用沙盒目录选择器                         (10af1dd77)\n- fix(ui): 按源分类仅展示已有书目的源区块                                  (d67698767)\n- feat(update): 为 iOS 和鸿蒙启用更新检测并提示打开失败                    (5b97ecb44)\n- feat(book): 统一图片解码并按 EPUB 声明提取封面                           (306e1e392)\n- fix(data): 兼容对象形态请求头与规则字段反序列化                          (f6abe78d5)\n- feat(content): 统一正文解析、格式化与阅读排版                            (1d5244b98)\n- build(ios): 统一应用与原生库最低系统版本                                 (2f6abf207)\n- build: 升级 Compose 依赖并修复各端编译与 API 兼容问题                    (4c1e41711)\n- feat(reader): 支持正文内联格式与段落对齐并补齐控制符管线保护             (369f885ce)\n- feat(reader): 正文支持 ruby 注音显示                                     (ba3cfe066)\n- refactor(epub): 统一四端 EPUB 读取入口并清理 epublib 读侧                (a9f22f879)\n- refactor(epub): 原生 EPUB 改走按需加载并下沉解析器                       (b03889db9)\n- chore(android): 重新采集基线 profile                                     (1ca5dd7ea)\n- build(benchmark): 接通基线 profile 采集依赖并修正采集脚本等待断言        (889c99112)\n- perf(startup): 延后 Web 文案初始化并跳过关闭态欢迎页组合                 (96816a6e9)\n- refactor(android): 裁剪位图密度、移除 appcompat 并清理零引用资源         (73c287d19)\n- chore(build): 移除 data 模块多余的 commonMain Room KSP 声明              (7b706a288)\n- refactor(codeview): 改用静态全量补全表并恢复通用成员补全                 (a7a0c57fc)\n- *……还有 31 条提交未显示*\n\n[查看完整提交记录 →](https://github.com/huajideshutiao/legado/compare/1601e76cbafa4dfd75b6b93c04d3a1b8e8b126f1...HEAD)\n",
         "assets": [
           {
             "name": "all.apk",
-            "size": 11373712,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/all.apk"
+            "size": 11373708,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/all.apk"
           },
           {
             "name": "all_releaseA.apk",
-            "size": 11373716,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/all_releaseA.apk"
+            "size": 11373712,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/all_releaseA.apk"
           },
           {
             "name": "arm64.apk",
-            "size": 10568661,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/arm64.apk"
+            "size": 10568657,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/arm64.apk"
           },
           {
             "name": "arm64_releaseA.apk",
-            "size": 10568665,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/arm64_releaseA.apk"
+            "size": 10568661,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/arm64_releaseA.apk"
           },
           {
             "name": "armv7.apk",
-            "size": 10309929,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/armv7.apk"
+            "size": 10309925,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/armv7.apk"
           },
           {
             "name": "armv7_releaseA.apk",
-            "size": 10309933,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/armv7_releaseA.apk"
+            "size": 10309929,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/armv7_releaseA.apk"
           },
           {
             "name": "linux_x64.deb",
-            "size": 88906900,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/linux_x64.deb"
+            "size": 88906610,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/linux_x64.deb"
           },
           {
             "name": "linux_x64.rpm",
-            "size": 88995676,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/linux_x64.rpm"
+            "size": 88995916,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/linux_x64.rpm"
+          },
+          {
+            "name": "macos_arm64.dmg",
+            "size": 103030639,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/macos_arm64.dmg"
           },
           {
             "name": "windows_x64.msi",
-            "size": 101885245,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/windows_x64.msi"
+            "size": 101885241,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/windows_x64.msi"
           },
           {
             "name": "windows_x64_portable.zip",
-            "size": 100782620,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/windows_x64_portable.zip"
+            "size": 100782572,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/windows_x64_portable.zip"
           }
         ]
       },
@@ -496,71 +501,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 294,
-      "sourceUpdatedAt": "2027-01-01T00:05:03Z",
+      "stars": 295,
+      "sourceUpdatedAt": "2027-01-01T01:32:14Z",
       "githubArchived": false,
       "release": {
-        "name": "v3.2.12",
-        "tagName": "v3.2.12",
+        "name": "3.3.1",
+        "tagName": "v3.3.1",
         "prerelease": false,
-        "publishedAt": "2026-12-31T06:59:18Z",
-        "createdAt": "2026-12-31T05:14:15Z",
-        "body": "新增阅读页本章翻译，支持按目录章节边界翻译。章节与整本的缓存、进度和断点状态相互独立。\n\n优化小屏翻译控件的标签换行和长按钮显示。\n\n已完成 Android 候选包回归、章节范围回归、读者反馈回归、格式语料回归和正式包检查。使用本机翻译前需要先下载翻译模型。\n",
+        "publishedAt": "2027-01-01T02:32:04Z",
+        "createdAt": "2027-01-01T01:32:13Z",
+        "body": "手机书库恢复单本「继续阅读」卡片，显示最近阅读的书、作者和进度。轻点「继续」即可回到上次的位置。\n\nWindows 更新时会刷新已有的桌面和开始菜单快捷方式。手动固定到任务栏的图标由 Windows 单独管理。\n\n---\n\nOn phones, the single-book Continue Reading card is back. Tap Resume to pick up your most recent book where you left off.\n\nWindows updates refresh existing desktop and Start menu shortcuts. Windows manages pinned taskbar icons separately.\n",
         "assets": [
           {
-            "name": "LightRead-3.2.12-1.x86_64.rpm",
-            "size": 23829159,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead-3.2.12-1.x86_64.rpm"
+            "name": "LightRead-3.3.1-1.x86_64.rpm",
+            "size": 23834143,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead-3.3.1-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.2.12-aarch64.rpm",
-            "size": 24093001,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead-3.2.12-aarch64.rpm"
+            "name": "LightRead-3.3.1-aarch64.rpm",
+            "size": 24096638,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead-3.3.1-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.2.12_aarch64.appimage",
-            "size": 99224072,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_aarch64.appimage"
+            "name": "LightRead_3.3.1_aarch64.appimage",
+            "size": 99207688,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.2.12_aarch64.dmg",
-            "size": 40293012,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_aarch64.dmg"
+            "name": "LightRead_3.3.1_aarch64.dmg",
+            "size": 40295808,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.2.12_amd64.AppImage",
-            "size": 100833784,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_amd64.AppImage"
+            "name": "LightRead_3.3.1_amd64.AppImage",
+            "size": 100837880,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.2.12_amd64.deb",
-            "size": 23830278,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_amd64.deb"
+            "name": "LightRead_3.3.1_amd64.deb",
+            "size": 23836894,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_amd64.deb"
           },
           {
-            "name": "LightRead_3.2.12_arm64-installer.exe",
-            "size": 30242643,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_arm64-installer.exe"
+            "name": "LightRead_3.3.1_arm64-installer.exe",
+            "size": 30234622,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.2.12_arm64.deb",
-            "size": 24090938,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_arm64.deb"
+            "name": "LightRead_3.3.1_arm64.deb",
+            "size": 24096148,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_arm64.deb"
           },
           {
-            "name": "LightRead_3.2.12_x64-setup.exe",
-            "size": 33661407,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_x64-setup.exe"
+            "name": "LightRead_3.3.1_x64-setup.exe",
+            "size": 33657586,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.2.12_x64.dmg",
-            "size": 39215042,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/LightRead_3.2.12_x64.dmg"
+            "name": "LightRead_3.3.1_x64.dmg",
+            "size": 39213818,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
-            "size": 961,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.2.12/SHA256SUMS"
+            "size": 951,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/SHA256SUMS"
           }
         ]
       },
@@ -770,80 +775,80 @@
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
       "stars": 119,
-      "sourceUpdatedAt": "2026-12-27T06:54:14Z",
+      "sourceUpdatedAt": "2027-01-01T01:50:02Z",
       "githubArchived": false,
       "release": {
-        "name": "NexHub v4.0.0-beta.10",
-        "tagName": "v4.0.0-beta.10",
+        "name": "NexHub v4.0.0-beta.11",
+        "tagName": "v4.0.0-beta.11",
         "prerelease": true,
-        "publishedAt": "2026-12-25T04:55:43Z",
-        "createdAt": "2026-12-25T04:56:44Z",
-        "body": "# NexHub v4.0.0-beta.10（预发布测试版）\n\n> 四合一媒体聚合客户端（动漫 / 漫画 / 小说 / 影视）—— 源即插件 · 共创社区。\n\n---\n\n## 🧪 4.0 的第十个测试版\n\nbeta.10 相对 v4.0.0-beta.9 共 39 个提交，**本版起已合并到主分支**，后续版本从主分支构建。主线仍是**书源兼容**：这一版把选择器、脚本调用顺序、网络 Cookie、登录与导入、正文插图等一批「少数源才踩到」的细节补齐，同时重点修好了**目录解析卡顿**与**JSON 正文图源的图片加载**；阅读器这边小说与漫画新增「跟随系统亮度」，仓库新增《NexHub 与 Legado 功能差异对照》文档。\n\n> - **分支状态**：书源兼容分支已合并进主分支，v4.0.0-beta.10 之后不再单独停留在特性分支。\n> - **兼容性**：无破坏性数据变更，旧源 JSON 无需重新导入；沿用同一签名密钥可直接覆盖安装。\n> - **测试版提醒**：遇到问题请用「设置 → 高级 → 运行日志 → 导出日志文件」反馈，附机型与场景更有助于定位。\n\n> ⚠️ **本应用不内置任何内容源**，首次打开是空的。请先导入至少一个源 JSON 才能看到内容。源由社区共享维护，请自行评估其合规性与内容合法性。\n\n---\n\n## ✨ 本次更新内容\n\n### 📖 小说与漫画阅读\n\n- **跟随系统亮度**：设置里新增「跟随系统亮度」开关（阅读器内嵌设置与全局阅读设置都能开）。开启后直接用系统屏幕亮度（含自动亮度），不再走阅读器独立亮度；默认关闭，行为和以前一致。\n\n### 🚀 目录与详情更快更稳\n\n- **目录不再卡住**：修复目录规则调用 `parentNode()` 直接报错、进详情页卡住的问题；超长页面（几十万字符）也能保留父链上下文，不再出现「取不到父节点」。\n- **章多也能继续滑动**：整页解析结果按元素缓存复用、子节点文本按需计算；目录分批解析，每 8 章或单帧超时就让出界面、等画完一帧再继续。\n- **详情少发一笔请求**：首次打开详情会与目录补抓共用同一笔请求，不再重复抓一遍。\n\n### 🖼 正文与图片\n\n- **JSON 图源正文图片能加载了**：脚本里 `book.setUseReplaceRule(false)` 不再报错；图片地址里带转义斜杠 `\\/` 的也不会再拼成没有域名的地址。\n- **插图解析更准**：跨行插图不再把标签残片漏进正文；插图选项串支持逗号前带空白，同一地址多张图按出现顺序各取选项；重建图片块时不再丢原样选项；卷章空正文不再被误判为解析失败。\n- **正文分页**：渲染回灌的正文会跟随「下一页」链接，并执行整章后处理。\n\n### 🧩 书源兼容与解析（本版大头）\n\n- **选择器**：CSS 的 `:has()` 多段相对选择、逗号分组按文档序去重、`data()` 包含注释、属性选择器比较口径、`:empty`、Java 正则语法；XPath 并集去重与文档序、`text()` 只取直系文本、`last()` 等位置谓词与相对路径谓词、引号内字面量不被改写；JSONPath 缺字段比较、空结果续扫、反向切片等一批细节；根级文本取值回退为整树。\n- **脚本与变量**：`java.put/get` 按脚本调用顺序结算，不再读到「未来值」；推测轮写入会回滚；嵌套脚本变量互不干扰；JS 返回字符串 `\"null\"` / `\"undefined\"` 不再被吞成空串；整章 `@js:` 的 `replaceRegex` 可跨行；`java.url` / `java.headerMap` / `java.initUrl()` 在 URL 求值期与 `bodyJs` 都能用；补齐 `java.lang.System.getProperties` 与 `Properties.compute`。\n- **网络与 Cookie**：重试与 401 / 412 路径也会逐跳保存 Cookie 并按最终地址归属，每次重试重建 Cookie 头；源声明空 UA 保留、空登录头可覆盖、空 Content-Type 视为未声明、嵌套头值按文本序列化；缺省 UA 实时解析；GB18030 响应按四字节解码、GBK 容错解码。\n- **图片与请求头**：`url, {json}` 带空格的图片选项也能识别出 headers / WebView；图片请求头补齐默认 UA / Accept / Accept-Language，视频与音频直链播放同样生效。\n- **登录与发现页**：登录信息按界面默认值自动补齐、行动作重建表单、`upLoginData(null)` 重置、标题脚本读已保存登录值；发现页分类带首尾空格的标题按原文保留为键、无 `::` 的段落只作标题、`infoMap` 写空会报错、发现脚本泄漏的全局变量会被清理。\n- **导入**：支持 `{\"sourceUrls\": [...]}` 订阅包装导入（源库页的导入与可用性探测同样生效）；支持多源码表全量导入、NDJSON 逐行容错、书源库按清单顺序合并并发结果；`ruleBookInfo` 是 JSON 字符串时不再整块覆盖详情规则。\n- **WebView 与交互桥**：交互桥重试按脚本调用顺序结算；`sleep` 等待随桥透传；同参数 WebView 调用分别计键；WebView 预取 POST 的 Content-Type 与渲染请求头快照补齐。\n- **测试**：本版新增 35 个测试文件、共 69 个测试文件有改动（约 8000 行断言）；`dart analyze lib` 0 error。\n\n### 📚 文档\n\n- **新增《NexHub 与 Legado 功能差异对照》**：用户版对比 + 开发者能力对照 + NexHub 更好的部分 + 两边各有取舍，放在仓库 `docs/NEXHUB_VS_LEGADO.md`，README 文档导航已加入口。\n\n---\n\n## ⬆️ 安装与升级\n\n- Android / Windows / Linux / macOS / iOS / 鸿蒙产物发布在同一个预发布 Release 下。\n- 沿用同一签名密钥，可直接覆盖安装。鸿蒙 HAP 不带签名，需自行签名后侧载。\n\n## 📄 已知限制\n\n- 书源解析补齐多为静态对照，真实源站验收仍以实际使用为准。\n- 「跟随系统亮度」开启后阅读器不再单独改亮度，暗光场景请用系统亮度，或关闭该开关。\n\n## 📄 免责声明\n\n- NexHub 不内置任何内容源，所有内容均来自你自行导入的「源」；请在导入前自行确认来源的合法性与安全性，使用产生的风险由用户自行承担。\n\n---\n\n## English\n\n# NexHub v4.0.0-beta.10 (pre-release)\n\n> All-in-one media aggregator (anime / manga / novels / video) — Source-as-Plugin · co-created community.\n\n---\n\n## The tenth 4.0 test build\n\nbeta.10 ships 39 commits since v4.0.0-beta.9 and **is now merged into main**, so later builds come from main. The focus is still **source compatibility**: this round fills in details that only a few sources hit — selectors, script call order, network cookies, login and import, and body illustrations — while fixing **TOC parsing stalls** and **image loading in JSON text sources**. On the reader side, both the novel and manga readers gain \"follow system brightness\", and the repo adds a \"NexHub vs Legado\" feature comparison doc.\n\n> - **Branch status**: the source-compatibility branch is merged into main; from v4.0.0-beta.10 onward the app is no longer kept on a side branch.\n> - **Compatibility**: no breaking data changes; old source JSON needs no re-import; the same signing key applies, so overwrite-install works.\n> - **Beta note**: when reporting, use Settings → Advanced → Runtime Log → Export log file; include your device model and scenario to help pinpoint issues.\n\n> ⚠️ **This app ships with no content sources.** It is empty on first launch. Import at least one source JSON before you can see anything. Sources are shared by the community; assess their compliance and legality yourself.\n\n---\n\n## ✨ What's new\n\n### 📖 Novel and manga reading\n\n- **Follow system brightness**: a new \"Follow system brightness\" switch in settings (available both in the in-reader sheet and in global reading settings). When on, the reader uses the system screen brightness (including auto-brightness) directly instead of its own brightness slider; it is off by default, so behavior is unchanged unless you enable it.\n\n### 🚀 Faster, steadier TOC and details\n\n- **TOC no longer stalls**: fixes TOC rules calling `parentNode()` throwing an error and freezing the detail page; very long pages (hundreds of thousands of characters) keep their ancestor context, so \"parent node unavailable\" no longer happens.\n- **Scrollable even with many chapters**: the parsed page DOM is cached and reused per element, with child text computed lazily; the TOC parses in batches — every 8 chapters or when a frame runs past its budget, it yields so the UI can paint one frame and then continues.\n- **One fewer request for details**: the first detail open shares a single request with the TOC top-up fetch instead of fetching twice.\n\n### 🖼 Body text and images\n\n- **Images now load for JSON text sources**: `book.setUseReplaceRule(false)` in scripts no longer throws; image URLs containing escaped slashes `\\/` are no longer assembled into host-less addresses.\n- **More accurate illustration parsing**: multi-line illustrations no longer leak tag fragments into the text; illustration option strings accept whitespace before the comma; multiple images on the same URL each take their own options in order; rebuilt image blocks keep the raw options; empty bodies in volume chapters are no longer treated as parse failures.\n- **Body pagination**: rendered-fallback bodies follow the \"next page\" link and run whole-chapter post-processing.\n\n### 🧩 Source compatibility and parsing (the bulk of this release)\n\n- **Selectors**: CSS `:has()` multi-step relative selectors, comma groups deduplicated in document order, `data()` including comments, attribute selector comparison rules, `:empty`, Java regex syntax; XPath union deduplication and document order, `text()` taking only direct text, positional predicates like `last()` and relative-path predicates, quoted literals left untouched; JSONPath missing-field comparison, empty-result rescan, reverse slicing and more; root-level text falls back to the whole tree.\n- **Scripts and variables**: `java.put/get` settle in script call order so they no longer read \"future\" values; speculative-round writes are rolled back; nested script variables stay isolated; JS returning the strings `\"null\"` / `\"undefined\"` is no longer swallowed as empty; whole-chapter `@js:` `replaceRegex` can span lines; `java.url` / `java.headerMap` / `java.initUrl()` work during URL evaluation and in `bodyJs`; adds `java.lang.System.getProperties` and `Properties.compute`.\n- **Network and cookies**: retry and 401 / 412 paths also store cookies hop by hop and attribute them to the final URL, rebuilding the Cookie header on each retry; an empty source-declared UA is kept, empty login headers can override, an empty Content-Type counts as undeclared, nested header values serialize as text; the default UA is resolved live; GB18030 responses decode the four-byte range and GBK decodes leniently.\n- **Images and request headers**: image options like `url, {json}` with whitespace are recognized for headers / WebView too; image request headers now include the default UA / Accept / Accept-Language, which also applies to direct video and audio playback.\n- **Login and discovery**: login info is auto-filled from UI defaults, row actions rebuild the form, `upLoginData(null)` resets, title scripts read saved login values; discovery categories keep titles with leading/trailing spaces verbatim as keys, segments without `::` are title-only, writing empty into `infoMap` throws, and globals leaked by discovery scripts are cleaned up.\n- **Import**: supports `{\"sourceUrls\": [...]}` subscription-wrapper import (also in the source library page's import and availability probe); supports full multi-source XML import, line-by-line tolerant NDJSON, and merging concurrent results in manifest order; a `ruleBookInfo` that is a JSON string no longer overwrites the whole detail rule.\n- **WebView and interaction bridge**: bridge retries settle in script call order; `sleep` waits pass through the bridge; identical WebView calls are keyed separately; POST Content-Type and the rendered request-header snapshot for WebView prefetch are filled in.\n- **Tests**: 35 new test files and 69 test files changed in total (around 8,000 lines of assertions); `dart analyze lib` reports 0 errors.\n\n### 📚 Docs\n\n- **New \"NexHub vs Legado\" feature comparison**: a user-side comparison, a developer capability table, what NexHub does better, and where each side trades off — at `docs/NEXHUB_VS_LEGADO.md`, linked from the README docs navigation.\n\n---\n\n## ⬆️ Install & upgrade\n\n- Android / Windows / Linux / macOS / iOS / HarmonyOS artifacts ship in the same pre-release.\n- The same signing key applies, so overwrite-install works. The HarmonyOS HAP remains unsigned and must be signed before sideloading.\n\n## 📄 Known limitations\n\n- Most parsing fixes come from static comparison; real-source acceptance still depends on actual use.\n- With \"Follow system brightness\" on, the reader no longer adjusts brightness itself — use the system brightness in dark rooms, or turn the switch off.\n\n## 📄 Disclaimer\n\n- NexHub ships no content sources. Everything comes from sources you import yourself; verify each source's legality and safety before use. You bear the risk of using them.\n",
+        "publishedAt": "2027-01-01T02:05:53Z",
+        "createdAt": "2027-01-01T01:49:41Z",
+        "body": "# NexHub v4.0.0-beta.11（预发布测试版）\n\n> 四合一媒体聚合客户端（动漫 / 漫画 / 小说 / 影视）—— 源即插件 · 共创社区。\n\n---\n\n## 🎊 新年快乐 2027\n\n新年快乐！不知不觉又和大家跨了一年。2026 年我们一直在改书源、阅读器、播放器和界面，也收到很多你们亲手敲下的反馈——谢谢你们愿意较真，也谢谢你们一直没走。2027 年希望 NexHub 能让你少等一会儿、多点开几章；也祝你看的故事都有好结局，追的番都不断更。新的一年，继续一起折腾。\n\n---\n\n## 🧪 4.0 的第十一个测试版（2027 年第一版）\n\nbeta.11 相对 v4.0.0-beta.10 共 68 个提交，主线是**界面整体升级到 Material 3 Expressive**（药丸与圆角、分段卡片、弹簧动效；主页改成可自定义小组件，新增悬浮底栏）；外观新增**界面外壳样式**（实色 / 毛玻璃 / 液态玻璃）与**背景样式**（纯色 / 流动 / 自定义背景图），顶栏毛玻璃可调；**翻译管线**大升级；播放器横竖屏与横屏弹层优化；桌面端支持**自定义快捷键**；并修好源公告「以后再不显示」重启后仍弹出、老设备视频强制横屏等一批问题。\n\n> - **兼容性**：无破坏性数据变更，旧源 JSON 无需重新导入；设置项做兼容迁移（旧存档自动适配新默认）；沿用同一签名密钥可直接覆盖安装。\n> - **测试版提醒**：遇到问题请用「设置 → 高级 → 运行日志 → 导出日志文件」反馈，附机型与场景更有助于定位。\n\n> ⚠️ **本应用不内置任何内容源**，首次打开是空的。请先导入至少一个源 JSON 才能看到内容。源由社区共享维护，请自行评估其合规性与内容合法性。\n\n---\n\n## ✨ 本次更新内容\n\n### 🎨 界面升级：Material 3 Expressive\n\n- **整体观感焕新**：主题解析与场景作用域、共享组件统一为 Expressive 造型（药丸筛选芯片、圆角卡片、列表、弹层、输入框），设置页分段折叠与弹簧过渡动效。\n- **主页可自定义**：主页改为可开关、可拖动排序的小组件——最近阅读、总览、活跃天数、平均节奏、阅读趋势、工具栏等，按你的习惯拼装；统计三个模块叠加展示，工具栏重新设计。\n- **悬浮底栏（可选）**：外观 → 基础外观新增「悬浮底栏」开关，底栏以圆角胶囊浮在内容上方，向下滚动收起、向上回弹，回顶 / 切页签自动弹出；默认关闭。\n- **各页面同步换装**：设置主页与子页、阅读器与播放页弹层、RSS / 媒体服务器 / 引导页控件、在线浏览入口统一 Expressive 风格；主页、详情、源管理页签保留熟悉的样式，在线浏览页签改下划线样式，主页与源管理页签并入顶栏毛玻璃。\n\n### 🪟 外观与个性化\n\n- **界面外壳样式**：实色不透明（默认）/ 毛玻璃（半透明模糊）/ 液态玻璃（折射玻璃，不支持的平台自动回退实色）。\n- **背景样式三选一**：纯色（跟随莫奈取色）、流动（主题色光晕氛围底）、自定义背景图；背景图可调压暗、模糊，并可「取色」用背景图生成主题色（优先于系统莫奈）。\n- **毛玻璃细调**：底栏 / 侧栏的模糊强度与不透明度；顶栏常显开关、不透明度、独立模糊强度（0–40）都可单独调，实色档位下调整顶栏会自动切到毛玻璃。\n- **顶栏真实模糊**：去掉装饰色雾，内容滚动经过顶栏时真实模糊穿透；设置页等推入页面也正常显示背景图。\n\n### 🌐 翻译管线升级\n\n- **更省更稳**：提示词前缀缓存排布（跨批恒定的系统提示 + 稳定度排序的请求内容）；Token 预算裁剪、分块双上限保护、纯符号段直通。\n- **更懂全书**：预扫描拆出全书概览 / 章节摘要 / 文风指南；术语补齐读音 / 性别 / 类型并过滤临时词与误判；日文注音（ruby）提示与回写清理；章节标题单独翻译。\n- **更准更耐错**：精译草稿去重、邻段重复拦截、审校二分恢复、修订引号护栏、本地审查词边界匹配；请求容错支持更细的限流信号，修复熔断后仍多打一次、译文附录中文漏出等问题。\n\n### 🎬 视频播放器\n\n- **跟随视频自动横竖屏修好**：老设备旧存档里的「锁定横屏」会自动迁移为跟随视频；等视频真正到手再决定方向，没拿到尺寸前先以横屏展示；修复鸿蒙横屏方向下发与通道偶发无响应。\n- **横屏弹层改右侧滑出**：倍速改成控制栏上方竖向直选列表并带展开动画；字幕 / 弹幕设置面板标题随内容滚动；选集改列表样式，线路用横向标签切换。\n- **细节**：缓冲转圈与中央播放按钮同心对齐；底部面板可抓住短横条上下拖动调高度并记住。\n\n### 📖 小说与漫画阅读\n\n- **面板高度可拖**：阅读器设置面板顶部新增短横条，上下拖动调整高度，按界面分别记忆。\n- **阅读器控件换新**：弹层、选择芯片、按钮随 M3E 换装；章节列表滑动改为弹簧回弹并固定动作按钮尺寸。\n- **快捷键（桌面端）**：设置 → 播放与阅读 → 快捷键，可给播放器（7 项）、漫画（10 项）、小说（5 项，新增键盘翻页 / 切章 / 显隐菜单）自定义按键，支持录制、冲突检测与一键恢复默认。\n\n### 🔍 搜索、列表与详情页\n\n- **搜索页更顺手**：源选择改为分类旁的下拉弹层，分类行可横向滚动；新增「搜索条件显示」设置（跟随滑动 / 自动隐显——自动隐显时向下滚动收起、向上滚动显现）。\n- **尺寸统一**：列表页移除限宽改为撑满视口；封面尺寸统一并按该行最高标题行数占位；搜索框改为填充药丸形，与并排按钮尺寸一致。\n- **详情页**：元信息与标签组前展示类别名称并对齐胶囊。\n- **小修**：修复全局 RSS 订阅页顶部多余空白、主页统计卡手机端贴边、顶栏压住设置页首项、云同步设置页缺失提供栏导入等。\n\n### 🧩 源管理与源公告\n\n- **源管理列表不卡了**：改为行级精确订阅 + 分组卡分段按需创建，只重建发生变化的那一行；切开关那一帧从约 221ms 降到约 6.5ms，进页面构建行数从 100 行降到约 11 行（100 源实测）。\n- **低配分组卡**：底色块内缩到卡片宽度，恢复左右边界。\n- **源公告**：修复「以后再不显示」重启后又弹出；说明口径改为进入 / 切换源时弹窗展示（同一会话只弹一次；选「以后再不显示」按源 + 更新时间持久跳过，源更新后重新提醒）。\n\n### 🛠 其它\n\n- 新增 19 个测试文件、共 31 个测试文件有改动；`dart analyze lib` 0 error。\n- 补齐 Windows 预编译媒体库归档与补丁脚本；鸿蒙补丁包同步最新依赖版本。\n- 修复界面迭代中误入共享代码的鸿蒙专属画中画参数，官方 SDK 构建恢复通过。\n\n---\n\n## ⬆️ 安装与升级\n\n- Android / Windows / Linux / macOS / iOS / 鸿蒙产物发布在同一个预发布 Release 下。\n- 沿用同一签名密钥，可直接覆盖安装。鸿蒙 HAP 不带签名，需自行签名后侧载。\n\n## 📄 已知限制\n\n- 部分界面动效（弹簧过渡、液态玻璃、滚动隐显）与背景图效果在低性能设备上可能有额外开销，可按需在设置里关闭或改回实色 / 纯色。\n- 「自动隐显」的搜索条件在列表快速滚动时可能出现轻微卡顿，可在设置里改回「跟随滑动」。\n\n## 📄 免责声明\n\n- NexHub 不内置任何内容源，所有内容均来自你自行导入的「源」；请在导入前自行确认来源的合法性与安全性，使用产生的风险由用户自行承担。\n\n---\n\n## English\n\n# NexHub v4.0.0-beta.11 (pre-release)\n\n> All-in-one media aggregator (anime / manga / novels / video) — Source-as-Plugin · co-created community.\n\n---\n\n## 🎊 Happy New Year 2027\n\nHappy New Year! Another year has slipped by with all of you. Through 2026 we kept reworking sources, readers, the player and the interface — and so many of you took the time to test, report and push us to care about the details. Thank you for sticking around. In 2027 we hope NexHub gets out of your way a little more so you can get to the next chapter sooner; and may the stories you follow all get the endings they deserve, with no shows going on hiatus. Here's to another year of tinkering together.\n\n---\n\n## The eleventh 4.0 test build (the first build of 2027)\n\nbeta.11 ships 68 commits since v4.0.0-beta.10. The headline is a **full Material 3 Expressive UI upgrade** (pill and rounded shapes, segmented cards, spring motion; the home page becomes customizable widgets, plus an optional floating bottom bar). Appearance gains a **shell style** (solid / frosted glass / liquid glass) and **background styles** (solid / flowing / custom image), with adjustable top-bar glass; the **translation pipeline** gets a major upgrade; the player improves landscape orientation and landscape panels; desktop gains **custom keyboard shortcuts**; and fixes land for source announcements re-appearing after \"don't show again\" and old devices stuck in landscape.\n\n> - **Compatibility**: no breaking data changes; old source JSON needs no re-import; settings are migrated automatically (old saves adapt to new defaults); the same signing key applies, so overwrite-install works.\n> - **Beta note**: when reporting, use Settings → Advanced → Runtime Log → Export log file; include your device model and scenario to help pinpoint issues.\n\n> ⚠️ **This app ships with no content sources.** It is empty on first launch. Import at least one source JSON before you can see anything. Sources are shared by the community; assess their compliance and legality yourself.\n\n---\n\n## ✨ What's new\n\n### 🎨 UI upgrade: Material 3 Expressive\n\n- **A fresh look**: a scene-aware Expressive theme and shared components (pill filter chips, rounded cards, lists, sheets, inputs), with segmented settings cards and spring transitions.\n- **Customizable home page**: the home page is rebuilt from widgets you can toggle and reorder — recent reading, overview, active days, reading pace, reading trend and tools — with three stats modules stacked and a redesigned toolbar.\n- **Optional floating bottom bar**: a new \"Floating bottom bar\" switch under Appearance → Basic appearance puts the bar in a rounded capsule above the content; it tucks away as you scroll down, springs back as you scroll up, and returns at the top or when switching tabs. Off by default.\n- **Consistent across pages**: settings and sub-pages, reader and player sheets, RSS / media server / onboarding controls and browse entries all adopt the Expressive style; home, detail and source-manager tabs keep their familiar look, the online-list tab gets an underline style, and home and source-manager tabs join the frosted top bar.\n\n### 🪟 Appearance and personalization\n\n- **Shell style**: solid (default) / frosted glass (translucent blur) / liquid glass (refractive glass, falling back to solid where unsupported).\n- **Background styles**: solid (follows Material You color), flowing (theme-color ambient glow) or a custom image; the image supports dimming, blur and \"extract color\" to seed the theme color ahead of Material You.\n- **Fine glass tuning**: blur strength and opacity for the bottom / side bars; the top bar gets an always-on switch, its own opacity and its own blur strength (0–40); adjusting the top bar in solid mode switches it to frosted automatically.\n- **Real top-bar blur**: the decorative tint is gone and content blurs through the top bar as it scrolls beneath; pushed pages such as Settings also show the background image.\n\n### 🌐 Translation pipeline upgrade\n\n- **Cheaper and steadier**: prompt prefix caching (a constant system prompt plus stability-ordered request content); token budget trimming, dual caps per chunk and pass-through for symbol-only segments.\n- **Better whole-book understanding**: pre-scan splits out a book overview, chapter digests and a style guide; glossary entries gain reading / gender / type, with temporary terms and false positives filtered; Japanese ruby hints are injected and cleaned afterwards; chapter titles are translated separately.\n- **More accurate and resilient**: refined-draft dedupe, adjacent-paragraph repetition guard, binary-search recovery for review failures, revision quote guard, local review word-boundary matching; request error handling understands richer rate-limit signals and fixes double calls after a circuit breaker opens and missing Chinese translation appendices on export.\n\n### 🎬 Video player\n\n- **Follow-video orientation fixed**: old saves that stored \"lock landscape\" migrate to follow-video automatically; orientation is decided only once the video is really ready, showing landscape first while the size is unknown; HarmonyOS landscape orientation dispatch and occasional channel timeouts are fixed.\n- **Landscape panels slide in from the right**: speed opens as a vertical list above the control bar with an expand animation; subtitle / danmaku settings headers scroll with the content; episode selection becomes a list with horizontally scrolling source tabs.\n- **Details**: the buffering spinner is concentric with the center play button; bottom sheets can be dragged taller or shorter via a short handle and remember the height.\n\n### 📖 Novel and manga reading\n\n- **Draggable sheet height**: reader setting sheets gain a short drag handle at the top; drag up or down to resize, remembered per screen.\n- **Refreshed reader controls**: sheets, chips and buttons follow the Expressive style; chapter-list scrolling uses spring bounce and action buttons keep a fixed size.\n- **Shortcuts (desktop)**: Settings → Playback & Reading → Shortcuts lets you customize player (7 actions), manga (10) and novel (5, with new keyboard page-turn / chapter / menu keys) bindings, with recording, conflict detection and per-item or full reset.\n\n### 🔍 Search, lists and detail pages\n\n- **Smoother search page**: source selection becomes a dropdown next to categories, and the category row scrolls horizontally; a new \"Search condition display\" setting switches between following scroll and auto-hide/show (collapses on scroll down, reveals on scroll up).\n- **Consistent sizing**: the list page drops its width cap and fills the viewport; covers share one size and reserve the row's tallest title; the search box becomes a filled pill matching adjacent buttons.\n- **Detail page**: metadata and tag groups show category labels and align with pills.\n- **Small fixes**: extra gap at the top of the global RSS page, the home stats card touching phone edges, the top bar covering the first settings item, and the missing provider import on the cloud-sync settings page.\n\n### 🧩 Source manager and source announcements\n\n- **No more lag in the source manager**: per-row subscriptions plus lazily built group segments mean only the row that changed rebuilds; the toggle frame drops from about 221 ms to about 6.5 ms and the first-page build drops from 100 rows to about 11 (measured with 100 sources).\n- **Low-spec group cards**: the background slab is inset to the card width, restoring side margins.\n- **Source announcements**: \"Don't show again\" no longer re-appears after a restart; the documented behavior is a pop-up when entering or switching to a source (once per session; \"Don't show again\" skips persistently per source + updated time, and an updated source reminds again).\n\n### 🛠 Other\n\n- 19 new test files, 31 test files changed in total; `dart analyze lib` reports 0 errors.\n- Windows prebuilt media-library archives and patch scripts are added; HarmonyOS patch packages are synced to the latest dependency versions.\n- A HarmonyOS-only PiP argument that slipped into shared code during the UI iteration is reverted, restoring official-SDK builds.\n\n---\n\n## ⬆️ Install & upgrade\n\n- Android / Windows / Linux / macOS / iOS / HarmonyOS artifacts ship in the same pre-release.\n- The same signing key applies, so overwrite-install works. The HarmonyOS HAP remains unsigned and must be signed before sideloading.\n\n## 📄 Known limitations\n\n- Some visual effects (spring transitions, liquid glass, scroll hide/show) and background images may cost extra on low-end devices; turn them off or switch back to solid / plain color anytime in Settings.\n- The auto-hide search conditions may feel slightly janky when scrolling results fast; switch back to \"follow scroll\" in Settings.\n\n## 📄 Disclaimer\n\n- NexHub ships no content sources. Everything comes from sources you import yourself; verify each source's legality and safety before use. You bear the risk of using them.\n",
         "assets": [
           {
             "name": "app-arm64-v8a-release.apk",
-            "size": 89752718,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/app-arm64-v8a-release.apk"
+            "size": 90147182,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/app-arm64-v8a-release.apk"
           },
           {
             "name": "app-armeabi-v7a-release.apk",
-            "size": 86391326,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/app-armeabi-v7a-release.apk"
+            "size": 86867710,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/app-armeabi-v7a-release.apk"
           },
           {
             "name": "app-release.apk",
-            "size": 220097078,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/app-release.apk"
+            "size": 221359894,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/app-release.apk"
           },
           {
             "name": "app-x86_64-release.apk",
-            "size": 95724500,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/app-x86_64-release.apk"
+            "size": 96118960,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/app-x86_64-release.apk"
           },
           {
             "name": "NexHub-ios.ipa",
-            "size": 44479551,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-ios.ipa"
+            "size": 44708608,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-ios.ipa"
           },
           {
             "name": "NexHub-linux-x64.AppImage",
-            "size": 131373560,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-linux-x64.AppImage"
+            "size": 131557880,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-linux-x64.AppImage"
           },
           {
             "name": "NexHub-linux-x64.deb",
-            "size": 30551356,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-linux-x64.deb"
+            "size": 30704156,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-linux-x64.deb"
           },
           {
             "name": "NexHub-linux-x64.tar.gz",
-            "size": 38038511,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-linux-x64.tar.gz"
+            "size": 38247230,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-linux-x64.tar.gz"
           },
           {
             "name": "NexHub-macos.dmg",
-            "size": 86239712,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-macos.dmg"
+            "size": 86837863,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-macos.dmg"
           },
           {
             "name": "NexHub-macos.zip",
-            "size": 76348013,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-macos.zip"
+            "size": 76792898,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-macos.zip"
           },
           {
             "name": "NexHub-ohos-arm64-unsigned.hap",
-            "size": 109696283,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-ohos-arm64-unsigned.hap"
+            "size": 110173486,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-ohos-arm64-unsigned.hap"
           },
           {
-            "name": "NexHub-setup-4.0.0-beta.10.exe",
-            "size": 49705286,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-setup-4.0.0-beta.10.exe"
+            "name": "NexHub-setup-4.0.0-beta.11.exe",
+            "size": 49853442,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-setup-4.0.0-beta.11.exe"
           },
           {
             "name": "NexHub-windows-x64.zip",
-            "size": 68096670,
-            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.10/NexHub-windows-x64.zip"
+            "size": 68322722,
+            "browserDownloadUrl": "https://github.com/nexhub-app/NexHub/releases/download/v4.0.0-beta.11/NexHub-windows-x64.zip"
           }
         ]
       },
@@ -970,36 +975,36 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 47,
-      "sourceUpdatedAt": "2026-12-31T17:24:49Z",
+      "stars": 48,
+      "sourceUpdatedAt": "2027-01-01T04:38:32Z",
       "githubArchived": false,
       "release": {
-        "name": "Pre-release 3.26.17-beta.51",
-        "tagName": "3.26.17-beta.51",
-        "prerelease": true,
-        "publishedAt": "2026-12-30T12:04:20Z",
-        "createdAt": "2026-12-30T11:07:17Z",
-        "body": "**此版本为测试版，会存在不稳定问题。**\n\n# 更新日志\n\n墨本阅读——开源阅读 legado 的墨水屏增强发行版：同一本书，两种读法。\n\n## 3.26.17-beta（预发布）\n\n本次更新：阅读排版设置全新改版，新增高亮规则管理页与目录页缓存入口；底部操作栏按钮统一为图标加文字；启动速度与返回书架明显提速；修复下拉书签误触发、锁屏壁纸旋转、注释浮层过宽等问题。\n\n### 新增\n\n* 阅读排版设置全新改版：点「排版」直接打开设置弹框，按正文 / 标题 / 页眉 / 页脚分区页签管理；设置项按窗口宽度自适应排布，手机窄屏自动改为标签在上、控件在下，不再挤作一行\n* 排版数值项（字号、缩进、行距、段距、边距等）改用步进控件：左右按钮单档增减，点数值可直接键入并提示可填范围，不再拖动滑条\n* 字体、字重改分段选择：正文支持系统默认 / 衬线 / 等宽 / 自定义，标题等区域支持「跟随正文」；自定义字体名直接显示在格内\n* 新增高亮规则管理页：在墨水屏阅读设置里直接查看、开关、排序高亮规则，不用再回完整模式\n* 目录页新增「缓存」入口：顶栏一键打开缓存面板，自当前阅读章起向后缓存；缓存面板避让顶栏与底部操作栏\n* 底部操作栏动作按钮统一为图标加文字竖排，文字标签可在设置里开关\n* 书架调整面板支持上下滑动整页翻页，与底部箭头按钮同口径\n\n### 优化\n\n* 启动性能优化：打开应用更快进入书架，封面加载不再反复刷新（真机实测冷启动约 1.34s → 1.17s）\n* 返回书架更流畅，不再卡顿\n\n### 修复\n\n* 下拉添加书签的折角左尖点探出一条毛刺的问题\n* 隐藏状态栏时，从屏幕顶缘下拉会误触发添加书签的问题（该手势归还系统状态栏）\n* 翻页、滚动时按钮误闪按压反色的问题\n* 页内注释浮层过宽的问题：宽度随内容收窄、贴着链接展示，不再整条横贯屏幕\n* 段落评论弹窗不跟随阅读弹窗高度设置的问题\n* 锁屏壁纸在 180° 旋转固件上方向不对的问题\n* 边距调整弹框页签下划线未贯通到面板边缘的问题",
+        "name": "Release 3.27.1",
+        "tagName": "3.27.1",
+        "prerelease": false,
+        "publishedAt": "2027-01-01T04:38:31Z",
+        "createdAt": "2027-01-01T04:13:18Z",
+        "body": "# 更新日志\n\n墨本阅读——开源阅读 legado 的墨水屏增强发行版：同一本书，两种读法。\n\n## 3.27.1\n\n墨本阅读新版本，为墨水屏设备带来一套专属阅读模式：黑白界面干净利落、刷新少翻页快，音量键、实体翻页键、水波纹动画怎么翻都顺手。\n与功能完整的 MD3 界面双模式并存，数据实时互通，同一本书想怎么读都行。\n\n### 为墨水屏而定制的阅读\n\n* 轻量的书架 / 搜索 / 阅读单界面，黑白主题跟随系统深浅色，页面稳定少刷新\n* 排版完全自定义：字号、缩进、行距、字体、字重、页眉页脚、简繁转换，改动实时预览；手机窄屏自动适配\n* 划线、想法、书签、笔记成套：长按即划、跨页续选、笔记导出 Markdown；脚注注释原地浮层，阅读位置不动\n* 高亮规则按黑白灰如实呈现，规则的新建与调整在墨水屏内即可完成\n* 音量键、实体翻页键、滚轮与自定义按键、掌阅水波纹翻页动画，翻页方式全适配；点击区域九宫格自定义\n* 自动翻页按页面内容量调节等待，追更新章目录自动跟上，断网恢复后自动重试加载\n\n### 书架一目了然\n\n* 分组管理、封面拼贴卡片、筛选器自选排序，浏览位置自动记忆\n* 封面显示阅读进度与未读角标；无封面书籍自动生成竖排书卷式文字封面\n* 大字标题即筛选入口，搜索常驻右上角；掌阅机型息屏后锁屏自动展示在读的书\n\n### 数据与同步\n\n* WebDAV 云端备份恢复、阅读进度自动同步，换设备接着读；多设备共用备份互不覆盖\n* 换源、书源登录、章节购买在墨水屏内直达；多源搜索省电，选中即回\n* 字体设置、备份恢复等常用设置独立成页，不必切换模式\n\n### 完整模式（MD3 全功能）\n\n* 书源管理、导入导出、Web 服务等管理能力集中于此\n* 同步上游 legado 大批更新：隐私模式、朗读多角色配音、听书悬浮胶囊、主题管理、EPUB / MOBI 与漫画增强等\n\n### 温馨提醒\n\n* 本应用只是转码工具，不提供内容；书源需自行导入，可使用 legado 生态的书源资源\n* 更新前建议先做好备份，以免数据丢失\n\n### 致谢\n\n* [legado 开源阅读](https://github.com/gedoor/legado)\n* [legado-with-MD3](https://github.com/HapeLee/legado-with-MD3)",
         "assets": [
           {
             "name": "mapping-core.txt",
-            "size": 396650462,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.51/mapping-core.txt"
+            "size": 397357996,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.27.1/mapping-core.txt"
           },
           {
-            "name": "moben-3.26.17-beta.51-core-arm64-v8a.apk",
-            "size": 24407687,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.51/moben-3.26.17-beta.51-core-arm64-v8a.apk"
+            "name": "moben-3.27.1-core-arm64-v8a.apk",
+            "size": 24425368,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.27.1/moben-3.27.1-core-arm64-v8a.apk"
           },
           {
-            "name": "moben-3.26.17-beta.51-core-armeabi-v7a.apk",
-            "size": 23947509,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.51/moben-3.26.17-beta.51-core-armeabi-v7a.apk"
+            "name": "moben-3.27.1-core-armeabi-v7a.apk",
+            "size": 23965190,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.27.1/moben-3.27.1-core-armeabi-v7a.apk"
           },
           {
-            "name": "moben-3.26.17-beta.51-core-universal.apk",
-            "size": 30980232,
-            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.26.17-beta.51/moben-3.26.17-beta.51-core-universal.apk"
+            "name": "moben-3.27.1-core-universal.apk",
+            "size": 30997911,
+            "browserDownloadUrl": "https://github.com/Mupceet/EssentialReader/releases/download/3.27.1/moben-3.27.1-core-universal.apk"
           }
         ]
       },
