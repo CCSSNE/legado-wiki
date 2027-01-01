@@ -76,9 +76,16 @@
       "upstreamRepo": "Suml-1/Legado_Max",
       "upstreamBranch": "main",
       "backupRepo": "legado-backup/legado-max-sum",
-      "activeBranch": "main",
-      "generation": 1,
-      "retired": [],
+      "activeBranch": "backup/v2-1cd8eeb029381c8fa06a5adb44ae65d0b2f07868",
+      "generation": 2,
+      "retired": [
+        {
+          "branch": "main",
+          "head": "fc6bc7a3b9477ecb237d289133b0c6cc71fd9e84",
+          "retiredAt": "2027-01-01T10:09:04.967Z",
+          "reason": "diverged"
+        }
+      ],
       "status": "active"
     },
     "r": {
@@ -743,14 +750,19 @@
       "repo": "Suml-1/Legado_Max",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-10-05T01:29:40.218Z",
+      "since": "2027-01-01T10:09:06.717Z",
       "backupRepo": "legado-backup/legado-max-sum",
-      "activeBranch": "main",
+      "activeBranch": "backup/v2-1cd8eeb029381c8fa06a5adb44ae65d0b2f07868",
       "events": [
         {
           "at": "2026-10-05T01:29:40.218Z",
           "type": "synced",
           "message": "Suml-1/Legado_Max:main → legado-backup/legado-max-sum:main 已同步"
+        },
+        {
+          "at": "2027-01-01T10:09:06.717Z",
+          "type": "rotated",
+          "message": "历史 diverged：旧分支已保留，legado-backup/legado-max-sum/backup/v2-1cd8eeb029381c8fa06a5adb44ae65d0b2f07868 接收新历史"
         }
       ]
     },
@@ -1612,5 +1624,5 @@
       ]
     }
   },
-  "checkedAt": "2027-01-01T02:05:34.421Z"
+  "checkedAt": "2027-01-01T10:09:42.933Z"
 }
