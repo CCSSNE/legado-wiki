@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:28:44.233Z",
+  "generatedAt": "2027-01-01T17:31:25.013Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47480,
+      "stars": 47482,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 8036,
-      "sourceUpdatedAt": "2027-01-01T05:49:03Z",
+      "stars": 8047,
+      "sourceUpdatedAt": "2027-01-01T17:21:43Z",
       "githubArchived": false,
       "release": {
         "name": "Pre-release 3.26.35-beta.2",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3395,
+      "stars": 3398,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2447,
+      "stars": 2452,
       "sourceUpdatedAt": "2026-12-31T13:03:25Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 746,
+      "stars": 749,
       "sourceUpdatedAt": "2026-12-31T16:03:38Z",
       "githubArchived": false,
       "release": {
@@ -365,70 +365,70 @@
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
       "stars": 426,
-      "sourceUpdatedAt": "2027-01-01T05:06:33Z",
+      "sourceUpdatedAt": "2027-01-01T17:17:44Z",
       "githubArchived": false,
       "release": {
-        "name": "3.27.010112",
-        "tagName": "3.27.010112",
-        "prerelease": false,
-        "publishedAt": "2027-01-01T05:06:33Z",
-        "createdAt": "2026-12-25T09:10:34Z",
-        "body": "## 更新日志\n\n- fix(ohos): 补齐本地 ArkUIViewController 类型声明                         (6a3dec60e)\n- feat(book): 改为外部单本零拷贝试读并统一未入架退出确认                   (136797f62)\n- fix(source): 按设定次数限流并排除排队导致的请求超时                      (01eaf004f)\n- fix(reader): 修正空正文多行标题垂直居中与底部对齐                        (3ea11d52f)\n- feat(book): 改用未入架临时书打开外部文件并统一退出确认                   (5bc927a17)\n- fix(reader): 空正文页标题按内容判空并居中                                (1a3b91ac8)\n- fix(ios): 切换 UIKit 场景生命周期并修复阅读页方向锁定                    (3e7f6caa0)\n- fix(ios): 文件选择改拷贝模式并改用沙盒目录选择器                         (10af1dd77)\n- fix(ui): 按源分类仅展示已有书目的源区块                                  (d67698767)\n- feat(update): 为 iOS 和鸿蒙启用更新检测并提示打开失败                    (5b97ecb44)\n- feat(book): 统一图片解码并按 EPUB 声明提取封面                           (306e1e392)\n- fix(data): 兼容对象形态请求头与规则字段反序列化                          (f6abe78d5)\n- feat(content): 统一正文解析、格式化与阅读排版                            (1d5244b98)\n- build(ios): 统一应用与原生库最低系统版本                                 (2f6abf207)\n- build: 升级 Compose 依赖并修复各端编译与 API 兼容问题                    (4c1e41711)\n- feat(reader): 支持正文内联格式与段落对齐并补齐控制符管线保护             (369f885ce)\n- feat(reader): 正文支持 ruby 注音显示                                     (ba3cfe066)\n- refactor(epub): 统一四端 EPUB 读取入口并清理 epublib 读侧                (a9f22f879)\n- refactor(epub): 原生 EPUB 改走按需加载并下沉解析器                       (b03889db9)\n- chore(android): 重新采集基线 profile                                     (1ca5dd7ea)\n- build(benchmark): 接通基线 profile 采集依赖并修正采集脚本等待断言        (889c99112)\n- perf(startup): 延后 Web 文案初始化并跳过关闭态欢迎页组合                 (96816a6e9)\n- refactor(android): 裁剪位图密度、移除 appcompat 并清理零引用资源         (73c287d19)\n- chore(build): 移除 data 模块多余的 commonMain Room KSP 声明              (7b706a288)\n- refactor(codeview): 改用静态全量补全表并恢复通用成员补全                 (a7a0c57fc)\n- *……还有 31 条提交未显示*\n\n[查看完整提交记录 →](https://github.com/huajideshutiao/legado/compare/1601e76cbafa4dfd75b6b93c04d3a1b8e8b126f1...HEAD)\n",
+        "name": "3.27.01020105",
+        "tagName": "beta",
+        "prerelease": true,
+        "publishedAt": "2027-01-01T17:17:45Z",
+        "createdAt": "2027-01-01T17:05:13Z",
+        "body": "## 更新日志\n- fix(compat): 用 sh 调用上游 gradlew 避免执行位缺失                       (e30721757)",
         "assets": [
           {
             "name": "all.apk",
-            "size": 11373708,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/all.apk"
+            "size": 11470408,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/all.apk"
           },
           {
             "name": "all_releaseA.apk",
-            "size": 11373712,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/all_releaseA.apk"
+            "size": 11470408,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/all_releaseA.apk"
           },
           {
             "name": "arm64.apk",
-            "size": 10568657,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/arm64.apk"
+            "size": 10665357,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/arm64.apk"
           },
           {
             "name": "arm64_releaseA.apk",
-            "size": 10568661,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/arm64_releaseA.apk"
+            "size": 10665357,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/arm64_releaseA.apk"
           },
           {
             "name": "armv7.apk",
-            "size": 10309925,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/armv7.apk"
+            "size": 10406625,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/armv7.apk"
           },
           {
             "name": "armv7_releaseA.apk",
-            "size": 10309929,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/armv7_releaseA.apk"
+            "size": 10406625,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/armv7_releaseA.apk"
           },
           {
             "name": "linux_x64.deb",
-            "size": 88906610,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/linux_x64.deb"
+            "size": 89357794,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/linux_x64.deb"
           },
           {
             "name": "linux_x64.rpm",
-            "size": 88995916,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/linux_x64.rpm"
+            "size": 89422737,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/linux_x64.rpm"
           },
           {
             "name": "macos_arm64.dmg",
-            "size": 103030639,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/macos_arm64.dmg"
+            "size": 98076343,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/macos_arm64.dmg"
           },
           {
             "name": "windows_x64.msi",
-            "size": 101885241,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/windows_x64.msi"
+            "size": 102319421,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/windows_x64.msi"
           },
           {
             "name": "windows_x64_portable.zip",
-            "size": 100782572,
-            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/3.27.010112/windows_x64_portable.zip"
+            "size": 101220125,
+            "browserDownloadUrl": "https://github.com/huajideshutiao/legado/releases/download/beta/windows_x64_portable.zip"
           }
         ]
       },
@@ -472,7 +472,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 316,
+      "stars": 317,
       "sourceUpdatedAt": "2026-12-30T02:28:07Z",
       "githubArchived": false,
       "release": {
@@ -501,7 +501,7 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 295,
+      "stars": 300,
       "sourceUpdatedAt": "2027-01-01T01:32:14Z",
       "githubArchived": false,
       "release": {
@@ -774,8 +774,8 @@
       "repo": "nexhub-app/Nexhub",
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
-      "stars": 119,
-      "sourceUpdatedAt": "2027-01-01T01:50:02Z",
+      "stars": 120,
+      "sourceUpdatedAt": "2027-01-01T08:58:13Z",
       "githubArchived": false,
       "release": {
         "name": "NexHub v4.0.0-beta.11",
@@ -975,7 +975,7 @@
       "repo": "Mupceet/EssentialReader",
       "term": "legado-branch-moben",
       "note": "MD3 下游，墨水屏增强发行版：轻量单界面墨水屏模式 + MD3 完整模式双模式。",
-      "stars": 48,
+      "stars": 47,
       "sourceUpdatedAt": "2027-01-01T04:38:32Z",
       "githubArchived": false,
       "release": {
