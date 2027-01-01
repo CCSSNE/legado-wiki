@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:31:25.013Z",
+  "generatedAt": "2027-01-01T23:47:30.486Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47482,
+      "stars": 47484,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,8 +85,8 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 8047,
-      "sourceUpdatedAt": "2027-01-01T17:21:43Z",
+      "stars": 8048,
+      "sourceUpdatedAt": "2027-01-01T17:39:53Z",
       "githubArchived": false,
       "release": {
         "name": "Pre-release 3.26.35-beta.2",
@@ -148,7 +148,7 @@
       "tag": "plus",
       "repo": "Luoyacheng/legado-E",
       "term": "legado-branch-sigma",
-      "stars": 3398,
+      "stars": 3399,
       "sourceUpdatedAt": "2026-12-28T01:05:57Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2452,
+      "stars": 2454,
       "sourceUpdatedAt": "2026-12-31T13:03:25Z",
       "githubArchived": false,
       "release": {
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2291,
+      "stars": 2292,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -365,7 +365,7 @@
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
       "stars": 426,
-      "sourceUpdatedAt": "2027-01-01T17:17:44Z",
+      "sourceUpdatedAt": "2027-01-01T18:15:38Z",
       "githubArchived": false,
       "release": {
         "name": "3.27.01020105",
@@ -502,70 +502,70 @@
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
       "stars": 300,
-      "sourceUpdatedAt": "2027-01-01T01:32:14Z",
+      "sourceUpdatedAt": "2027-01-01T19:38:28Z",
       "githubArchived": false,
       "release": {
-        "name": "3.3.1",
-        "tagName": "v3.3.1",
+        "name": "v3.3.2",
+        "tagName": "v3.3.2",
         "prerelease": false,
-        "publishedAt": "2027-01-01T02:32:04Z",
-        "createdAt": "2027-01-01T01:32:13Z",
-        "body": "手机书库恢复单本「继续阅读」卡片，显示最近阅读的书、作者和进度。轻点「继续」即可回到上次的位置。\n\nWindows 更新时会刷新已有的桌面和开始菜单快捷方式。手动固定到任务栏的图标由 Windows 单独管理。\n\n---\n\nOn phones, the single-book Continue Reading card is back. Tap Resume to pick up your most recent book where you left off.\n\nWindows updates refresh existing desktop and Start menu shortcuts. Windows manages pinned taskbar icons separately.\n",
+        "publishedAt": "2027-01-01T21:43:03Z",
+        "createdAt": "2027-01-01T18:36:46Z",
+        "body": "书架书卡现在显示出版社、出版日期、ISBN、标签和手动豆瓣评分摘要。\n\n书籍信息支持编辑作者、出版社、出版日期、ISBN、标签和手动豆瓣评分。豆瓣评分不会自动抓取，查看豆瓣链接仍保留。\n\n点击作者可筛选同作者书籍。\n\n已验证 Android、桌面和移动界面路径。\n",
         "assets": [
           {
-            "name": "LightRead-3.3.1-1.x86_64.rpm",
-            "size": 23834143,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead-3.3.1-1.x86_64.rpm"
+            "name": "LightRead-3.3.2-1.x86_64.rpm",
+            "size": 23802381,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead-3.3.2-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.3.1-aarch64.rpm",
-            "size": 24096638,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead-3.3.1-aarch64.rpm"
+            "name": "LightRead-3.3.2-aarch64.rpm",
+            "size": 24072729,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead-3.3.2-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.3.1_aarch64.appimage",
-            "size": 99207688,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_aarch64.appimage"
+            "name": "LightRead_3.3.2_aarch64.appimage",
+            "size": 99215880,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.3.1_aarch64.dmg",
-            "size": 40295808,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_aarch64.dmg"
+            "name": "LightRead_3.3.2_aarch64.dmg",
+            "size": 40269363,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.3.1_amd64.AppImage",
-            "size": 100837880,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_amd64.AppImage"
+            "name": "LightRead_3.3.2_amd64.AppImage",
+            "size": 100817400,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.3.1_amd64.deb",
-            "size": 23836894,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_amd64.deb"
+            "name": "LightRead_3.3.2_amd64.deb",
+            "size": 23802854,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_amd64.deb"
           },
           {
-            "name": "LightRead_3.3.1_arm64-installer.exe",
-            "size": 30234622,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_arm64-installer.exe"
+            "name": "LightRead_3.3.2_arm64-installer.exe",
+            "size": 30176209,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.3.1_arm64.deb",
-            "size": 24096148,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_arm64.deb"
+            "name": "LightRead_3.3.2_arm64.deb",
+            "size": 24074920,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_arm64.deb"
           },
           {
-            "name": "LightRead_3.3.1_x64-setup.exe",
-            "size": 33657586,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_x64-setup.exe"
+            "name": "LightRead_3.3.2_x64-setup.exe",
+            "size": 33663273,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.3.1_x64.dmg",
-            "size": 39213818,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/LightRead_3.3.1_x64.dmg"
+            "name": "LightRead_3.3.2_x64.dmg",
+            "size": 39193450,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/LightRead_3.3.2_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 951,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.1/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.2/SHA256SUMS"
           }
         ]
       },
@@ -632,7 +632,7 @@
       "tag": "t",
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
-      "stars": 175,
+      "stars": 176,
       "sourceUpdatedAt": "2026-12-31T05:56:57Z",
       "githubArchived": false,
       "release": {
