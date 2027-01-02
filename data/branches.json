@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:34:20.055Z",
+  "generatedAt": "2027-01-02T14:37:05.688Z",
   "branches": [
     {
       "id": "c",
@@ -53,7 +53,7 @@
         "tag": "3.26.04271714"
       },
       "manualAbandoned": "上游仓库已删除，作者停止维护",
-      "stars": 47484,
+      "stars": 47488,
       "sourceUpdatedAt": "2026-05-27T08:41:54Z",
       "githubArchived": false,
       "release": {
@@ -85,7 +85,7 @@
       "tag": "md3",
       "repo": "HapeLee/legado-with-MD3",
       "term": "legado-branch-md3",
-      "stars": 8055,
+      "stars": 8060,
       "sourceUpdatedAt": "2027-01-01T17:39:53Z",
       "githubArchived": false,
       "release": {
@@ -176,7 +176,7 @@
       "tag": "beta",
       "repo": "LegadoTeam/legado",
       "term": "legado-branch-main",
-      "stars": 2457,
+      "stars": 2463,
       "sourceUpdatedAt": "2026-12-31T13:03:25Z",
       "githubArchived": false,
       "release": {
@@ -219,7 +219,7 @@
       "tag": "harmony",
       "repo": "mgz0227/legado-Harmony",
       "term": "legado-branch-harmony",
-      "stars": 2293,
+      "stars": 2294,
       "sourceUpdatedAt": "2026-10-26T09:57:47Z",
       "githubArchived": false,
       "release": {
@@ -247,7 +247,7 @@
       "tag": "archive",
       "repo": "Rimchars/legado",
       "term": "legado-branch-archive",
-      "stars": 749,
+      "stars": 750,
       "sourceUpdatedAt": "2026-12-31T16:03:38Z",
       "githubArchived": false,
       "release": {
@@ -365,7 +365,7 @@
       "repo": "huajideshutiao/legado",
       "term": "legado-branch-shutiao",
       "stars": 425,
-      "sourceUpdatedAt": "2027-01-02T06:07:51Z",
+      "sourceUpdatedAt": "2027-01-02T10:44:07Z",
       "githubArchived": false,
       "release": {
         "name": "Optional compatibility packs",
@@ -467,7 +467,7 @@
       "tag": "r",
       "repo": "refgd/legado",
       "term": "legado-branch-r",
-      "stars": 356,
+      "stars": 358,
       "sourceUpdatedAt": "2026-06-21T19:49:22Z",
       "githubArchived": false,
       "release": {
@@ -497,7 +497,7 @@
       "tag": "ng",
       "repo": "joestar817/legado_NG",
       "term": "legado-branch-ng",
-      "stars": 317,
+      "stars": 318,
       "sourceUpdatedAt": "2026-12-30T02:28:07Z",
       "githubArchived": false,
       "release": {
@@ -526,71 +526,71 @@
       "repo": "yzfly/LightRead",
       "term": "legado-branch-lightread",
       "note": "独立多平台应用，开源本地优先电子书阅读器，发布 Linux / macOS / Windows / 安卓安装包。",
-      "stars": 300,
-      "sourceUpdatedAt": "2027-01-02T03:56:43Z",
+      "stars": 302,
+      "sourceUpdatedAt": "2027-01-02T13:56:38Z",
       "githubArchived": false,
       "release": {
-        "name": "3.3.4",
-        "tagName": "v3.3.4",
+        "name": "v3.3.5",
+        "tagName": "v3.3.5",
         "prerelease": false,
-        "publishedAt": "2027-01-02T05:03:49Z",
-        "createdAt": "2027-01-02T03:56:42Z",
-        "body": "Open Book info to edit a title or choose a JPG, PNG or WebP cover up to 10 MB. The original book file and reading progress stay intact.\n\nVerified editing, invalid images, and reopening books on Windows and in an Android 12 emulator. Replacing a cover does not update copies already synced to other devices.\n\n",
+        "publishedAt": "2027-01-02T14:31:49Z",
+        "createdAt": "2027-01-02T13:56:36Z",
+        "body": "- 修复在线翻译把上一段内容混进译文的问题。已经保存的问题译文，打开书时会询问是否重新翻译；重新翻译会用你的 AI 服务额度。\n- 保存的提示词现在会附上当前章节的正文，并在对话里显示附了什么、多少字。以前有些书只发出提示词，没有正文。\n- 桌面版：下载文件夹不在默认位置时，也能在应用内更新。\n- 桌面版新增设置「始终在新窗口打开书」（设置 → 通用），默认关闭，只在这台电脑上生效。\n\n已在 Windows 10 和 Android 12 手机上验证（手机从 3.2.14 升级，藏书、阅读位置和设置保留）。macOS 和 iOS 未逐项手动验证；「下载」文件夹不在默认位置时的更新，只检查了访问权限。\n\n---\n\n- Online translation no longer repeats the previous paragraph. If a book already has such paragraphs saved, LightRead asks when you open it whether to translate them again, which uses your AI service quota.\n- Saved prompts now include the text of the current chapter, and the chat shows what was attached and how long it is. For some books only the prompt was sent before.\n- Desktop: updating inside the app works when your Downloads folder is not in its default place.\n- Desktop: a new setting, \"Always open books in a new window\" (Settings → General). It is off by default and applies to this computer only.\n\nVerified on Windows 10 and on an Android 12 phone (upgrade from 3.2.14, books, reading positions and settings kept). macOS and iOS were not tested by hand. For updates with a moved Downloads folder, only the access permission was checked.\n",
         "assets": [
           {
-            "name": "LightRead-3.3.4-1.x86_64.rpm",
-            "size": 23815451,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead-3.3.4-1.x86_64.rpm"
+            "name": "LightRead-3.3.5-1.x86_64.rpm",
+            "size": 23819135,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead-3.3.5-1.x86_64.rpm"
           },
           {
-            "name": "LightRead-3.3.4-aarch64.rpm",
-            "size": 24091249,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead-3.3.4-aarch64.rpm"
+            "name": "LightRead-3.3.5-aarch64.rpm",
+            "size": 24093475,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead-3.3.5-aarch64.rpm"
           },
           {
-            "name": "LightRead_3.3.4_aarch64.appimage",
-            "size": 99236360,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_aarch64.appimage"
+            "name": "LightRead_3.3.5_aarch64.appimage",
+            "size": 99224072,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_aarch64.appimage"
           },
           {
-            "name": "LightRead_3.3.4_aarch64.dmg",
-            "size": 40300149,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_aarch64.dmg"
+            "name": "LightRead_3.3.5_aarch64.dmg",
+            "size": 40300069,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_aarch64.dmg"
           },
           {
-            "name": "LightRead_3.3.4_amd64.AppImage",
-            "size": 100817400,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_amd64.AppImage"
+            "name": "LightRead_3.3.5_amd64.AppImage",
+            "size": 100833784,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_amd64.AppImage"
           },
           {
-            "name": "LightRead_3.3.4_amd64.deb",
-            "size": 23817120,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_amd64.deb"
+            "name": "LightRead_3.3.5_amd64.deb",
+            "size": 23817178,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_amd64.deb"
           },
           {
-            "name": "LightRead_3.3.4_arm64-installer.exe",
-            "size": 30196561,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_arm64-installer.exe"
+            "name": "LightRead_3.3.5_arm64-installer.exe",
+            "size": 30192369,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_arm64-installer.exe"
           },
           {
-            "name": "LightRead_3.3.4_arm64.deb",
-            "size": 24093376,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_arm64.deb"
+            "name": "LightRead_3.3.5_arm64.deb",
+            "size": 24094984,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_arm64.deb"
           },
           {
-            "name": "LightRead_3.3.4_x64-setup.exe",
-            "size": 33661429,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_x64-setup.exe"
+            "name": "LightRead_3.3.5_x64-setup.exe",
+            "size": 33667515,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_x64-setup.exe"
           },
           {
-            "name": "LightRead_3.3.4_x64.dmg",
-            "size": 39218082,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/LightRead_3.3.4_x64.dmg"
+            "name": "LightRead_3.3.5_x64.dmg",
+            "size": 39218401,
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/LightRead_3.3.5_x64.dmg"
           },
           {
             "name": "SHA256SUMS",
             "size": 951,
-            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.4/SHA256SUMS"
+            "browserDownloadUrl": "https://github.com/yzfly/LightRead/releases/download/v3.3.5/SHA256SUMS"
           }
         ]
       },
@@ -658,7 +658,7 @@
       "repo": "skybbk1001/legadoT",
       "term": "legado-branch-t",
       "stars": 176,
-      "sourceUpdatedAt": "2027-01-02T06:30:48Z",
+      "sourceUpdatedAt": "2027-01-02T13:21:26Z",
       "githubArchived": false,
       "release": {
         "name": "legado_app_3.27.010212",
@@ -800,7 +800,7 @@
       "term": "legado-branch-nexhub",
       "note": "独立多平台应用，动漫 / 漫画 / 小说 / 影视聚合，发布安卓 / Linux / macOS / Windows 安装包。",
       "stars": 120,
-      "sourceUpdatedAt": "2027-01-01T08:58:13Z",
+      "sourceUpdatedAt": "2027-01-02T11:36:48Z",
       "githubArchived": false,
       "release": {
         "name": "NexHub v4.0.0-beta.11",
