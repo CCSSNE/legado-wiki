@@ -113,8 +113,8 @@
       "upstreamRepo": "huajideshutiao/legado",
       "upstreamBranch": "master",
       "backupRepo": "legado-backup/legado-shutiao",
-      "activeBranch": "backup/v3-8c3e9417dfefd9a582bcec661eaf4d1ae4b19044",
-      "generation": 3,
+      "activeBranch": "backup/v4-6c2c324c3f29fc8e6bfba1be593c14e2d2bc0a3c",
+      "generation": 4,
       "retired": [
         {
           "branch": "master",
@@ -126,6 +126,12 @@
           "branch": "backup/v2-91eabcc92c920a7971dab9405dbb22b4ddb8181f",
           "head": "bbc8e0f6a09a7bf7bc8f699caff716658c3d411c",
           "retiredAt": "2026-11-28T14:28:36.159Z",
+          "reason": "diverged"
+        },
+        {
+          "branch": "backup/v3-8c3e9417dfefd9a582bcec661eaf4d1ae4b19044",
+          "head": "3e47824ac15fb96bbf722c711432299a946f7dad",
+          "retiredAt": "2027-01-02T07:00:12.758Z",
           "reason": "diverged"
         }
       ],
@@ -829,9 +835,9 @@
       "repo": "huajideshutiao/legado",
       "status": "normal",
       "message": "正常同步",
-      "since": "2026-11-28T14:28:37.977Z",
+      "since": "2027-01-02T07:00:14.622Z",
       "backupRepo": "legado-backup/legado-shutiao",
-      "activeBranch": "backup/v3-8c3e9417dfefd9a582bcec661eaf4d1ae4b19044",
+      "activeBranch": "backup/v4-6c2c324c3f29fc8e6bfba1be593c14e2d2bc0a3c",
       "events": [
         {
           "at": "2026-10-05T01:29:45.630Z",
@@ -842,6 +848,11 @@
           "at": "2026-11-28T14:28:37.977Z",
           "type": "rotated",
           "message": "历史 diverged：旧分支已保留，legado-backup/legado-shutiao/backup/v3-8c3e9417dfefd9a582bcec661eaf4d1ae4b19044 接收新历史"
+        },
+        {
+          "at": "2027-01-02T07:00:14.622Z",
+          "type": "rotated",
+          "message": "历史 diverged：旧分支已保留，legado-backup/legado-shutiao/backup/v4-6c2c324c3f29fc8e6bfba1be593c14e2d2bc0a3c 接收新历史"
         }
       ]
     },
@@ -1624,5 +1635,5 @@
       ]
     }
   },
-  "checkedAt": "2027-01-02T00:03:52.975Z"
+  "checkedAt": "2027-01-02T07:00:49.201Z"
 }
